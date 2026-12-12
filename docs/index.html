@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Незалежний відкритий портал: індекс безпеки міст (Київ, Одеса), ринки прогнозів щодо перемир'я та позитивна судова практика ЄДРСР.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Орієнтир — Відкриті дані під час мобілізації в Україні</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <div>
+          <h1 class="brand-title">Орієнтир</h1>
+          <p class="brand-sub">Незалежний відкритий портал · автооновлення з відкритих джерел</p>
+        </div>
+      </div>
+      <div class="header-meta" id="global-status">Завантаження даних…</div>
+    </div>
+    <nav class="tabs-bar" aria-label="Розділи порталу">
+      <div class="container tabs-inner" role="tablist">
+        <button class="tab-btn" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false" data-section="safety">
+          <span class="tab-label">Ризик у місті</span>
+          <span class="tab-hint">Київ · Одеса</span>
+        </button>
+        <button class="tab-btn active" role="tab" id="tab-ceasefire" aria-controls="panel-ceasefire" aria-selected="true" data-section="ceasefire">
+          <span class="tab-label">Шанси на перемир’я</span>
+          <span class="tab-hint">Ринки · Новини</span>
+        </button>
+        <button class="tab-btn" role="tab" id="tab-court" aria-controls="panel-court" aria-selected="false" data-section="court">
+          <span class="tab-label">Судова практика</span>
+          <span class="tab-hint">ЄДРСР</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <aside class="disclaimer-banner" role="note" aria-label="Правове застереження">
+      <strong>Не є юридичною консультацією.</strong>
+      Портал агрегує відкриті дані за розкладом, не робить власних прогнозів, не надає гарантій та індивідуальних порад щодо дій у вашій ситуації.
+    </aside>
+
+    <!-- РОЗДІЛ 1: РИЗИК У МІСТІ -->
+    <section id="panel-safety" class="section-panel" role="tabpanel" aria-labelledby="tab-safety" hidden>
+      <div class="section-head">
+        <div>
+          <span class="kicker">Розділ 1 · Оновлення раз на місяць</span>
+          <h2>Ризик у місті: Київ та Одеса</h2>
+          <p class="lead">Індекс безпеки міст по закритих місяцях з 2022 року та прогноз на 2027–2028 роки. Поточний неповний місяць завжди виключається.</p>
+        </div>
+        <div class="update-pill" id="safety-updated">Оновлення…</div>
+      </div>
+
+      <div id="safety-content" class="stack"></div>
+
+      <article class="legal-layer">
+        <div class="legal-head">
+          <h3>Що це означає для вас</h3>
+          <span class="draft-badge">Чернетка · на перевірку адвокатом</span>
+        </div>
+        <p class="legal-intro">Як рівень безпекового ризику в місті пов’язаний із мобілізаційними заходами та щоденним режимом:</p>
+        <ul class="legal-list">
+          <li><strong>Посилення безпекових заходів і перевірки документів.</strong> У періоди підвищеної загрози в Києві та Одесі зазвичай посилюється робота блокпостів і спільних патрулів (поліція + ТЦК та СП), що збільшує частоту перевірок військово-облікових документів у громадських місцях.</li>
+          <li><strong>Обов’язок мати документи при собі.</strong> Під час дії воєнного стану чоловіки віком 18–60 років зобов’язані мати при собі військово-обліковий документ (паперовий або електронний у «Резерв+») разом із документом, що посвідчує особу, та пред’являти їх на вимогу уповноважених осіб.</li>
+          <li><strong>Комендантська година та переміщення.</strong> Місцеві військові адміністрації Києва й Одеси можуть змінювати тривалість комендантської години та правила пересування залежно від безпекової ситуації; порушення режиму саме по собі стає підставою для зупинки та перевірки.</li>
+          <li><strong>Зміна місця проживання та облік.</strong> Переїзд між містами не звільняє від військового обліку: законодавство вимагає повідомляти про зміну адреси проживання у встановлений строк; невідповідність даних може призвести до внесення позначки про порушення правил обліку.</li>
+        </ul>
+        <p class="legal-disclaimer">Застереження: текст має довідковий характер, не є юридичною консультацією та потребує фінальної перевірки адвокатом.</p>
+      </article>
+    </section>
+
+    <!-- РОЗДІЛ 2: ШАНСИ НА ПЕРЕМИР'Я -->
+    <section id="panel-ceasefire" class="section-panel" role="tabpanel" aria-labelledby="tab-ceasefire">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Розділ 2 · Оновлення кожні 30 хвилин</span>
+          <h2>Шанси на перемир’я</h2>
+          <p class="lead">Оцінки світових ринків прогнозів (Polymarket, Metaculus, Kalshi) та стрічка новин. Портал нічого не прогнозує самостійно — показує зовнішні котирування з посиланням на першоджерело.</p>
+        </div>
+        <div class="update-pill" id="markets-updated">Оновлення…</div>
+      </div>
+
+      <div id="markets-content" class="stack"></div>
+
+      <article class="legal-layer">
+        <div class="legal-head">
+          <h3>Що це означає для вас у разі перемир’я</h3>
+          <span class="draft-badge">Чернетка · на перевірку адвокатом</span>
+        </div>
+        <p class="legal-intro">Навіть якщо сторони досягнуть режиму припинення вогню, правові наслідки для громадян настають не автоматично, а лише після ухвалення відповідних державних рішень:</p>
+        <div class="legal-grid">
+          <div class="legal-card">
+            <h4>1. Воєнний стан</h4>
+            <p>Припинення вогню не скасовує воєнний стан автоматично. Для цього потрібен Указ Президента України про скасування воєнного стану або непродовження строку його дії Верховною Радою після завершення чергового 90-денного періоду.</p>
+          </div>
+          <div class="legal-card">
+            <h4>2. Демобілізація</h4>
+            <p>Завершення бойових дій саме по собі не означає миттєвої демобілізації. Звільнення військовослужбовців відбувається за окремим Указом Президента про демобілізацію та в порядку і строки, визначені законом.</p>
+          </div>
+          <div class="legal-card">
+            <h4>3. Розшук («Резерв+» / поліція)</h4>
+            <p>Позначка про порушення правил військового обліку або розшук не зникає автоматично в день перемир’я. Адміністративні провадження (ст. 210, 210-1 КУпАП) закриваються за спливом строків притягнення, сплатою штрафу, рішенням ТЦК або суду.</p>
+          </div>
+          <div class="legal-card">
+            <h4>4. Виїзд за кордон</h4>
+            <p>Обмеження на виїзд військовозобов’язаних чоловіків (Постанова КМУ № 57) прив’язані до дії воєнного стану. Поки воєнний стан офіційно не скасовано або правила КМУ не змінено, порядок перетину кордону залишається чинним.</p>
+          </div>
+          <div class="legal-card">
+            <h4>5. Бронювання та відстрочки</h4>
+            <p>У перехідний період після перемир’я (поки триває воєнний стан) чинні правила бронювання й відстрочок продовжують діяти; після скасування воєнного стану потреба в мобілізаційному бронюванні відпадає разом із призовом по мобілізації.</p>
+          </div>
+        </div>
+        <p class="legal-disclaimer">Застереження: текст є чернеткою для перевірки адвокатом, не є юридичною консультацією та не містить індивідуальних рекомендацій.</p>
+      </article>
+
+      <div class="news-block" id="news-block"></div>
+    </section>
+
+    <!-- РОЗДІЛ 3: СУДОВА ПРАКТИКА -->
+    <section id="panel-court" class="section-panel" role="tabpanel" aria-labelledby="tab-court" hidden>
+      <div class="section-head">
+        <div>
+          <span class="kicker">Розділ 3 · Оновлення раз на добу</span>
+          <h2>Позитивна судова практика</h2>
+          <p class="lead">Свіжі рішення українських судів у справах щодо ТЦК, мобілізації, ВЛК, затримань та розшуку. Джерело: відкритий Єдиний державний реєстр судових рішень (reyestr.court.gov.ua).</p>
+        </div>
+        <div class="update-pill" id="court-updated">Оновлення…</div>
+      </div>
+
+      <div class="court-controls">
+        <div class="chips" id="court-filters" role="group" aria-label="Фільтр за категоріями"></div>
+        <input type="search" id="court-search" class="search-input" placeholder="Пошук за судом, номером справи або текстом…" aria-label="Пошук по судових рішеннях">
+      </div>
+
+      <div id="court-content" class="stack"></div>
+
+      <article class="legal-layer">
+        <div class="legal-head">
+          <h3>Що це означає для вас</h3>
+          <span class="draft-badge">Чернетка · на перевірку адвокатом</span>
+        </div>
+        <ul class="legal-list">
+          <li><strong>Рішення в іншій справі не є гарантією.</strong> В Україні немає прецедентного права у буквальному сенсі; кожен суд оцінює конкретні докази, строки звернення та обставини справи окремо.</li>
+          <li><strong>Перевіряйте інстанцію та законну силу.</strong> Рішення суду першої інстанції може бути оскаржене в апеляції. Найбільшу правову вагу мають постанови апеляційних судів та правові висновки Верховного Суду.</li>
+          <li><strong>Знеособлення даних.</strong> На порталі відображаються лише відкриті реквізити та знеособлені фрагменти з ЄДРСР без жодних додаткових персональних даних.</li>
+        </ul>
+        <p class="legal-disclaimer">Застереження: наведена практика має виключно ознайомчий характер і не замінює консультацію адвоката.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-author">Автор проєкту · Незалежний відкритий портал (без реклами, цін і послуг)</p>
+      <p class="footer-links">
+        <a href="https://github.com/bs2030/oriyentyr-ua" target="_blank" rel="noopener">Відкритий код на GitHub ↗</a>
+        ·
+        <a href="https://reyestr.court.gov.ua/" target="_blank" rel="noopener">ЄДРСР ↗</a>
+        ·
+        <a href="https://data.gov.ua/" target="_blank" rel="noopener">data.gov.ua ↗</a>
+      </p>
+      <p class="footer-note">Усі дані оновлюються автоматично за розкладом. Інформація не є юридичною консультацією.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

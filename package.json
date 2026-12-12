@@ -1,0 +1,17 @@
+{
+  "name": "oriyentyr-ua",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Незалежний відкритий портал: індекс безпеки міст (Київ, Одеса), ринки прогнозів щодо перемир'я та позитивна судова практика ЄДРСР.",
+  "scripts": {
+    "update:markets": "node scripts/update-markets.mjs",
+    "update:court": "node scripts/update-court.mjs",
+    "update:safety": "node scripts/update-safety.mjs",
+    "update:all": "node scripts/update-markets.mjs && node scripts/update-court.mjs && node scripts/update-safety.mjs",
+    "serve": "npx --yes serve docs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

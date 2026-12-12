@@ -1,0 +1,38 @@
+name: Update City Safety Index (monthly, closed months only)
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update-safety:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Process safety index (closed months only)
+        run: node scripts/update-safety.mjs
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/safety-index.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): update monthly city safety index [skip ci]"
+            git push
+          fi

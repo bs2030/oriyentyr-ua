@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12T18:23:44.128Z",
+  "schedule": "Раз на добу (05:00 UTC, GitHub Actions)",
+  "source": "Єдиний державний реєстр судових рішень (reyestr.court.gov.ua)",
+  "sourceUrl": "https://reyestr.court.gov.ua/",
+  "openDataSource": {
+    "title": "Єдиний державний реєстр судових рішень за 2026 рік.",
+    "modifiedAt": "2026-12-12T04:01:33.797697",
+    "datasetUrl": "https://data.gov.ua/dataset/ediniy-derzhavniy-reestr-sudovih-rishen-za-2026-rik_7636",
+    "archiveSizeMb": 367.1
+  },
+  "privacyNote": "Публікуються лише реквізити та короткі витяги з уже знеособлених відкритих рішень ЄДРСР (без додаткових персональних даних).",
+  "categories": [
+    {
+      "id": "tck",
+      "label": "ТЦК та штрафи",
+      "totalMatchesInRegistry": 11148,
+      "searchUrl": "https://reyestr.court.gov.ua/?q=%D0%A2%D0%A6%D0%9A%20%D1%81%D0%BA%D0%B0%D1%81%D1%83%D0%B2%D0%B0%D1%82%D0%B8%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%83%20%D0%BF%D0%BE%D0%B7%D0%BE%D0%B2%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%82%D0%B8&sort=date_desc"
+    },
+    {
+      "id": "mobilization",
+      "label": "Мобілізація та відстрочка",
+      "totalMatchesInRegistry": 2096,
+      "searchUrl": "https://reyestr.court.gov.ua/?q=%D0%A2%D0%A6%D0%9A%20%D0%B2%D1%96%D0%B4%D1%81%D1%82%D1%80%D0%BE%D1%87%D0%BA%D0%B0%20%D0%B2%D1%96%D0%B4%20%D0%BF%D1%80%D0%B8%D0%B7%D0%BE%D0%B2%D1%83%20%D0%BF%D0%BE%D0%B7%D0%BE%D0%B2%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%82%D0%B8&sort=date_desc"
+    },
+    {
+      "id": "vlk",
+      "label": "ВЛК",
+      "totalMatchesInRegistry": 2500,
+      "searchUrl": "https://reyestr.court.gov.ua/?q=%D0%B2%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B2%D0%BE-%D0%BB%D1%96%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BC%D1%96%D1%81%D1%96%D1%8F%20%D1%81%D0%BA%D0%B0%D1%81%D1%83%D0%B2%D0%B0%D1%82%D0%B8%20%D0%BF%D0%BE%D0%B7%D0%BE%D0%B2%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%82%D0%B8&sort=date_desc"
+    },
+    {
+      "id": "detention",
+      "label": "Затримання",
+      "totalMatchesInRegistry": 2496,
+      "searchUrl": "https://reyestr.court.gov.ua/?q=%D0%A2%D0%A6%D0%9A%20%D0%B0%D0%B4%D0%BC%D1%96%D0%BD%D1%96%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B5%20%D0%B7%D0%B0%D1%82%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BD%D1%8F%20%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%BF%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D0%BC&sort=date_desc"
+    },
+    {
+      "id": "wanted",
+      "label": "Розшук та облік",
+      "totalMatchesInRegistry": 1671,
+      "searchUrl": "https://reyestr.court.gov.ua/?q=%D0%A2%D0%A6%D0%9A%20%D1%80%D0%BE%D0%B7%D1%88%D1%83%D0%BA%20%D0%B2%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D0%B8%20%D0%B7%20%D0%B2%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BB%D1%96%D0%BA%D1%83%20%D0%BF%D0%BE%D0%B7%D0%BE%D0%B2%20%D0%B7%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%82%D0%B8&sort=date_desc"
+    }
+  ],
+  "decisions": [
+    {
+      "registryId": "142215137",
+      "category": "tck",
+      "categoryLabel": "ТЦК та штрафи",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "160/29749/26",
+      "courtName": "Дніпропетровський окружний адміністративний суд",
+      "excerpt": "Позов адвоката Кудерської Ірини Олександрівни в інтересах ОСОБА_1 ( ІНФОРМАЦІЯ_6 , зареєстроване місце проживання: АДРЕСА_2 , фактичне місце проживання: АДРЕСА_3 , РНОКПП НОМЕР_2 ) до ІНФОРМАЦІЯ_1 (місцезнаходження: АДРЕСА_4 , код за ЄДРПОУ НОМЕР_3 ) про визнання протиправними…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142215137-8tw5bqa72w",
+      "updatedAt": "2026-12-12T18:22:52.138Z"
+    },
+    {
+      "registryId": "142215626",
+      "category": "tck",
+      "categoryLabel": "ТЦК та штрафи",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "260/6022/26",
+      "courtName": "Закарпатський окружний адміністративний суд",
+      "excerpt": "Позов ОСОБА_1 ( АДРЕСА_1 , РНОКПП НОМЕР_1 ) до ІНФОРМАЦІЯ_1 ( код ЄДРПОУ НОМЕР_2 ) про визнання дій протиправними і зобов`язання вчинити певні дії - задовольнити повністю. Визнати протиправними дії ІНФОРМАЦІЯ_1 щодо внесення та подальшого збереження у Єдиному державному реєстрі…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142215626-htn3009cjw",
+      "updatedAt": "2026-12-12T18:22:54.122Z"
+    },
+    {
+      "registryId": "142215762",
+      "category": "tck",
+      "categoryLabel": "ТЦК та штрафи",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "280/10526/26",
+      "courtName": "Запорізький окружний адміністративний суд",
+      "excerpt": "Позовну заяву ОСОБА_1 ( АДРЕСА_1 , РНОКПП НОМЕР_1 ) до ІНФОРМАЦІЯ_1 ( АДРЕСА_2 , код ЄДРПОУ НОМЕР_2 ), до Військової частини НОМЕР_3 ( АДРЕСА_3 , код ЄДРПОУ НОМЕР_4 ) про визнання протиправними та скасування наказів, зобов`язання вчинити певні дії задовольнити повністю. Визнати…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142215762-vw2tc1pmbk",
+      "updatedAt": "2026-12-12T18:22:56.117Z"
+    },
+    {
+      "registryId": "142226620",
+      "category": "vlk",
+      "categoryLabel": "ВЛК",
+      "decisionForm": "Постанова",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "520/26077/25",
+      "courtName": "Другий апеляційний адміністративний суд",
+      "excerpt": "Апеляційну скаргу 12 Регіональної військово-лікарської комісії - задовольнити частково. Рішення Харківського окружного адміністративного суду від 26 травня 2026 року по справі № 520/26077/25 - скасувати. Ухвалити нове судове рішення, яким позовні вимоги ОСОБА_1 задовольнити…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142226620-f5d214zbj7",
+      "updatedAt": "2026-12-12T18:23:22.790Z"
+    },
+    {
+      "registryId": "142214603",
+      "category": "detention",
+      "categoryLabel": "Затримання",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "160/16555/26",
+      "courtName": "Дніпропетровський окружний адміністративний суд",
+      "excerpt": "Позовну заяву ОСОБА_1 (ідентифікаційний номер НОМЕР_2 , зареєстроване місце проживання: АДРЕСА_4 ; фактичне місце проживання: АДРЕСА_5 ) до ІНФОРМАЦІЯ_1 (код ЄДРПОУ НОМЕР_1 ) про визнання протиправними дій та зобов`язання вчинити певні дії задовольнити. Визнати протиправними дії",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142214603-v7zf7wg6c0",
+      "updatedAt": "2026-12-12T18:23:30.731Z"
+    },
+    {
+      "registryId": "142215586",
+      "category": "detention",
+      "categoryLabel": "Затримання",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "240/17536/26",
+      "courtName": "Житомирський окружний адміністративний суд",
+      "excerpt": "Адміністративний позов ОСОБА_1 ( АДРЕСА_3 . РНОКПП/ЄДРПОУ: НОМЕР_1 ) до ІНФОРМАЦІЯ_1 ( АДРЕСА_4 . РНОКПП/ЄДРПОУ: НОМЕР_2 ) про визнання дій протиправними, зобов`язання вчинити дії задовольнити. Визнати протиправними дії ІНФОРМАЦІЯ_1 щодо внесення до Єдиного державного реєстру…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142215586-ewkwn1c9cm",
+      "updatedAt": "2026-12-12T18:23:32.643Z"
+    },
+    {
+      "registryId": "142217989",
+      "category": "wanted",
+      "categoryLabel": "Розшук та облік",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "420/2694/26",
+      "courtName": "Одеський окружний адміністративний суд",
+      "excerpt": "Позовну заяву ОСОБА_1 (адреса: АДРЕСА_1 , РНОКПП НОМЕР_1 ) до ІНФОРМАЦІЯ_1 (адреса: АДРЕСА_2 , код ЄДРПОУ НОМЕР_2 ) - задовольнити повністю. Визнати протиправними дії ІНФОРМАЦІЯ_1 , які полягають у внесенні до Єдиного державного реєстру призовників, військовозобов`язаних та…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142217989-wf26nbhwhm",
+      "updatedAt": "2026-12-12T18:23:36.613Z"
+    },
+    {
+      "registryId": "142217997",
+      "category": "wanted",
+      "categoryLabel": "Розшук та облік",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "420/3667/26",
+      "courtName": "Одеський окружний адміністративний суд",
+      "excerpt": "Позовну заяву ОСОБА_1 (адреса: АДРЕСА_4 , РНОКПП НОМЕР_2 ) до ІНФОРМАЦІЯ_1 (адреса: АДРЕСА_5 , код ЄДРПОУ НОМЕР_1 ) - задовольнити повністю. Визнати протиправними дії ІНФОРМАЦІЯ_1 , які полягають у внесенні інформації про порушення правил військового обліку ОСОБА_1 та про розшук",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142217997-4cj6ats8pb",
+      "updatedAt": "2026-12-12T18:23:38.717Z"
+    },
+    {
+      "registryId": "142218002",
+      "category": "wanted",
+      "categoryLabel": "Розшук та облік",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-09",
+      "decisionDateUk": "09.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "420/3923/26",
+      "courtName": "Одеський окружний адміністративний суд",
+      "excerpt": "Позовну заяву ОСОБА_1 (адреса: АДРЕСА_1 , РНОКПП НОМЕР_2 ) до ІНФОРМАЦІЯ_1 (адреса: АДРЕСА_2 , код ЄДРПОУ НОМЕР_3 ) - задовольнити повністю. Визнати протиправними дії ІНФОРМАЦІЯ_1 , які полягають у внесенні до Єдиного державного реєстру призовників, військовозобов`язаних та…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142218002-mhph9wajda",
+      "updatedAt": "2026-12-12T18:23:40.727Z"
+    },
+    {
+      "registryId": "142132281",
+      "category": "mobilization",
+      "categoryLabel": "Мобілізація та відстрочка",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-07",
+      "decisionDateUk": "07.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "260/5524/26",
+      "courtName": "Закарпатський окружний адміністративний суд",
+      "excerpt": "Адміністративний позов ОСОБА_1 до ІНФОРМАЦІЯ_1 про визнання дій протиправними, визнання протиправними та скасування наказів задовольнити частково . Визнати протиправними дії ІНФОРМАЦІЯ_2 стосовно скасування відстрочки від призову за п.1 ч.3 ст.23 Закону України «Про…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142132281-mt7kccb60m",
+      "updatedAt": "2026-12-12T18:23:10.388Z"
+    },
+    {
+      "registryId": "142133864",
+      "category": "mobilization",
+      "categoryLabel": "Мобілізація та відстрочка",
+      "decisionForm": "Рішення",
+      "decisionDate": "2026-12-07",
+      "decisionDateUk": "07.12.2026",
+      "proceedingType": "Адміністративне",
+      "caseNumber": "320/16880/25",
+      "courtName": "Київський окружний адміністративний суд",
+      "excerpt": "адміністративний позов ОСОБА_1 - задовольнити частково. Визнати протиправними дії ІНФОРМАЦІЯ_1 щодо видачі ОСОБА_1 16.12.2024 направлення на ВЛК № 8627 із порушенням пунктів 63 і 69 Постанови Кабінету Міністрів України «Про затвердження Порядку проведення призову громадян на…",
+      "sourceUrl": "https://reyestr.court.gov.ua/Review/142133864-7ffzcnmre4",
+      "updatedAt": "2026-12-12T18:23:12.336Z"
+    }
+  ],
+  "errors": []
+}

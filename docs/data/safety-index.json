@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "status": "awaiting_source_file",
+  "updatedAt": "2026-12-12T18:22:48.810Z",
+  "schedule": "Раз на місяць (1-го числа, тільки закриті місяці без поточного неповного)",
+  "currentExcludedMonth": "2026-12",
+  "source": "Очікується файл методики та даних від автора (data-sources/safety-input.json)",
+  "sourceUrl": null,
+  "methodology": {
+    "summary": "Індекс безпеки міст відображатиме помісячні бали небезпеки з 2022 року (лише завершені календарні місяці) та прогноз на 2027–2028 роки.",
+    "citiesIncluded": [
+      "Київ",
+      "Одеса"
+    ],
+    "closedMonthsRule": "Поточний неповний місяць (2026-12) завжди виключається з розрахунку до його завершення.",
+    "expectedInputFile": "data-sources/safety-input.json"
+  },
+  "cities": {
+    "kyiv": {
+      "nameUk": "Київ",
+      "historical": [],
+      "forecast": []
+    },
+    "odesa": {
+      "nameUk": "Одеса",
+      "historical": [],
+      "forecast": []
+    }
+  }
+}
