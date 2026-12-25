@@ -56,3 +56,42 @@ export function chart(el, { series, count, label, ticks, aria, height = 260 }) {
   };
   new ResizeObserver(draw).observe(el);
 }
+
+/** Простий графік «як на біржі»: площа, остання точка, значення під пальцем. */
+export function trend(el, { labels, values, color, max, fmt, xs = values.map((_, i) => i) }) {
+  el.innerHTML = '<svg role="img"></svg><div class="chart-tip" hidden></div>';
+  const [svg, tip] = el.children;
+  const H = 230; const [L, R, T, B] = [4, 14, 14, 26];
+  const n = values.length;
+  svg.setAttribute('aria-label', `${labels[0]}: ${fmt(values[0])}; ${labels.at(-1)}: ${fmt(values.at(-1))}`);
+  const draw = () => {
+    const w = svg.clientWidth;
+    if (!w) return;
+    const top = max ?? Math.max(...values) * 1.12;
+    const pos = (i) => (xs[i] - xs[0]) / (xs[n - 1] - xs[0]);
+    const x = (i) => L + (w - L - R) * pos(i);
+    const y = (v) => T + (H - T - B) * (1 - v / top);
+    const line = values.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join('');
+    const mid = Math.round((n - 1) / 2);
+    const marks = [...new Set(pos(mid) > 0.35 && pos(mid) < 0.65 ? [0, mid, n - 1] : [0, n - 1])];
+    svg.setAttribute('viewBox', `0 0 ${w} ${H}`);
+    svg.setAttribute('height', H);
+    svg.innerHTML = `<line class="grid" x1="${L}" x2="${w - R}" y1="${y(0)}" y2="${y(0)}"/>
+      <path d="${line}L${x(n - 1)} ${y(0)}L${x(0)} ${y(0)}Z" fill="${color}" opacity=".12"/>
+      <path d="${line}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      ${marks.map((i, k) => `<text x="${x(i)}" y="${H - 6}" style="text-anchor:${k === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}">${esc(labels[i])}</text>`).join('')}
+      <line class="cursor" y1="${T}" y2="${y(0)}" visibility="hidden"/><circle class="dot" r="5" fill="${color}" stroke="#fff" stroke-width="2" cx="${x(n - 1)}" cy="${y(values[n - 1])}"/>`;
+    const [cur, dot] = [svg.querySelector('.cursor'), svg.querySelector('.dot')];
+    el.onpointermove = (e) => {
+      const px = e.clientX - el.getBoundingClientRect().left;
+      const i = xs.reduce((best, _, k) => (Math.abs(x(k) - px) < Math.abs(x(best) - px) ? k : best), 0);
+      cur.setAttribute('x1', x(i)); cur.setAttribute('x2', x(i)); cur.setAttribute('visibility', 'visible');
+      dot.setAttribute('cx', x(i)); dot.setAttribute('cy', y(values[i]));
+      tip.innerHTML = `<strong>${esc(fmt(values[i]))}</strong><br>${esc(labels[i])}`;
+      tip.hidden = false;
+      tip.style.left = `${Math.max(0, Math.min(w - tip.offsetWidth, x(i) - tip.offsetWidth / 2))}px`;
+    };
+    el.onpointerleave = () => { tip.hidden = true; cur.setAttribute('visibility', 'hidden'); dot.setAttribute('cx', x(n - 1)); dot.setAttribute('cy', y(values[n - 1])); };
+  };
+  new ResizeObserver(draw).observe(el);
+}
