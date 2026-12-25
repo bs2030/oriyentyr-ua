@@ -708,3 +708,4 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .terms h2:first-child { margin-top: 0; }
 .terms p { margin: 0; line-height: 1.6; }
 .terms .fine { margin-top: 16px; }
+.brand-sub a { color: #cbd5e1; }
