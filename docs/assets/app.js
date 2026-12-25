@@ -191,13 +191,9 @@ function renderMarkets() {
           <div class="market-row">
             <div class="market-top">
               <span class="market-q">${escapeHtml(q.labelUk || q.title)}</span>
-              <span class="market-pct">${
-                q.probabilityPct !== null ? `${q.probabilityPct}%` : 'На Metaculus ↗'
-              }</span>
             </div>
             <div class="market-foot">
-              <span>Прогнозистів: <strong>${q.forecastersCount ?? '—'}</strong> · Оновлено: ${fmtDateTime(q.updatedAt)}</span>
-              <a href="${escapeHtml(q.sourceUrl)}" target="_blank" rel="noopener">Переглянути графік ↗</a>
+              <a href="${escapeHtml(q.sourceUrl)}" target="_blank" rel="noopener">Відкрити на Metaculus ↗</a>
             </div>
           </div>
         `

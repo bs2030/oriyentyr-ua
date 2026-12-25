@@ -1,8 +1,8 @@
 /**
- * Автоматичне оновлення розділу «Шанси на перемир'я» (раз на 30 хвилин).
+ * Оновлення знімка майданчиків у розділі «Шанси на перемир'я». Запускається вручну: npm run update:markets.
  * Джерела:
  *  - Polymarket Gamma API (тільки короткий витяг: назва, поточна ймовірність, дата, посилання; без дзеркалення бази)
- *  - Metaculus API v2 (тільки офіційний API; для ймовірностей потрібен METACULUS_API_TOKEN)
+ *  - Metaculus (лише назви й посилання, без запитів і без значень прогнозів)
  *  - Kalshi Public API v2 (дотичні відкриті індикатори, оскільки прямі контракти на перемир'я не лістяться за правилами CFTC)
  *  - Google News UA RSS (стрічка новин по темі перемир'я та переговорів)
  */
@@ -109,59 +109,40 @@ async function fetchPolymarket() {
   };
 }
 
-async function fetchMetaculus() {
-  const token = process.env.METACULUS_API_TOKEN || '';
-  const questionIds = [
-    { id: 41138, labelUk: 'Двостороннє припинення вогню до 2027 року' },
-    { id: 45802, labelUk: 'Офіційна угода про перемир’я чи мир до 1 січня 2028 року' },
-    { id: 18546, labelUk: 'Коли відбудеться двостороннє припинення вогню або мирна угода' },
-    { id: 28867, labelUk: 'Мирний договір між Україною та РФ до кінця 2030 року' },
+/**
+ * Metaculus: лише назва й посилання. API не викликаємо, тому значення прогнозів
+ * не можуть потрапити в markets.json, навіть якщо в середовищі є токен.
+ */
+function metaculusLinks() {
+  const questions = [
+    {
+      id: 41138,
+      title: 'Will there be a bilateral ceasefire in the Russo-Ukrainian conflict before 2027?',
+      labelUk: 'Двостороннє припинення вогню до 2027 року',
+    },
+    {
+      id: 45802,
+      title: 'Will a formal ceasefire or peace agreement between Ukraine and Russia be signed before January 1, 2028?',
+      labelUk: 'Офіційна угода про перемир’я чи мир до 1 січня 2028 року',
+    },
+    {
+      id: 18546,
+      title: 'When will there be a bilateral ceasefire or peace agreement in the Russo-Ukraine conflict?',
+      labelUk: 'Коли відбудеться двостороннє припинення вогню або мирна угода',
+    },
+    {
+      id: 28867,
+      title: 'Will Ukraine conclude a peace treaty with the Russian Federation by the end of 2030?',
+      labelUk: 'Мирний договір між Україною та РФ до кінця 2030 року',
+    },
   ];
-
-  const headers = token ? { Authorization: `Token ${token}` } : {};
-  const questions = [];
-  const errors = [];
-
-  for (const item of questionIds) {
-    try {
-      const post = await fetchJson(
-        `https://www.metaculus.com/api/posts/${item.id}/`,
-        headers
-      );
-      const q = post.question || {};
-      const latest = q.aggregations?.recency_weighted?.latest;
-      let probabilityPct = null;
-      if (q.type === 'binary' && Array.isArray(latest?.centers) && latest.centers.length > 0) {
-        probabilityPct = Math.round(Number(latest.centers[0]) * 1000) / 10;
-      }
-
-      questions.push({
-        id: post.id,
-        title: post.title,
-        labelUk: item.labelUk,
-        type: q.type || 'unknown',
-        status: post.status,
-        forecastersCount: post.nr_forecasters ?? null,
-        probabilityPct,
-        requiresAuthForValue: probabilityPct === null && !token,
-        scheduledResolveTime: post.scheduled_resolve_time || null,
-        sourceUrl: `https://www.metaculus.com/questions/${post.id}/`,
-        updatedAt: nowIso(),
-      });
-    } catch (err) {
-      errors.push(`Metaculus (#${item.id}): ${err.message}`);
-    }
-  }
 
   return {
     source: 'Metaculus',
     sourceUrl: 'https://www.metaculus.com',
-    hasApiToken: Boolean(token),
     complianceNote:
-      'Дані отримано виключно через офіційний Metaculus API (без HTML-скрейпінгу, некомерційне використання). Публічний API без токена повертає метадані та кількість прогнозистів; для відображення відсотків потрібен безкоштовний API-токен Metaculus.',
-    updatedAt: nowIso(),
-    questions,
-    errors,
+      'Лише назви питань і посилання. Значення прогнозів Metaculus портал не публікує: на це потрібен письмовий дозвіл.',
+    questions: questions.map((q) => ({ ...q, sourceUrl: `https://www.metaculus.com/questions/${q.id}/` })),
   };
 }
 
@@ -310,10 +291,9 @@ async function fetchNews() {
 }
 
 async function main() {
-  console.log('[markets] Fetching Polymarket, Metaculus, Kalshi, News...');
-  const [polymarket, metaculus, kalshi, news] = await Promise.all([
+  console.log('[markets] Fetching Polymarket, Kalshi, News...');
+  const [polymarket, kalshi, news] = await Promise.all([
     fetchPolymarket(),
-    fetchMetaculus(),
     fetchKalshi(),
     fetchNews(),
   ]);
@@ -321,9 +301,9 @@ async function main() {
   const payload = {
     schemaVersion: 1,
     updatedAt: nowIso(),
-    schedule: 'Кожні 30 хвилин (GitHub Actions)',
+    schedule: 'Вручну, автооновлення вимкнене',
     polymarket,
-    metaculus,
+    metaculus: metaculusLinks(),
     kalshi,
     news,
   };
@@ -331,7 +311,7 @@ async function main() {
   await fs.mkdir(path.dirname(OUT_PATH), { recursive: true });
   await fs.writeFile(OUT_PATH, JSON.stringify(payload, null, 2) + '\n', 'utf8');
   console.log(
-    `[markets] Saved to ${OUT_PATH} | Polymarket events: ${polymarket.events.length}, Metaculus: ${metaculus.questions.length}, Kalshi markets: ${kalshi.markets.length}, News: ${news.items.length}`
+    `[markets] Saved to ${OUT_PATH} | Polymarket events: ${polymarket.events.length}, Kalshi markets: ${kalshi.markets.length}, News: ${news.items.length}`
   );
 }
 
