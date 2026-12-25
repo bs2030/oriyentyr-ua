@@ -1,9 +1,10 @@
 import { renderSafety as drawSafety, summary } from './safety.js';
 import { headline, renderCeasefire } from './ceasefire.js';
+import { renderReturn } from './return.js';
 import { initSupport } from './support.js';
 import { month, monthIn, n1, versus } from './util.js';
 
-const SECTIONS = ['safety', 'ceasefire'];
+const SECTIONS = ['safety', 'ceasefire', 'return'];
 
 const state = {
   activeSection: 'ceasefire',
@@ -294,6 +295,14 @@ async function init() {
 
   state.data.safety = safety.status === 'fulfilled' ? safety.value : null;
   state.data.markets = markets.status === 'fulfilled' ? markets.value : null;
+
+  loadJson('data/return.json').then((d) => {
+    document.getElementById('return-updated').textContent = `Перевірено ${fmtDate(d.asOf)}`;
+    renderReturn(d, document.getElementById('return-content'));
+  }).catch(() => {
+    document.getElementById('return-updated').textContent = 'Немає даних';
+    document.getElementById('return-content').innerHTML = '<div class="card">Не вдалося завантажити дані про повернення.</div>';
+  });
 
   loadJson('data/support.json').then(initSupport).catch(() => initSupport({}));
 

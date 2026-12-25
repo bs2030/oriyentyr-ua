@@ -34,6 +34,10 @@
           <span class="tab-label">Шанси на перемир’я</span>
           <span class="tab-hint">Ринки · Новини</span>
         </button>
+        <button class="tab-btn" role="tab" id="tab-return" aria-controls="panel-return" aria-selected="false" data-section="return">
+          <span class="tab-label">Повернення</span>
+          <span class="tab-hint">Програми · Документи</span>
+        </button>
       </div>
     </nav>
   </header>
@@ -107,6 +111,19 @@
 
       <div id="markets-content" class="stack section-gap"></div>
       <div class="news-block" id="news-block"></div>
+    </section>
+
+    <!-- РОЗДІЛ 3: ПОВЕРНЕННЯ І РЕІНТЕГРАЦІЯ -->
+    <section id="panel-return" class="section-panel" role="tabpanel" aria-labelledby="tab-return" hidden>
+      <div class="section-head">
+        <div>
+          <span class="kicker">Розділ 3 · Біля кожного пункту джерело і дата перевірки</span>
+          <h2>Повернення і реінтеграція</h2>
+          <p class="lead">Які правила і державні програми діють для тих, хто повертається або ще зважує. Це довідка з офіційних джерел, а не заклик повертатися і не порада для вашої ситуації.</p>
+        </div>
+        <div class="update-pill" id="return-updated">Завантаження…</div>
+      </div>
+      <div id="return-content" class="stack"></div>
     </section>
   </main>
 

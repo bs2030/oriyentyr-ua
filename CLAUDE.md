@@ -28,6 +28,7 @@
 ## Де що
 - `docs/` — сайт. `docs/assets/safety.js` — індекс, `ceasefire.js` — перемир'я і події, `app.js` — вкладки, автознімок ринків, `support.js` — донат і Telegram.
 - `docs/data/ceasefire.json`, `events.json`, `truces.json` — ведуться вручну після перевірки джерел.
+- `docs/data/return.json` — вкладка «Повернення»: вручну, лише прочитане в офіційному джерелі, з датою перевірки `checked`. `legal: true` ставить позначку чернетки. Малює `return.js`.
 - `docs/data/support.json` — посилання для донату автору. Порожнє поле `url` ховає блок. Посилання дає лише автор.
 - `docs/data/markets.json` — пише скрипт. `data-sources/` — вихідні дані індексу.
 - `docs/praktyka/index.html` — лише переспрямування на окремий сайт судової практики, щоб не ламались старі посилання.
