@@ -19,16 +19,12 @@
   },
   {
    "date": "2026-12-24",
-   "text_uk": "Сторони звинуватили одна одну в порушеннях: Генштаб ЗСУ заявив про понад 100, Міноборони РФ — про 346. Незалежного підтвердження цих цифр немає.",
+   "text_uk": "Генштаб ЗСУ заявив про понад 100 порушень перемир’я з боку Росії від його початку. Росія теж звинувачує Україну в порушеннях.",
    "important": true,
    "sources": [
     {
      "name": "LB.ua",
      "url": "https://lb.ua/society/2026/12/24/790758_genshtab_zsu_rosiya_vzhe.html"
-    },
-    {
-     "name": "Lenta.ru (російське видання, цитує Міноборони РФ)",
-     "url": "https://lenta.ru/news/2026/12/24/minoborony-raskrylo-kolichestvo-narusheniy-rozhdestvenskogo-peremiriya-so-storony-vsu/"
     },
     {
      "name": "CBS News / AP",
@@ -79,47 +75,11 @@
    "important": true,
    "sources": [
     {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
-    },
-    {
      "name": "24 Канал",
      "url": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909"
-    }
-   ],
-   "confirmed_by_two": true
-  },
-  {
-   "date": "2026-12-17",
-   "text_uk": "Кремль спершу заявив, що перемир’я не поширюється на Чорне море, а згодом — що поширюватиметься, якщо Україна там не атакуватиме.",
-   "important": false,
-   "sources": [
-    {
-     "name": "24 Канал",
-     "url": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909"
-    },
-    {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
     }
    ],
    "confirmed_by_two": false
-  },
-  {
-   "date": "2026-12-16",
-   "text_uk": "Під час обміну полоненими на кордоні з Білоруссю зустрілися представники України, США та РФ; за словами Буданова, говорили й про фіксацію порушень тиші.",
-   "important": true,
-   "sources": [
-    {
-     "name": "LB.ua",
-     "url": "https://en.lb.ua/news/2026/12/16/54922_budanov_summarises.html"
-    },
-    {
-     "name": "ТАСС (російське державне агентство)",
-     "url": "https://tass.com/politics/2236433"
-    }
-   ],
-   "confirmed_by_two": true
   },
   {
    "date": "2026-12-14",
@@ -213,13 +173,9 @@
     {
      "name": "TIME",
      "url": "https://time.com/article/2026/11/12/ukraine-russia-peace-deal-talks-putin-zelensky-witkoff-kushner/"
-    },
-    {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/feature/2026/11/12/kushner-and-witkoff-hold-talks-with-putin-before-heading-to-meet-zelensky-as-europe-seeks-a-seat-at-the-peace-talks"
     }
    ],
-   "confirmed_by_two": true
+   "confirmed_by_two": false
   },
   {
    "date": "2026-11-11",

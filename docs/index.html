@@ -19,67 +19,25 @@
         <span class="brand-mark" aria-hidden="true">◈</span>
         <div>
           <h1 class="brand-title">Орієнтир</h1>
-          <p class="brand-sub">Незалежний відкритий портал · відкриті дані з датою біля кожної цифри</p>
+          <p class="brand-sub">Для тих, хто думає про повернення в Україну</p>
         </div>
       </div>
-      <div class="header-meta" id="global-status">Завантаження даних…</div>
     </div>
-    <nav class="tabs-bar" aria-label="Розділи порталу">
-      <div class="container tabs-inner" role="tablist">
-        <button class="tab-btn" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false" data-section="safety">
-          <span class="tab-label">Ризик у місті</span>
-          <span class="tab-hint">Київ · Одеса</span>
-        </button>
-        <button class="tab-btn active" role="tab" id="tab-ceasefire" aria-controls="panel-ceasefire" aria-selected="true" data-section="ceasefire">
-          <span class="tab-label">Шанси на перемир’я</span>
-          <span class="tab-hint">Ринки · Новини</span>
-        </button>
-        <button class="tab-btn" role="tab" id="tab-return" aria-controls="panel-return" aria-selected="false" data-section="return">
-          <span class="tab-label">Повернення</span>
-          <span class="tab-hint">Програми · Документи</span>
-        </button>
+    <nav class="tabs-bar" aria-label="Розділи">
+      <div class="container tabs-inner three" role="tablist">
+        <button class="tab-btn active" role="tab" id="tab-ceasefire" aria-controls="panel-ceasefire" aria-selected="true"><span class="tab-label">Перемир’я</span></button>
+        <button class="tab-btn" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false"><span class="tab-label">Безпека міст</span></button>
+        <button class="tab-btn" role="tab" id="tab-return" aria-controls="panel-return" aria-selected="false"><span class="tab-label">Повернення</span></button>
       </div>
     </nav>
   </header>
 
   <main class="container main-content">
-    <section class="intro">
-      <h2>Для тих, хто думає про повернення в Україну</h2>
-      <p>Чи ближчає перемир’я і як змінюється безпека в Києві та Одесі. Дані з датами й джерелами, щоб ви вирішували самі, коли і чи повертатися.</p>
-    </section>
+    <section id="panel-ceasefire" class="section-panel" role="tabpanel" aria-labelledby="tab-ceasefire"><div id="ceasefire-content" class="stack"></div></section>
 
-    <aside class="disclaimer-banner" role="note" aria-label="Правове застереження">
-      <strong>Не є юридичною консультацією.</strong>
-      Це інформація, а не гарантія безпеки. Портал не прогнозує перемир’я і не радить, що робити у вашій ситуації.
-    </aside>
-
-    <div class="top-cards" id="top-cards"></div>
-
-    <aside class="support" id="support">
-      <div>
-        <strong id="support-title">Розкажіть про «Орієнтир»</strong>
-        <p id="support-text">Надішліть портал тим, хто за кордоном думає про повернення.</p>
-      </div>
-      <div class="support-actions">
-        <a class="support-btn" data-donate target="_blank" rel="noopener noreferrer" hidden>Задонатити</a>
-        <a class="support-btn ghost" data-share target="_blank" rel="noopener noreferrer">Поділитися в Telegram</a>
-        <a class="support-btn ghost" data-channel target="_blank" rel="noopener noreferrer" hidden>Наш Telegram</a>
-      </div>
-    </aside>
-
-    <!-- РОЗДІЛ 1: РИЗИК У МІСТІ -->
     <section id="panel-safety" class="section-panel" role="tabpanel" aria-labelledby="tab-safety" hidden>
-      <div class="section-head">
-        <div>
-          <span class="kicker">Розділ 1 · Оновлення раз на місяць</span>
-          <h2>Ризик у місті: Київ та Одеса</h2>
-          <p class="lead">Індекс безпеки по закритих місяцях з 2022 року і припущення моделі на 2027–2028 роки. Поточний неповний місяць у бали не входить.</p>
-        </div>
-        <div class="update-pill" id="safety-updated">Оновлення…</div>
-      </div>
-
       <div id="safety-content" class="stack"></div>
-
+      <details class="card more"><summary>Документи й перевірки під час воєнного стану</summary>
       <article class="legal-layer">
         <div class="legal-head">
           <h3>Що це означає для вас</h3>
@@ -94,37 +52,32 @@
         </ul>
         <p class="legal-disclaimer">Застереження: текст має довідковий характер, не є юридичною консультацією та потребує фінальної перевірки адвокатом.</p>
       </article>
+      </details>
     </section>
 
-    <!-- РОЗДІЛ 2: ШАНСИ НА ПЕРЕМИР'Я -->
-    <section id="panel-ceasefire" class="section-panel" role="tabpanel" aria-labelledby="tab-ceasefire">
-      <div class="section-head">
-        <div>
-          <span class="kicker">Розділ 2 · Біля кожної цифри вказано дату</span>
-          <h2>Шанси на перемир’я</h2>
-          <p class="lead">Що показують ринки прогнозів, які паузи оголошено і що відбувається на перемовинах.</p>
-        </div>
-        <div class="update-pill" id="markets-updated">Оновлення…</div>
-      </div>
-
-      <div id="ceasefire-content" class="stack"></div>
-
-      <div id="markets-content" class="stack section-gap"></div>
-      <div class="news-block" id="news-block"></div>
-    </section>
-
-    <!-- РОЗДІЛ 3: ПОВЕРНЕННЯ І РЕІНТЕГРАЦІЯ -->
     <section id="panel-return" class="section-panel" role="tabpanel" aria-labelledby="tab-return" hidden>
       <div class="section-head">
         <div>
-          <span class="kicker">Розділ 3 · Біля кожного пункту джерело і дата перевірки</span>
           <h2>Повернення і реінтеграція</h2>
           <p class="lead">Які правила і державні програми діють для тих, хто повертається або ще зважує. Це довідка з офіційних джерел, а не заклик повертатися і не порада для вашої ситуації.</p>
         </div>
-        <div class="update-pill" id="return-updated">Завантаження…</div>
       </div>
       <div id="return-content" class="stack"></div>
     </section>
+
+    <aside class="support" id="support">
+      <div>
+        <strong id="support-title">Розкажіть про «Орієнтир»</strong>
+        <p id="support-text">Надішліть портал тим, хто за кордоном думає про повернення.</p>
+      </div>
+      <div class="support-actions">
+        <a class="support-btn" data-donate target="_blank" rel="noopener noreferrer" hidden>Задонатити</a>
+        <a class="support-btn ghost" data-share target="_blank" rel="noopener noreferrer">Поділитися в Telegram</a>
+        <a class="support-btn ghost" data-channel target="_blank" rel="noopener noreferrer" hidden>Наш Telegram</a>
+      </div>
+    </aside>
+
+    <p class="fine">Це інформація, а не гарантія безпеки і не юридична консультація. Рішення, коли і чи повертатися, лише за вами.</p>
   </main>
 
   <a class="donate-fab" data-donate target="_blank" rel="noopener noreferrer" hidden>Підтримати</a>
@@ -141,13 +94,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-author">Автор проєкту · Незалежний відкритий портал (без реклами, цін і послуг)</p>
-      <p class="footer-links">
-        <a href="https://github.com/bs2030/oriyentyr-ua" target="_blank" rel="noopener">Відкритий код на GitHub ↗</a>
-        ·
-        <a href="https://data.gov.ua/" target="_blank" rel="noopener">data.gov.ua ↗</a>
-      </p>
-      <p class="footer-note">Незалежний проєкт автора. Це інформація, а не юридична консультація і не гарантія безпеки.</p>
+      <p class="footer-note">«Орієнтир» — незалежний проєкт автора, без реклами.</p>
     </div>
   </footer>
 
