@@ -1,0 +1,249 @@
+{
+ "asOf": "2026-12-25",
+ "main": [
+  {
+   "id": "cf10-2027-12",
+   "platform": "Polymarket",
+   "q": "Чи почнеться до кінця 2027 року перемир’я, яке протримається 10 днів?",
+   "deadline": "2027-12-31",
+   "points": [
+    {
+     "date": "2026-11-05",
+     "value": 44,
+     "src": {
+      "name": "The Rio Times",
+      "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/",
+      "date": "2026-11-05"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "value": 34,
+     "src": {
+      "name": "Знімок «Орієнтира» (Polymarket)",
+      "url": "https://github.com/bs2030/oriyentyr-ua/blob/main/docs/data/markets.json",
+      "date": "2026-12-12"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "value": 38,
+     "src": {
+      "name": "Frenzycap (агрегатор)",
+      "url": "https://www.frenzycap.com/predictions/polymarket/0x9d03dc73aeadaa0c31e31de3f4ac946fe1cf7c67a72020c5223aeab23a16ac9c",
+      "date": "2026-12-24"
+     }
+    }
+   ],
+   "volume": "$28,9 тис. за добу",
+   "cond": "Потрібне взаємне припинення бойових дій, яке почалося до цієї дати й тривало щонайменше 10 календарних днів поспіль. Односторонні паузи не рахуються."
+  },
+  {
+   "id": "cf10-2027-06",
+   "platform": "Polymarket",
+   "q": "Чи почнеться до кінця червня 2027 року перемир’я, яке протримається 10 днів?",
+   "deadline": "2027-06-30",
+   "points": [
+    {
+     "date": "2026-12-12",
+     "value": 17.5,
+     "src": {
+      "name": "Знімок «Орієнтира» (Polymarket)",
+      "url": "https://github.com/bs2030/oriyentyr-ua/blob/main/docs/data/markets.json",
+      "date": "2026-12-12"
+     }
+    }
+   ],
+   "volume": "немає даних",
+   "cond": "Потрібне взаємне припинення бойових дій, яке почалося до цієї дати й тривало щонайменше 10 календарних днів поспіль. Односторонні паузи не рахуються."
+  },
+  {
+   "id": "cf10-2027-03",
+   "platform": "Polymarket",
+   "q": "Чи почнеться до кінця березня 2027 року перемир’я, яке протримається 10 днів?",
+   "deadline": "2027-03-31",
+   "points": [
+    {
+     "date": "2026-11-05",
+     "value": 17.5,
+     "src": {
+      "name": "The Rio Times",
+      "url": "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/",
+      "date": "2026-11-05"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "value": 11.5,
+     "src": {
+      "name": "Знімок «Орієнтира» (Polymarket)",
+      "url": "https://github.com/bs2030/oriyentyr-ua/blob/main/docs/data/markets.json",
+      "date": "2026-12-12"
+     }
+    }
+   ],
+   "volume": "немає даних",
+   "cond": "Потрібне взаємне припинення бойових дій, яке почалося до цієї дати й тривало щонайменше 10 календарних днів поспіль. Односторонні паузи не рахуються."
+  },
+  {
+   "id": "peace-2027-12",
+   "platform": "Polymarket",
+   "q": "Чи підпише Україна мирну угоду з Росією до кінця 2027 року?",
+   "deadline": "2027-12-31",
+   "points": [
+    {
+     "date": "2026-12-09",
+     "value": 37,
+     "src": {
+      "name": "Ракурс",
+      "url": "https://racurs.ua/ua/n217995-polymarket-treydery-daut-26-za-peremyr-ya-v-ukrayini-do-kincya-2026-roku.html",
+      "date": "2026-12-09"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "value": 31,
+     "src": {
+      "name": "Знімок «Орієнтира» (Polymarket)",
+      "url": "https://github.com/bs2030/oriyentyr-ua/blob/main/docs/data/markets.json",
+      "date": "2026-12-12"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "value": 28,
+     "src": {
+      "name": "GeoOdds (агрегатор)",
+      "url": "https://geoodds.com/odds/ukraine-signs-peace-deal-with-russia-before-2027",
+      "date": "2026-12-24"
+     }
+    }
+   ],
+   "volume": "$3,5 млн на всі строки разом",
+   "cond": "Україна має підписати з Росією письмовий документ, що завершує війну або визначає шлях до її завершення. Обмін полоненими чи тимчасова тиша не рахуються."
+  },
+  {
+   "id": "peace-2027-06",
+   "platform": "Polymarket",
+   "q": "Чи підпише Україна мирну угоду з Росією до кінця червня 2027 року?",
+   "deadline": "2027-06-30",
+   "points": [
+    {
+     "date": "2026-12-12",
+     "value": 23,
+     "src": {
+      "name": "Знімок «Орієнтира» (Polymarket)",
+      "url": "https://github.com/bs2030/oriyentyr-ua/blob/main/docs/data/markets.json",
+      "date": "2026-12-12"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "value": 16,
+     "src": {
+      "name": "GeoOdds (агрегатор)",
+      "url": "https://geoodds.com/odds/ukraine-signs-peace-deal-with-russia-before-2027",
+      "date": "2026-12-24"
+     }
+    }
+   ],
+   "volume": "$3,5 млн на всі строки разом",
+   "cond": "Україна має підписати з Росією письмовий документ, що завершує війну або визначає шлях до її завершення. Обмін полоненими чи тимчасова тиша не рахуються."
+  }
+ ],
+ "archive": [
+  {
+   "platform": "Polymarket",
+   "q": "Угода про перемир’я (без вимоги, щоб воно протрималося)",
+   "deadline": "усі строки до 31.12.2027",
+   "prob": "100%",
+   "at": "24.12.2026, 17:59",
+   "volume": "$13,6 млн",
+   "cond": "Достатньо, щоб обидві сторони домовилися зупинити бойові дії, навіть на короткий строк. Ринок стрибнув 11 грудня, після новини про святкові паузи. Це не означає, що тривале перемир’я майже певне.",
+   "src": [
+    {
+     "name": "Perp.com (агрегатор)",
+     "url": "https://perp.com/markets/russia-ukraine-ceasefire",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "FinancialMarkets",
+     "url": "https://www.financialmarkets.com/article/a-ukraine-ceasefire-contract-went-from-45-cents-to-845-it-pays-only-if-kyiv-agre",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "platform": "Polymarket",
+   "q": "Перемир’я, яке протримається 10 днів",
+   "deadline": "31.12.2026",
+   "prob": "≈3%",
+   "at": "11.12.2026, 23:00",
+   "volume": "немає даних",
+   "cond": "Святкові паузи по 48 годин цю умову не виконують.",
+   "src": [
+    {
+     "name": "FinancialMarkets",
+     "url": "https://www.financialmarkets.com/article/a-ukraine-ceasefire-contract-went-from-45-cents-to-845-it-pays-only-if-kyiv-agre",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "platform": "Polymarket",
+   "q": "Україна підписує мирну угоду",
+   "deadline": "31.12.2026",
+   "prob": "<1%",
+   "at": "24.12.2026, 23:47",
+   "volume": "$3,5 млн на всі строки разом",
+   "cond": "Україна має підписати з Росією письмовий документ, що завершує війну або визначає шлях до її завершення. Обмін полоненими чи тимчасова тиша не рахуються.",
+   "src": [
+    {
+     "name": "GeoOdds (агрегатор)",
+     "url": "https://geoodds.com/odds/ukraine-signs-peace-deal-with-russia-before-2027",
+     "date": "2026-12-24"
+    }
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "name": "Polymarket",
+   "text": "Сайт заблоковано в кількох країнах, зокрема в Італії. Цифри від 24 грудня взято з публікацій і з самим майданчиком не звірено. Наведено окремі числа з публікацій із датою кожної.",
+   "src": [
+    {
+     "name": "SBC News",
+     "url": "https://sbcnews.co.uk/sportsbook/2026/07/10/polymarket-blocked-in-italy/",
+     "date": "2026-07-10"
+    }
+   ]
+  },
+  {
+   "name": "Metaculus",
+   "text": "Умови від 3 грудня 2026 дозволяють лише особисте некомерційне використання, а перепублікація потребує письмового дозволу. Тому цифри не показано, лише посилання на питання.",
+   "src": [
+    {
+     "name": "Питання на Metaculus",
+     "url": "https://www.metaculus.com/questions/18546/",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "Умови Metaculus",
+     "url": "https://www.metaculus.com/terms-of-use/",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "name": "Kalshi",
+   "text": "Прямого ринку про перемир’я між Україною і Росією немає: так зафіксовано у знімку порталу від 12 грудня 2026.",
+   "src": [
+    {
+     "name": "Знімок «Орієнтира» (Polymarket)",
+     "url": "https://github.com/bs2030/oriyentyr-ua/blob/main/docs/data/markets.json",
+     "date": "2026-12-12"
+    }
+   ]
+  }
+ ]
+}

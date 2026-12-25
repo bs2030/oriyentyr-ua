@@ -1,0 +1,292 @@
+{
+ "generated": "2026-12-25",
+ "agreement_note_uk": "Це одна домовленість за посередництва США, що складається з трьох окремих 48-годинних періодів, а не безперервне перемир’я. 11.12 оголошено принципову згоду, 14.12 до неї додано 24–26 грудня, 23.12 українська сторона оприлюднила точний графік.",
+ "agreement_urls": [
+  "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+  "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+  "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291",
+  "https://censor.net/ua/news/4040291/sviatkove-peremyria-mizh-ukrainoiu-ta-rf-rozpochalosia-pershyi-etap-tryvatyme-do-25-hrudnia",
+  "https://www.yahoo.com/news/world/articles/kremlin-claims-knows-nothing-us-110000656.html"
+ ],
+ "truces": [
+  {
+   "id": "christmas_2026",
+   "name_uk": "Різдвяне перемир’я",
+   "announced_date": "2026-12-14",
+   "announced_details_uk": "11 грудня Трамп попросив включити 24–26 грудня; про згоду РФ він оголосив 14 грудня на G20. Точний час за Києвом українська сторона назвала 23 грудня.",
+   "announced_by": "Дональд Трамп; дати підтвердили Міноборони РФ та українська сторона",
+   "brokered_by": "США",
+   "start": "2026-12-23T23:01:00+02:00",
+   "end": "2026-12-25T23:01:00+02:00",
+   "timezone_note_uk": "23:01 за Києвом (UTC+2) = 00:01 наступної доби за Москвою (UTC+3)",
+   "start_moscow": "2026-12-24T00:01:00+03:00",
+   "end_moscow": "2026-12-26T00:01:00+03:00",
+   "scope": {
+    "territory_uk": "За Генштабом ЗСУ — вся територія України та Чорне море. Росія спершу не включала Чорне море, а потім пов’язала це з відсутністю українських атак там.",
+    "weapons_uk": "За Генштабом ЗСУ — усі види озброєння. За Міноборони РФ (у викладі Axios) — артилерія, ракетні й авіаудари, далекобійна високоточна зброя та дрони, на фронті й у тилу.",
+    "urls": [
+     "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909",
+     "https://lb.ua/society/2026/12/24/790758_genshtab_zsu_rosiya_vzhe.html",
+     "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+     "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+    ]
+   },
+   "status": "триває",
+   "status_as_of": "2026-12-25",
+   "ukraine_says": {
+    "date": "2026-12-24",
+    "claims": [
+     {
+      "who": "Генштаб ЗСУ",
+      "when": "24.12.2026, публікація о 14:45 за Києвом",
+      "text_uk": "Заявив про понад 100 порушень з боку РФ від початку перемир’я, більш як половина — артилерійські обстріли; найбільше в Донецькій області. Ракетних ударів, авіабомб і масованих дронових атак від початку доби не було.",
+      "url": "https://lb.ua/society/2026/12/24/790758_genshtab_zsu_rosiya_vzhe.html"
+     },
+     {
+      "who": "Володимир Зеленський",
+      "when": "24.12.2026 (точний час у відкритих джерелах не зафіксовано)",
+      "text_uk": "Сказав, що ракетних ударів і масованих атак не було, але РФ порушує тишу FPV-дронами, артилерією та стрілецькою зброєю; є загиблі й поранені, переважно у прифронтових громадах.",
+      "url": "https://espreso.tv/viyna-z-rosiyeyu-putin-zayaviv-shcho-rosiya-ta-ukraina-zagalom-dotrimuyutsya-rizdvyanogo-peremirya-a-porushennya-nesuttevi"
+     }
+    ]
+   },
+   "russia_says": {
+    "date": "2026-12-24",
+    "claims": [
+     {
+      "who": "Міноборони РФ",
+      "when": "24.12.2026, публікація о 12:16 за Москвою (11:16 за Києвом)",
+      "text_uk": "Заявило про 346 порушень з боку ЗСУ від початку перемир’я, зокрема застосування 337 безпілотників.",
+      "url": "https://lenta.ru/news/2026/12/24/minoborony-raskrylo-kolichestvo-narusheniy-rozhdestvenskogo-peremiriya-so-storony-vsu/"
+     },
+     {
+      "who": "Міноборони РФ",
+      "when": "24.12.2026",
+      "text_uk": "Стверджує, що російські війська суворо дотримуються режиму тиші, і обіцяє відповідь на порушення.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+     },
+     {
+      "who": "Володимир Путін",
+      "when": "24.12.2026, публікація о 19:45 за Києвом",
+      "text_uk": "Сказав, що обидві сторони загалом дотримуються перемир’я, а порушення несуттєві.",
+      "url": "https://espreso.tv/viyna-z-rosiyeyu-putin-zayaviv-shcho-rosiya-ta-ukraina-zagalom-dotrimuyutsya-rizdvyanogo-peremirya-a-porushennya-nesuttevi"
+     }
+    ]
+   },
+   "monitoring": {
+    "text_uk": "За словами Арахамії, моніторинг веде Європейське командування США (EUCOM): у групі є представники України та РФ, звіти готують кілька разів на день. Речник Кремля Пєсков заявив, що Москва про такий механізм не знає.",
+    "urls": [
+     "https://www.kyivpost.com/post/93831",
+     "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+     "https://www.yahoo.com/news/world/articles/kremlin-claims-knows-nothing-us-110000656.html"
+    ]
+   },
+   "sources": [
+    {
+     "name": "CBS News / AP",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "name": "Цензор.НЕТ",
+     "url": "https://censor.net/ua/news/4040291/sviatkove-peremyria-mizh-ukrainoiu-ta-rf-rozpochalosia-pershyi-etap-tryvatyme-do-25-hrudnia"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93831"
+    },
+    {
+     "name": "LB.ua",
+     "url": "https://lb.ua/society/2026/12/24/790758_genshtab_zsu_rosiya_vzhe.html"
+    },
+    {
+     "name": "Lenta.ru (російське видання, цитує Міноборони РФ)",
+     "url": "https://lenta.ru/news/2026/12/24/minoborony-raskrylo-kolichestvo-narusheniy-rozhdestvenskogo-peremiriya-so-storony-vsu/"
+    },
+    {
+     "name": "Еспресо",
+     "url": "https://espreso.tv/viyna-z-rosiyeyu-putin-zayaviv-shcho-rosiya-ta-ukraina-zagalom-dotrimuyutsya-rizdvyanogo-peremirya-a-porushennya-nesuttevi"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+    },
+    {
+     "name": "24 Канал",
+     "url": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909"
+    }
+   ]
+  },
+  {
+   "id": "new_year_2027",
+   "name_uk": "Новорічне перемир’я",
+   "announced_date": "2026-12-11",
+   "announced_details_uk": "Період названо 11 грудня після розмови Трампа й Путіна; 14 грудня Міноборони РФ назвало час, 23 грудня українська сторона оприлюднила точний графік.",
+   "announced_by": "Дональд Трамп; дати підтвердили Міноборони РФ та українська сторона",
+   "brokered_by": "США",
+   "start": "2026-12-30T23:01:00+02:00",
+   "end": "2027-01-01T23:01:00+02:00",
+   "timezone_note_uk": "23:01 за Києвом (UTC+2) = 00:01 наступної доби за Москвою (UTC+3)",
+   "start_moscow": "2026-12-31T00:01:00+03:00",
+   "end_moscow": "2027-01-02T00:01:00+03:00",
+   "scope": {
+    "territory_uk": "За Генштабом ЗСУ — вся територія України та Чорне море. Росія спершу не включала Чорне море, а потім пов’язала це з відсутністю українських атак там.",
+    "weapons_uk": "За Генштабом ЗСУ — усі види озброєння. За Міноборони РФ (у викладі Axios) — артилерія, ракетні й авіаудари, далекобійна високоточна зброя та дрони, на фронті й у тилу.",
+    "urls": [
+     "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909",
+     "https://lb.ua/society/2026/12/24/790758_genshtab_zsu_rosiya_vzhe.html",
+     "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+     "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+    ]
+   },
+   "status": "ще не почалося",
+   "status_as_of": "2026-12-25",
+   "ukraine_says": "Ще не почалося — заяв про дотримання немає",
+   "russia_says": "Ще не почалося — заяв про дотримання немає",
+   "monitoring": {
+    "text_uk": "За словами Арахамії, моніторинг веде Європейське командування США (EUCOM): у групі є представники України та РФ, звіти готують кілька разів на день. Речник Кремля Пєсков заявив, що Москва про такий механізм не знає.",
+    "urls": [
+     "https://www.kyivpost.com/post/93831",
+     "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+     "https://www.yahoo.com/news/world/articles/kremlin-claims-knows-nothing-us-110000656.html"
+    ]
+   },
+   "sources": [
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93831"
+    },
+    {
+     "name": "Цензор.НЕТ",
+     "url": "https://censor.net/ua/news/4040291/sviatkove-peremyria-mizh-ukrainoiu-ta-rf-rozpochalosia-pershyi-etap-tryvatyme-do-25-hrudnia"
+    },
+    {
+     "name": "Lenta.ru (російське видання, цитує Міноборони РФ)",
+     "url": "https://lenta.ru/news/2026/12/24/minoborony-raskrylo-kolichestvo-narusheniy-rozhdestvenskogo-peremiriya-so-storony-vsu/"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+    },
+    {
+     "name": "CBS News / AP",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    }
+   ]
+  },
+  {
+   "id": "orthodox_christmas_2027",
+   "name_uk": "Перемир’я на Різдво за старим календарем",
+   "announced_date": "2026-12-11",
+   "announced_details_uk": "Період названо 11 грудня після розмови Трампа й Путіна; 14 грудня Міноборони РФ назвало час, 23 грудня українська сторона оприлюднила точний графік.",
+   "announced_by": "Дональд Трамп; дати підтвердили Міноборони РФ та українська сторона",
+   "brokered_by": "США",
+   "start": "2027-01-05T23:01:00+02:00",
+   "end": "2027-01-07T23:01:00+02:00",
+   "timezone_note_uk": "23:01 за Києвом (UTC+2) = 00:01 наступної доби за Москвою (UTC+3)",
+   "start_moscow": "2027-01-06T00:01:00+03:00",
+   "end_moscow": "2027-01-08T00:01:00+03:00",
+   "scope": {
+    "territory_uk": "За Генштабом ЗСУ — вся територія України та Чорне море. Росія спершу не включала Чорне море, а потім пов’язала це з відсутністю українських атак там.",
+    "weapons_uk": "За Генштабом ЗСУ — усі види озброєння. За Міноборони РФ (у викладі Axios) — артилерія, ракетні й авіаудари, далекобійна високоточна зброя та дрони, на фронті й у тилу.",
+    "urls": [
+     "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909",
+     "https://lb.ua/society/2026/12/24/790758_genshtab_zsu_rosiya_vzhe.html",
+     "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+     "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+    ]
+   },
+   "status": "ще не почалося",
+   "status_as_of": "2026-12-25",
+   "ukraine_says": "Ще не почалося — заяв про дотримання немає",
+   "russia_says": "Ще не почалося — заяв про дотримання немає",
+   "monitoring": {
+    "text_uk": "За словами Арахамії, моніторинг веде Європейське командування США (EUCOM): у групі є представники України та РФ, звіти готують кілька разів на день. Речник Кремля Пєсков заявив, що Москва про такий механізм не знає.",
+    "urls": [
+     "https://www.kyivpost.com/post/93831",
+     "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+     "https://www.yahoo.com/news/world/articles/kremlin-claims-knows-nothing-us-110000656.html"
+    ]
+   },
+   "sources": [
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93831"
+    },
+    {
+     "name": "Цензор.НЕТ",
+     "url": "https://censor.net/ua/news/4040291/sviatkove-peremyria-mizh-ukrainoiu-ta-rf-rozpochalosia-pershyi-etap-tryvatyme-do-25-hrudnia"
+    },
+    {
+     "name": "Lenta.ru (російське видання, цитує Міноборони РФ)",
+     "url": "https://lenta.ru/news/2026/12/24/minoborony-raskrylo-kolichestvo-narusheniy-rozhdestvenskogo-peremiriya-so-storony-vsu/"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+    },
+    {
+     "name": "CBS News / AP",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    }
+   ]
+  }
+ ],
+ "extension": {
+  "text_uk": "Київ пропонує продовжити тишу без перерв; Кремль каже, що такого обговорення немає.",
+  "urls": [
+   "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
+   "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+   "https://www.yahoo.com/news/world/articles/kremlin-claims-knows-nothing-us-110000656.html"
+  ]
+ },
+ "earlier_2026": [
+  {
+   "name_uk": "Великоднє перемир’я, квітень 2026",
+   "start": "2026-04-11T16:00:00+03:00",
+   "end": "2026-04-13T00:00:00+03:00",
+   "end_note": "Кінець обчислено з тривалості 32 години; у джерелі вказано лише дату 13 квітня.",
+   "announced_uk": "Україна пропонувала паузу раніше; часові рамки визначив Путін.",
+   "ukraine_says": "Заявила про 469 порушень з боку РФ, переважно дронові атаки (можливо, проміжна цифра).",
+   "russia_says": "Також заявила про порушення з боку України; кількості в джерелі немає.",
+   "confirmed_by_two": false,
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/April_2026_Russo-Ukrainian_truce"
+    }
+   ]
+  },
+  {
+   "name_uk": "Перемир’я 9–11 травня 2026",
+   "start": "2026-05-09",
+   "end": "2026-05-11",
+   "announced_uk": "Оголосив Трамп 8 травня; Київ і Москва підтвердили. Домовленість передбачала обмін 1000 на 1000 полонених.",
+   "ukraine_says": "Звинувачувала РФ у порушеннях; цифр у відкритих нами джерелах немає.",
+   "russia_says": "Звинувачувала Україну в порушеннях; цифр у відкритих нами джерелах немає.",
+   "confirmed_by_two": true,
+   "confirmed_note": "Двома джерелами підтверджено дати; взаємні звинувачення саме щодо 9–11 травня — лише Wikipedia.",
+   "sources": [
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/05/08/russia-and-ukraine-agree-to-us-brokered-ceasefire-this-weekend-a92721"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/May_2026_Russo-Ukrainian_truce"
+    }
+   ]
+  }
+ ]
+}

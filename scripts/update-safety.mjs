@@ -82,6 +82,9 @@ async function main() {
       nameUk: cityKey === 'kyiv' ? 'Київ' : 'Одеса',
       historical,
       forecast,
+      forecastYearly: cityData.forecastYearly || null,
+      sources: cityData.sources || {},
+      flags: cityData.flags || {},
     };
   }
 
@@ -93,6 +96,8 @@ async function main() {
     currentExcludedMonth: currentMonth,
     source: raw.source || 'Файл даних автора проєкту',
     sourceUrl: raw.sourceUrl || null,
+    dataAsOf: raw.dataAsOf || null,
+    forecastMade: raw.forecastMade || null,
     methodology: raw.methodology || {
       summary: 'Помісячні бали небезпеки для Києва та Одеси з 2022 року та прогноз на 2027–2028.',
       citiesIncluded: ['Київ', 'Одеса'],

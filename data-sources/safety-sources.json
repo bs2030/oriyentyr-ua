@@ -1,0 +1,235 @@
+{
+ "kyiv": {
+  "sources": {
+   "alerts": [
+    {
+     "name": "Апостроф, передрук на my.ua (з посиланням на Я. Железняка)",
+     "url": "https://my.ua/uk/news/cluster/2026-12-01-u-kiievi-za-listopad-prolunali-192-povitriani-trivogi-skilki-chasu-trivala-nebezpeka",
+     "date": "2026-12-01"
+    }
+   ],
+   "strikes": [
+    {
+     "name": "Слово і діло (07.11; КМВА, мер)",
+     "url": "https://www.slovoidilo.ua/2026/11/07/novyna/bezpeka/kyyiv-masovano-obstrilyaly-balistykoyu-vidomo",
+     "date": "2026-11-07"
+    },
+    {
+     "name": "РБК-Україна (20.11; КМВА)",
+     "url": "https://www.rbc.ua/rus/news/vdvichi-zrosla-kilkist-zhertv-cherez-udar-1795164849.html",
+     "date": "2026-11-20"
+    },
+    {
+     "name": "Слово і діло (28.11; КМВА, мер)",
+     "url": "https://www.slovoidilo.ua/2026/11/28/novyna/bezpeka/vnaslidok-ataky-rosijskyx-bpla-kyyevi-poshkodzheno-administratyvnu-budivlyu-ye-zahybla",
+     "date": "2026-11-28"
+    }
+   ],
+   "deaths": [
+    {
+     "name": "РБК-Україна (КМВА, 6 загиблих 20.11)",
+     "url": "https://www.rbc.ua/rus/news/vdvichi-zrosla-kilkist-zhertv-cherez-udar-1795164849.html",
+     "date": "2026-11-20"
+    },
+    {
+     "name": "Слово і діло (1 загибла 28.11)",
+     "url": "https://www.slovoidilo.ua/2026/11/28/novyna/bezpeka/vnaslidok-ataky-rosijskyx-bpla-kyyevi-poshkodzheno-administratyvnu-budivlyu-ye-zahybla",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "ООН, HRMMU, оновлення за листопад 2026 (3 загиблих 20.11)",
+     "url": "https://ukraine.un.org/en/download/223309/328089",
+     "date": "2026-12-16"
+    }
+   ],
+   "power": [
+    {
+     "name": "Kyiv.News (з посиланням на Sud.ua і ДТЕК Київські електромережі)",
+     "url": "https://kyiv.news/energy/vidkliuchennia-svitla-26-lystopada-hrafiky/",
+     "date": "2026-11-26"
+    }
+   ],
+   "water": [
+    {
+     "name": "Радіо Свобода (КМДА, Київводоканал, мер)",
+     "url": "https://docs.rferl.org/uk-ua/2026/11/04/pdf/33890218/a1081c87d0314ad5b0ebab3358aceac6.pdf",
+     "date": "2026-11-04"
+    },
+    {
+     "name": "Факти ICTV (мер, Київводоканал)",
+     "url": "https://fakty.com.ua/ua/ukraine/20261107-u-kyyevi-duzhe-skladna-sytuatsiya-zi-svitlom-ta-vodoyu-pislya-ataky-rf-klychko/",
+     "date": "2026-11-07"
+    }
+   ],
+   "heat": [
+    {
+     "name": "Факти ICTV (мер, 60%)",
+     "url": "https://fakty.com.ua/ua/ukraine/20261107-u-kyyevi-duzhe-skladna-sytuatsiya-zi-svitlom-ta-vodoyu-pislya-ataky-rf-klychko/",
+     "date": "2026-11-07"
+    },
+    {
+     "name": "Обозреватель (мер, 99%)",
+     "url": "https://www.obozrevatel.com/ukr/section-zhizn-stolitsyi/news-skilky-budynkiv-u-kyyevi-zalyshayutsya-bez-opalennya-klychko-utochnyv-kilkist-13-11-2026.html",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  "flags": {
+   "alerts": "Дві публікації збігаються, але знайдене джерело — народний депутат, а не міська адміністрація.",
+   "strikes": "З шести днів незалежно підтверджено три.",
+   "deaths": "Міська влада: 7. ООН за 20 листопада подає 3 загиблих, а місто — 6.",
+   "power": "Середні 9,5 год на добу не підтверджено: за 26 листопада знайдено 8,1 год.",
+   "water": "Рівень підтверджено.",
+   "heat": "Перебої підтверджено, кількість 2400 будинків — ні."
+  }
+ },
+ "odesa": {
+  "sources": {
+   "alerts": [
+    {
+     "name": "Відкритий архів тривог, Одеський район",
+     "url": "https://github.com/Vadimkin/ukrainian-air-raid-sirens-dataset",
+     "date": "2026-12-24"
+    }
+   ],
+   "strikes": [
+    {
+     "name": "Інтерфакс-Україна (з посиланням на Одеську МВА)",
+     "url": "https://interfax.com.ua/news/general/1229403.html",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "Контекст-Причорномор'я (Одеська МВА)",
+     "url": "https://prichernomorie.com.ua/odessa/news/officials/2026-11-04/249719.php",
+     "date": "2026-11-04"
+    },
+    {
+     "name": "Слово і Діло (Одеська ОВА)",
+     "url": "https://www.slovoidilo.ua/2026/11/09/novyna/suspilstvo/voroh-zavdav-udaru-po-infrastrukturi-odesy-ye-zahybli-ta-vazhkoporanenyj",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Контекст-Причорномор'я (Одеська ОВА)",
+     "url": "https://prichernomorie.com.ua/odessa/news/extreme/2026-11-12/249920.php",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "АрміяInform (ДСНС)",
+     "url": "https://armyinform.com.ua/2026/11/13/v%c2%a0odesi-cherez-ataku-rf%c2%a0dvoye-zagyblyh-ye%c2%a0postrazhdali/",
+     "date": "2026-11-13"
+    },
+    {
+     "name": "Контекст-Причорномор'я (Одеська ОВА)",
+     "url": "https://prichernomorie.com.ua/odessa/news/officials/2026-11-15/249974.php",
+     "date": "2026-11-15"
+    },
+    {
+     "name": "Суспільне Одеса (Одеська ОВА, ДСНС, прокуратура)",
+     "url": "https://suspilne.media/odesa/1454552-udarnou-hvileu-mene-led-ne-vbilo-naslidki-rosijskih-atak-na-odesu-18-listopada/",
+     "date": "2026-11-18"
+    },
+    {
+     "name": "РБК-Україна (Одеська ОВА, ДТЕК)",
+     "url": "https://www.rbc.ua/rus/news/rf-masovano-atakuvala-odesu-postrazhdali-1795608885.html",
+     "date": "2026-11-25"
+    },
+    {
+     "name": "Слово і Діло (Одеська ОВА)",
+     "url": "https://www.slovoidilo.ua/2026/11/26/novyna/bezpeka/vijska-rf-vdaryly-po-cyvilnij-infrastrukturi-odesy-ye-zhertva",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "Суспільне Одеса (Одеська обласна прокуратура)",
+     "url": "https://suspilne.media/odesa/1458924-prokuratura-rozslidue-ataku-rf-na-odesu-ta-oblast-zaginula-zinka-patero-travmovanih/",
+     "date": "2026-11-29"
+    }
+   ],
+   "deaths": [
+    {
+     "name": "Слово і Діло (Одеська ОВА)",
+     "url": "https://www.slovoidilo.ua/2026/11/09/novyna/suspilstvo/voroh-zavdav-udaru-po-infrastrukturi-odesy-ye-zahybli-ta-vazhkoporanenyj",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "АрміяInform (ДСНС)",
+     "url": "https://armyinform.com.ua/2026/11/13/v%c2%a0odesi-cherez-ataku-rf%c2%a0dvoye-zagyblyh-ye%c2%a0postrazhdali/",
+     "date": "2026-11-13"
+    },
+    {
+     "name": "Суспільне Одеса (Одеська ОВА, ДСНС, прокуратура)",
+     "url": "https://suspilne.media/odesa/1454552-udarnou-hvileu-mene-led-ne-vbilo-naslidki-rosijskih-atak-na-odesu-18-listopada/",
+     "date": "2026-11-18"
+    },
+    {
+     "name": "Слово і Діло (Одеська ОВА)",
+     "url": "https://www.slovoidilo.ua/2026/11/26/novyna/bezpeka/vijska-rf-vdaryly-po-cyvilnij-infrastrukturi-odesy-ye-zhertva",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "Суспільне Одеса (Одеська обласна прокуратура)",
+     "url": "https://suspilne.media/odesa/1458924-prokuratura-rozslidue-ataku-rf-na-odesu-ta-oblast-zaginula-zinka-patero-travmovanih/",
+     "date": "2026-11-29"
+    },
+    {
+     "name": "УВКПЛ ООН / HRMMU, Захист цивільних, листопад 2026 (PDF, англ.)",
+     "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/Ukraine_protection_of_civilians_in_armed_conflict_November_ENG.pdf",
+     "date": "2026-12-16"
+    }
+   ],
+   "power": [
+    {
+     "name": "Думська (Укренерго, ДТЕК)",
+     "url": "https://dumskaya.net/news/totalnyy-blekaut-vsya-odessa-ostalas-bez-sveta-i-192719/ua/",
+     "date": "2026-11-20"
+    },
+    {
+     "name": "Vgorode Одеса (Міненерго, ДТЕК, Одеська ОВА)",
+     "url": "https://od.vgorode.ua/ukr/news/kommunalka/a1292778-blekaut-v-odesi-ta-na-odeshchini-shcho-kazhut-u-minenerho-dtek-i-ova",
+     "date": "2026-11-21"
+    },
+    {
+     "name": "Культурометр Одеса (ДТЕК Одеські електромережі, міська рада)",
+     "url": "https://culturemeter.od.ua/uk/odesa-tretyu-dobu-bez-svitla-v-meriyi-povidomyly-shcho-zazhyvyly-krytychnu-infrastrukturu-255751/",
+     "date": "2026-11-23"
+    },
+    {
+     "name": "РБК-Україна (Одеська ОВА, ДТЕК)",
+     "url": "https://www.rbc.ua/rus/news/rf-masovano-atakuvala-odesu-postrazhdali-1795608885.html",
+     "date": "2026-11-25"
+    }
+   ],
+   "water": [
+    {
+     "name": "Думська (Укренерго, ДТЕК)",
+     "url": "https://dumskaya.net/news/totalnyy-blekaut-vsya-odessa-ostalas-bez-sveta-i-192719/ua/",
+     "date": "2026-11-20"
+    },
+    {
+     "name": "Культурометр Одеса (ДТЕК Одеські електромережі, міська рада)",
+     "url": "https://culturemeter.od.ua/uk/odesa-tretyu-dobu-bez-svitla-v-meriyi-povidomyly-shcho-zazhyvyly-krytychnu-infrastrukturu-255751/",
+     "date": "2026-11-23"
+    }
+   ],
+   "heat": [
+    {
+     "name": "Резонанс",
+     "url": "https://resonance.ua/ponad-tysyacha-budynkiv-odesi-znovu-2/",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "Культурометр Одеса (ДТЕК Одеські електромережі, міська рада)",
+     "url": "https://culturemeter.od.ua/uk/odesa-tretyu-dobu-bez-svitla-v-meriyi-povidomyly-shcho-zazhyvyly-krytychnu-infrastrukturu-255751/",
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  "flags": {
+   "alerts": "180 год — оцінка. В архіві за 2–30 листопада — 89 год по району. З такою цифрою загальний бал був би 6,4, а не 7,1.",
+   "strikes": "У даних 8 днів, у повідомленнях знайдено щонайменше 10.",
+   "deaths": "Обласна влада: 11. ООН за 18 листопада подає 3 загиблих, а область — 4.",
+   "power": "Рівень підтверджено. Середні 12 год на добу — ні.",
+   "water": "На піку блекауту без води була більшість міста, це відповідало б рівню 3.",
+   "heat": "Джерело — місцеве видання, воно пояснює це технічною аварією."
+  }
+ }
+}

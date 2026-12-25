@@ -1,0 +1,4231 @@
+{
+ "source": "Методика та дані автора проєкту",
+ "dataAsOf": "2026-12-06",
+ "forecastMade": "2026-10-28",
+ "methodology": {
+  "summary": "Бал 0–10: удари 25%, тривоги 20%, загиблі 20%, світло 15%, вода 10%, опалення 10%. Що вищий бал, то небезпечніше."
+ },
+ "cities": {
+  "kyiv": {
+   "historical": [
+    {
+     "month": "2022-02",
+     "alerts": 2,
+     "strikes": 10,
+     "deaths": 10,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 5.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 16,
+      "alerts_h": 8,
+      "attack_days": 4,
+      "massive": null,
+      "killed": 9,
+      "injured": 47,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "оцінка",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-03",
+     "alerts": 9.1,
+     "strikes": 10,
+     "deaths": 10,
+     "power": 2.5,
+     "water": 0,
+     "heat": 2.5,
+     "score": 6.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 194,
+      "alerts_h": 226.1,
+      "attack_days": 10,
+      "massive": null,
+      "killed": 56,
+      "injured": 250,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 1,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок/оцінка",
+      "strikes": "факт",
+      "deaths": "розрахунок/оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-04",
+     "alerts": 2.9,
+     "strikes": 0.8,
+     "deaths": 1.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 73,
+      "alerts_h": 69.1,
+      "attack_days": 2,
+      "massive": 0,
+      "killed": 1,
+      "injured": 6.5,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт/оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-05",
+     "alerts": 2.8,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.6,
+     "noData": [],
+     "raw": {
+      "alerts_n": 75,
+      "alerts_h": 70,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-06",
+     "alerts": 2,
+     "strikes": 1.4,
+     "deaths": 1.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 56,
+      "alerts_h": 48,
+      "attack_days": 2,
+      "massive": 0.5,
+      "killed": 1,
+      "injured": 6.5,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-07",
+     "alerts": 1.4,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 33,
+      "alerts_h": 35.9,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "оцінка",
+      "deaths": "оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-08",
+     "alerts": 1.2,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 43,
+      "alerts_h": 30.6,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "оцінка",
+      "deaths": "оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-09",
+     "alerts": 0.6,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 25,
+      "alerts_h": 14.7,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "оцінка",
+      "deaths": "оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-10",
+     "alerts": 3.1,
+     "strikes": 3.9,
+     "deaths": 6.5,
+     "power": 7.5,
+     "water": 10,
+     "heat": 2.5,
+     "score": 5.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 55,
+      "alerts_h": 77.7,
+      "attack_days": 4,
+      "massive": 2,
+      "killed": 12,
+      "injured": 53,
+      "power_lvl": 3,
+      "power_h": 4,
+      "water_lvl": 3,
+      "heat_lvl": 1,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-11",
+     "alerts": 1,
+     "strikes": 3.6,
+     "deaths": 4.1,
+     "power": 10,
+     "water": 10,
+     "heat": 10,
+     "score": 5.4,
+     "noData": [],
+     "raw": {
+      "alerts_n": 16,
+      "alerts_h": 23.5,
+      "attack_days": 3,
+      "massive": 2,
+      "killed": 4,
+      "injured": 11,
+      "power_lvl": 4,
+      "power_h": 9,
+      "water_lvl": 3,
+      "heat_lvl": 4,
+      "heat_buildings": 8000
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-12",
+     "alerts": 1.7,
+     "strikes": 6.8,
+     "deaths": 1.8,
+     "power": 10,
+     "water": 10,
+     "heat": 7.5,
+     "score": 5.6,
+     "noData": [],
+     "raw": {
+      "alerts_n": 26,
+      "alerts_h": 41.7,
+      "attack_days": 5.5,
+      "massive": 4,
+      "killed": 1,
+      "injured": 23,
+      "power_lvl": 4,
+      "power_h": 14.5,
+      "water_lvl": 3,
+      "heat_lvl": 3,
+      "heat_buildings": 3000
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-01",
+     "alerts": 1.4,
+     "strikes": 3.7,
+     "deaths": 2.3,
+     "power": 7.5,
+     "water": 0,
+     "heat": 0,
+     "score": 2.8,
+     "noData": [],
+     "raw": {
+      "alerts_n": 18,
+      "alerts_h": 33.8,
+      "attack_days": 3.5,
+      "massive": 2,
+      "killed": 1.5,
+      "injured": 3.5,
+      "power_lvl": 3,
+      "power_h": 10,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-02",
+     "alerts": 1.6,
+     "strikes": 1.7,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 27,
+      "alerts_h": 35,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 2,
+      "power_h": 4,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-03",
+     "alerts": 2.1,
+     "strikes": 1.9,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 7.5,
+     "score": 2.4,
+     "noData": [],
+     "raw": {
+      "alerts_n": 36,
+      "alerts_h": 51.5,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 0,
+      "injured": 2,
+      "power_lvl": 2,
+      "power_h": 6,
+      "water_lvl": 0,
+      "heat_lvl": 3,
+      "heat_buildings": 4900
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-04",
+     "alerts": 0.5,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 9,
+      "alerts_h": 10.8,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-05",
+     "alerts": 2.7,
+     "strikes": 10,
+     "deaths": 2.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 3.6,
+     "noData": [],
+     "raw": {
+      "alerts_n": 33,
+      "alerts_h": 67.2,
+      "attack_days": 17.5,
+      "massive": 17.5,
+      "killed": 2,
+      "injured": 10,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-06",
+     "alerts": 1.5,
+     "strikes": 9,
+     "deaths": 5.6,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 3.7,
+     "noData": [],
+     "raw": {
+      "alerts_n": 28,
+      "alerts_h": 35.8,
+      "attack_days": 6,
+      "massive": 5.5,
+      "killed": 8,
+      "injured": 28,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-07",
+     "alerts": 1,
+     "strikes": 2.3,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.8,
+     "noData": [],
+     "raw": {
+      "alerts_n": 23,
+      "alerts_h": 23.8,
+      "attack_days": 6,
+      "massive": 0,
+      "killed": 0,
+      "injured": 1,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-08",
+     "alerts": 1.5,
+     "strikes": 1.5,
+     "deaths": 2.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 45,
+      "alerts_h": 36.9,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 2,
+      "injured": 3,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-09",
+     "alerts": 0.8,
+     "strikes": 1.6,
+     "deaths": 0,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 0.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 17,
+      "alerts_h": 19.7,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 0,
+      "injured": 7,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-10",
+     "alerts": 0.2,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0,
+     "noData": [],
+     "raw": {
+      "alerts_n": 6,
+      "alerts_h": 5.5,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "оцінка",
+      "deaths": "оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-11",
+     "alerts": 1.6,
+     "strikes": 1.6,
+     "deaths": 0,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 23,
+      "alerts_h": 37.6,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 0,
+      "injured": 3.5,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-12",
+     "alerts": 1.8,
+     "strikes": 7,
+     "deaths": 8.9,
+     "power": 1.3,
+     "water": 0,
+     "heat": 0,
+     "score": 4.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 37,
+      "alerts_h": 43.5,
+      "attack_days": 9,
+      "massive": 3,
+      "killed": 32.5,
+      "injured": 91.5,
+      "power_lvl": 0.5,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-01",
+     "alerts": 1.8,
+     "strikes": 3.1,
+     "deaths": 4.1,
+     "power": 2.5,
+     "water": 3.3,
+     "heat": 0,
+     "score": 2.7,
+     "noData": [],
+     "raw": {
+      "alerts_n": 35,
+      "alerts_h": 44.5,
+      "attack_days": 2,
+      "massive": 2,
+      "killed": 4,
+      "injured": 72,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 1,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-02",
+     "alerts": 0.8,
+     "strikes": 2.1,
+     "deaths": 4.9,
+     "power": 0,
+     "water": 0,
+     "heat": 2.5,
+     "score": 1.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 16,
+      "alerts_h": 18.4,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 6,
+      "injured": 38.5,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 1,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-03",
+     "alerts": 1.1,
+     "strikes": 1.9,
+     "deaths": 0,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 39,
+      "alerts_h": 28,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 0,
+      "injured": 24.5,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-04",
+     "alerts": 0.8,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 0.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 25,
+      "alerts_h": 20.4,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "оцінка",
+      "deaths": "оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-05",
+     "alerts": 1,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 37,
+      "alerts_h": 24.2,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 2,
+      "power_h": 3,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-06",
+     "alerts": 1.2,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 7.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 36,
+      "alerts_h": 29,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": 0,
+      "injured": null,
+      "power_lvl": 3,
+      "power_h": 10.5,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-07",
+     "alerts": 1.4,
+     "strikes": 4.3,
+     "deaths": 9,
+     "power": 7.5,
+     "water": 0,
+     "heat": 0,
+     "score": 4.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 46,
+      "alerts_h": 34.6,
+      "attack_days": 8,
+      "massive": 1,
+      "killed": 33,
+      "injured": 121,
+      "power_lvl": 3,
+      "power_h": 8.5,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-08",
+     "alerts": 1.9,
+     "strikes": 1.5,
+     "deaths": 0,
+     "power": 5,
+     "water": 6.7,
+     "heat": 0,
+     "score": 2.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 63,
+      "alerts_h": 47.6,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 0,
+      "injured": 1,
+      "power_lvl": 2,
+      "power_h": 4,
+      "water_lvl": 2,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-09",
+     "alerts": 2.1,
+     "strikes": 2,
+     "deaths": 0,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 39,
+      "alerts_h": 50.2,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 0,
+      "injured": 3,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-10",
+     "alerts": 3.2,
+     "strikes": 7.7,
+     "deaths": 1.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 54,
+      "alerts_h": 79.7,
+      "attack_days": 20,
+      "massive": 0,
+      "killed": 1,
+      "injured": 16,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт/розрахунок",
+      "deaths": "факт/оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-11",
+     "alerts": 4.9,
+     "strikes": 6,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 3.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 63,
+      "alerts_h": 116.4,
+      "attack_days": 9,
+      "massive": 2,
+      "killed": 0,
+      "injured": 4.5,
+      "power_lvl": 2,
+      "power_h": 9.5,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-12",
+     "alerts": 2,
+     "strikes": 2.5,
+     "deaths": 1.8,
+     "power": 5,
+     "water": 0,
+     "heat": 5,
+     "score": 2.6,
+     "noData": [],
+     "raw": {
+      "alerts_n": 49,
+      "alerts_h": 49.2,
+      "attack_days": 2,
+      "massive": 1.5,
+      "killed": 1,
+      "injured": 8,
+      "power_lvl": 2,
+      "power_h": 2,
+      "water_lvl": 0,
+      "heat_lvl": 2,
+      "heat_buildings": 630
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-01",
+     "alerts": 2.1,
+     "strikes": 1.9,
+     "deaths": 4.6,
+     "power": 1.3,
+     "water": 3.3,
+     "heat": 0,
+     "score": 2.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 60,
+      "alerts_h": 53.1,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 5,
+      "injured": 10,
+      "power_lvl": 0.5,
+      "power_h": 0,
+      "water_lvl": 1,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-02",
+     "alerts": 5.4,
+     "strikes": 1.7,
+     "deaths": 1.8,
+     "power": 1.3,
+     "water": 0,
+     "heat": 0,
+     "score": 2.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 44,
+      "alerts_h": 121.8,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 1,
+      "injured": 4,
+      "power_lvl": 0.5,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-03",
+     "alerts": 2.8,
+     "strikes": 0.8,
+     "deaths": 3.5,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 35,
+      "alerts_h": 69,
+      "attack_days": 2,
+      "massive": 0,
+      "killed": 3,
+      "injured": 10,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-04",
+     "alerts": 1.8,
+     "strikes": 2,
+     "deaths": 6.9,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 46,
+      "alerts_h": 43.7,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 14,
+      "injured": 92.5,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-05",
+     "alerts": 2.2,
+     "strikes": 4.1,
+     "deaths": 2.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 38,
+      "alerts_h": 53.6,
+      "attack_days": 3,
+      "massive": 2.5,
+      "killed": 2,
+      "injured": 31.5,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-06",
+     "alerts": 3,
+     "strikes": 6.4,
+     "deaths": 9.6,
+     "power": 1.3,
+     "water": 0,
+     "heat": 0,
+     "score": 4.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 35,
+      "alerts_h": 71.5,
+      "attack_days": 4,
+      "massive": 4,
+      "killed": 43,
+      "injured": 211,
+      "power_lvl": 0.5,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-07",
+     "alerts": 3.1,
+     "strikes": 6.6,
+     "deaths": 9.2,
+     "power": 1.3,
+     "water": 0,
+     "heat": 2.5,
+     "score": 4.6,
+     "noData": [],
+     "raw": {
+      "alerts_n": 49,
+      "alerts_h": 77.4,
+      "attack_days": 5,
+      "massive": 4,
+      "killed": 36.5,
+      "injured": 231,
+      "power_lvl": 0.5,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 1,
+      "heat_buildings": 500
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-08",
+     "alerts": 1.8,
+     "strikes": 1.5,
+     "deaths": 8.3,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2.4,
+     "noData": [],
+     "raw": {
+      "alerts_n": 47,
+      "alerts_h": 45.6,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 25,
+      "injured": 56.5,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-09",
+     "alerts": 2.7,
+     "strikes": 3.2,
+     "deaths": 5.1,
+     "power": 1.3,
+     "water": 0,
+     "heat": 0,
+     "score": 2.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 46,
+      "alerts_h": 63.6,
+      "attack_days": 2,
+      "massive": 2,
+      "killed": 6.5,
+      "injured": 30,
+      "power_lvl": 0.5,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-10",
+     "alerts": 2.1,
+     "strikes": 5,
+     "deaths": 5.3,
+     "power": 7.5,
+     "water": 6.7,
+     "heat": 0,
+     "score": 4.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 46,
+      "alerts_h": 53.1,
+      "attack_days": 4,
+      "massive": 3,
+      "killed": 7,
+      "injured": 70,
+      "power_lvl": 3,
+      "power_h": 6,
+      "water_lvl": 2,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-11",
+     "alerts": 2,
+     "strikes": 4.8,
+     "deaths": 7.4,
+     "power": 10,
+     "water": 0,
+     "heat": 5,
+     "score": 5.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 41,
+      "alerts_h": 48.1,
+      "attack_days": 3,
+      "massive": 3,
+      "killed": 17,
+      "injured": 88.5,
+      "power_lvl": 4,
+      "power_h": 11.5,
+      "water_lvl": 0,
+      "heat_lvl": 2,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-12",
+     "alerts": 1.6,
+     "strikes": 1.9,
+     "deaths": 1.8,
+     "power": 10,
+     "water": 6.7,
+     "heat": 7.5,
+     "score": 4.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 24,
+      "alerts_h": 39.7,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 1,
+      "injured": 36.5,
+      "power_lvl": 4,
+      "power_h": 11,
+      "water_lvl": 2,
+      "heat_lvl": 3,
+      "heat_buildings": 2600
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-01",
+     "alerts": 2.4,
+     "strikes": 6,
+     "deaths": 4.8,
+     "power": 10,
+     "water": 10,
+     "heat": 10,
+     "score": 6.4,
+     "noData": [],
+     "raw": {
+      "alerts_n": 58,
+      "alerts_h": 58.4,
+      "attack_days": 5,
+      "massive": 3.5,
+      "killed": 5.5,
+      "injured": 29.5,
+      "power_lvl": 4,
+      "power_h": 18,
+      "water_lvl": 3,
+      "heat_lvl": 4,
+      "heat_buildings": 6000
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-02",
+     "alerts": 2,
+     "strikes": 4.5,
+     "deaths": 0,
+     "power": 10,
+     "water": 1.7,
+     "heat": 7.5,
+     "score": 3.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 41,
+      "alerts_h": 44.3,
+      "attack_days": 3,
+      "massive": 2.5,
+      "killed": 0,
+      "injured": 3,
+      "power_lvl": 4,
+      "power_h": 14,
+      "water_lvl": 0.5,
+      "heat_lvl": 3,
+      "heat_buildings": 3700
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-03",
+     "alerts": 1.4,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 5,
+     "water": 6.7,
+     "heat": 7.5,
+     "score": 2.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 39,
+      "alerts_h": 34.2,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 2,
+      "power_h": 4.5,
+      "water_lvl": 2,
+      "heat_lvl": 3,
+      "heat_buildings": 1100
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-04",
+     "alerts": 1,
+     "strikes": 2,
+     "deaths": 4.1,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 35,
+      "alerts_h": 24.4,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 4,
+      "injured": 54,
+      "power_lvl": 1,
+      "power_h": null,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-05",
+     "alerts": 2.1,
+     "strikes": 4.3,
+     "deaths": 8.4,
+     "power": 2.5,
+     "water": 6.7,
+     "heat": 0,
+     "score": 4.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 58,
+      "alerts_h": 51,
+      "attack_days": 5,
+      "massive": 2,
+      "killed": 26,
+      "injured": 102,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 2,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-06",
+     "alerts": 1.3,
+     "strikes": 3.2,
+     "deaths": 6.3,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 2.7,
+     "noData": [],
+     "raw": {
+      "alerts_n": 46,
+      "alerts_h": 32.4,
+      "attack_days": 2,
+      "massive": 2,
+      "killed": 11,
+      "injured": 112,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-07",
+     "alerts": 2,
+     "strikes": 3.9,
+     "deaths": 10,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 3.7,
+     "noData": [],
+     "raw": {
+      "alerts_n": 58,
+      "alerts_h": 49.6,
+      "attack_days": 4,
+      "massive": 2,
+      "killed": 54,
+      "injured": 202,
+      "power_lvl": 1,
+      "power_h": null,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-08",
+     "alerts": 4.1,
+     "strikes": 6.6,
+     "deaths": 8.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 4.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 121,
+      "alerts_h": 102.2,
+      "attack_days": 8,
+      "massive": 3,
+      "killed": 31,
+      "injured": 106,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-09",
+     "alerts": 10,
+     "strikes": 10,
+     "deaths": 8.9,
+     "power": 2.5,
+     "water": 6.7,
+     "heat": 0,
+     "score": 7.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 190,
+      "alerts_h": 242.6,
+      "attack_days": 22,
+      "massive": 3,
+      "killed": 32,
+      "injured": 340,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 2,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок/факт",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-10",
+     "alerts": 8,
+     "strikes": 10,
+     "deaths": 7.4,
+     "power": 10,
+     "water": 6.7,
+     "heat": 5,
+     "score": 8.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 219,
+      "alerts_h": 198,
+      "attack_days": 18,
+      "massive": 5,
+      "killed": 17,
+      "injured": 147,
+      "power_lvl": 4,
+      "power_h": 7,
+      "water_lvl": 2,
+      "heat_lvl": 2,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "факт",
+      "strikes": "розрахунок",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-11",
+     "alerts": 5.8,
+     "strikes": 3.6,
+     "deaths": 5.3,
+     "power": 7.5,
+     "water": 6.7,
+     "heat": 7.5,
+     "score": 5.7,
+     "noData": [],
+     "raw": {
+      "alerts_n": 192,
+      "alerts_h": 138.5,
+      "attack_days": 6,
+      "massive": 1,
+      "killed": 7,
+      "injured": 24,
+      "power_lvl": 3,
+      "power_h": 9.5,
+      "water_lvl": 2,
+      "heat_lvl": 3,
+      "heat_buildings": 2400
+     },
+     "basis": {
+      "alerts": "факт",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    }
+   ],
+   "forecast": [
+    {
+     "month": "2027-01",
+     "scenario": "war",
+     "score": 7.9
+    },
+    {
+     "month": "2027-04",
+     "scenario": "war",
+     "score": 6
+    },
+    {
+     "month": "2027-07",
+     "scenario": "war",
+     "score": 6.8
+    },
+    {
+     "month": "2027-10",
+     "scenario": "war",
+     "score": 9
+    },
+    {
+     "month": "2028-01",
+     "scenario": "war",
+     "score": 7.9
+    },
+    {
+     "month": "2028-04",
+     "scenario": "war",
+     "score": 6
+    },
+    {
+     "month": "2028-07",
+     "scenario": "war",
+     "score": 6.8
+    },
+    {
+     "month": "2028-10",
+     "scenario": "war",
+     "score": 9
+    },
+    {
+     "month": "2027-01",
+     "scenario": "cease",
+     "score": 7.9
+    },
+    {
+     "month": "2027-04",
+     "scenario": "cease",
+     "score": 1.1
+    },
+    {
+     "month": "2027-07",
+     "scenario": "cease",
+     "score": 0.3
+    },
+    {
+     "month": "2027-10",
+     "scenario": "cease",
+     "score": 0.9
+    },
+    {
+     "month": "2028-01",
+     "scenario": "cease",
+     "score": 0.5
+    },
+    {
+     "month": "2028-04",
+     "scenario": "cease",
+     "score": 0.1
+    },
+    {
+     "month": "2028-07",
+     "scenario": "cease",
+     "score": 0.1
+    },
+    {
+     "month": "2028-10",
+     "scenario": "cease",
+     "score": 0.3
+    }
+   ],
+   "forecastYearly": {
+    "2027": {
+     "cease": [
+      1.7,
+      2.9,
+      3.8
+     ],
+     "war": [
+      5.5,
+      6.5,
+      7.4
+     ]
+    },
+    "2028": {
+     "cease": [
+      0.2,
+      0.5,
+      1.4
+     ],
+     "war": [
+      5.5,
+      6.5,
+      7.5
+     ]
+    }
+   },
+   "sources": {
+    "alerts": [
+     {
+      "name": "Апостроф, передрук на my.ua (з посиланням на Я. Железняка)",
+      "url": "https://my.ua/uk/news/cluster/2026-12-01-u-kiievi-za-listopad-prolunali-192-povitriani-trivogi-skilki-chasu-trivala-nebezpeka",
+      "date": "2026-12-01"
+     }
+    ],
+    "strikes": [
+     {
+      "name": "Слово і діло (07.11; КМВА, мер)",
+      "url": "https://www.slovoidilo.ua/2026/11/07/novyna/bezpeka/kyyiv-masovano-obstrilyaly-balistykoyu-vidomo",
+      "date": "2026-11-07"
+     },
+     {
+      "name": "РБК-Україна (20.11; КМВА)",
+      "url": "https://www.rbc.ua/rus/news/vdvichi-zrosla-kilkist-zhertv-cherez-udar-1795164849.html",
+      "date": "2026-11-20"
+     },
+     {
+      "name": "Слово і діло (28.11; КМВА, мер)",
+      "url": "https://www.slovoidilo.ua/2026/11/28/novyna/bezpeka/vnaslidok-ataky-rosijskyx-bpla-kyyevi-poshkodzheno-administratyvnu-budivlyu-ye-zahybla",
+      "date": "2026-11-28"
+     }
+    ],
+    "deaths": [
+     {
+      "name": "РБК-Україна (КМВА, 6 загиблих 20.11)",
+      "url": "https://www.rbc.ua/rus/news/vdvichi-zrosla-kilkist-zhertv-cherez-udar-1795164849.html",
+      "date": "2026-11-20"
+     },
+     {
+      "name": "Слово і діло (1 загибла 28.11)",
+      "url": "https://www.slovoidilo.ua/2026/11/28/novyna/bezpeka/vnaslidok-ataky-rosijskyx-bpla-kyyevi-poshkodzheno-administratyvnu-budivlyu-ye-zahybla",
+      "date": "2026-11-28"
+     },
+     {
+      "name": "ООН, HRMMU, оновлення за листопад 2026 (3 загиблих 20.11)",
+      "url": "https://ukraine.un.org/en/download/223309/328089",
+      "date": "2026-12-16"
+     }
+    ],
+    "power": [
+     {
+      "name": "Kyiv.News (з посиланням на Sud.ua і ДТЕК Київські електромережі)",
+      "url": "https://kyiv.news/energy/vidkliuchennia-svitla-26-lystopada-hrafiky/",
+      "date": "2026-11-26"
+     }
+    ],
+    "water": [
+     {
+      "name": "Радіо Свобода (КМДА, Київводоканал, мер)",
+      "url": "https://docs.rferl.org/uk-ua/2026/11/04/pdf/33890218/a1081c87d0314ad5b0ebab3358aceac6.pdf",
+      "date": "2026-11-04"
+     },
+     {
+      "name": "Факти ICTV (мер, Київводоканал)",
+      "url": "https://fakty.com.ua/ua/ukraine/20261107-u-kyyevi-duzhe-skladna-sytuatsiya-zi-svitlom-ta-vodoyu-pislya-ataky-rf-klychko/",
+      "date": "2026-11-07"
+     }
+    ],
+    "heat": [
+     {
+      "name": "Факти ICTV (мер, 60%)",
+      "url": "https://fakty.com.ua/ua/ukraine/20261107-u-kyyevi-duzhe-skladna-sytuatsiya-zi-svitlom-ta-vodoyu-pislya-ataky-rf-klychko/",
+      "date": "2026-11-07"
+     },
+     {
+      "name": "Обозреватель (мер, 99%)",
+      "url": "https://www.obozrevatel.com/ukr/section-zhizn-stolitsyi/news-skilky-budynkiv-u-kyyevi-zalyshayutsya-bez-opalennya-klychko-utochnyv-kilkist-13-11-2026.html",
+      "date": "2026-11-13"
+     }
+    ]
+   },
+   "flags": {
+    "alerts": "Дві публікації збігаються, але знайдене джерело — народний депутат, а не міська адміністрація.",
+    "strikes": "З шести днів незалежно підтверджено три.",
+    "deaths": "Міська влада: 7. ООН за 20 листопада подає 3 загиблих, а місто — 6.",
+    "power": "Середні 9,5 год на добу не підтверджено: за 26 листопада знайдено 8,1 год.",
+    "water": "Рівень підтверджено.",
+    "heat": "Перебої підтверджено, кількість 2400 будинків — ні."
+   }
+  },
+  "odesa": {
+   "historical": [
+    {
+     "month": "2022-02",
+     "alerts": 0.5,
+     "strikes": 9.6,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2.5,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 6,
+      "alerts_h": 2.1,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "оцінка",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-03",
+     "alerts": 2.3,
+     "strikes": 0.8,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.7,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 69,
+      "alerts_h": 57.3,
+      "attack_days": 2,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-04",
+     "alerts": 2.2,
+     "strikes": 0.4,
+     "deaths": 5.6,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.7,
+     "noData": [],
+     "raw": {
+      "alerts_n": 57,
+      "alerts_h": 53,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": 8,
+      "injured": 19,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-05",
+     "alerts": 2.7,
+     "strikes": 2.7,
+     "deaths": 2.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.8,
+     "noData": [],
+     "raw": {
+      "alerts_n": 65,
+      "alerts_h": 66.9,
+      "attack_days": 4,
+      "massive": 1,
+      "killed": 2,
+      "injured": 3,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-06",
+     "alerts": 2.4,
+     "strikes": 0.4,
+     "deaths": 1.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 86,
+      "alerts_h": 58.3,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": 1,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-07",
+     "alerts": 2,
+     "strikes": 0.8,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.6,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 59,
+      "alerts_h": 49.4,
+      "attack_days": 2,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-08",
+     "alerts": 1.5,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.3,
+     "noData": [
+      "deaths",
+      "strikes"
+     ],
+     "raw": {
+      "alerts_n": 58,
+      "alerts_h": 37.2,
+      "attack_days": null,
+      "massive": null,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "не знайдено",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-09",
+     "alerts": 1.6,
+     "strikes": 0.8,
+     "deaths": 1.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 57,
+      "alerts_h": 38.7,
+      "attack_days": 2,
+      "massive": 0,
+      "killed": 1,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-10",
+     "alerts": 3.5,
+     "strikes": 3.9,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 2.4,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 73,
+      "alerts_h": 87.9,
+      "attack_days": 10,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 2,
+      "power_h": 3.5,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "оцінка",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-11",
+     "alerts": 1.4,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 7.5,
+     "water": 10,
+     "heat": 10,
+     "score": 3.4,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 27,
+      "alerts_h": 33.8,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 3,
+      "power_h": 6,
+      "water_lvl": 3,
+      "heat_lvl": 4,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт/оцінка",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2022-12",
+     "alerts": 1.8,
+     "strikes": 3.1,
+     "deaths": 0,
+     "power": 10,
+     "water": 10,
+     "heat": 10,
+     "score": 4.6,
+     "noData": [],
+     "raw": {
+      "alerts_n": 30,
+      "alerts_h": 43.6,
+      "attack_days": 2,
+      "massive": 2,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 4,
+      "power_h": 10,
+      "water_lvl": 3,
+      "heat_lvl": 4,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-01",
+     "alerts": 1,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 7.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.3,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 23,
+      "alerts_h": 23.9,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 3,
+      "power_h": 10,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт/оцінка",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-02",
+     "alerts": 1.2,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 10,
+     "water": 6.7,
+     "heat": 0,
+     "score": 2.4,
+     "noData": [
+      "strikes"
+     ],
+     "raw": {
+      "alerts_n": 25,
+      "alerts_h": 27.2,
+      "attack_days": null,
+      "massive": null,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 4,
+      "power_h": 20,
+      "water_lvl": 2,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "не знайдено",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-03",
+     "alerts": 1.3,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 0.6,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 33,
+      "alerts_h": 32.9,
+      "attack_days": 0,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 1,
+      "power_h": 2,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт/оцінка",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-04",
+     "alerts": 0.6,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.1,
+     "noData": [
+      "deaths",
+      "strikes"
+     ],
+     "raw": {
+      "alerts_n": 13,
+      "alerts_h": 13.4,
+      "attack_days": null,
+      "massive": null,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "не знайдено",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-05",
+     "alerts": 1.7,
+     "strikes": 1.9,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.8,
+     "noData": [],
+     "raw": {
+      "alerts_n": 30,
+      "alerts_h": 41.6,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 0,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-06",
+     "alerts": 1.9,
+     "strikes": 0.8,
+     "deaths": 3.5,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 37,
+      "alerts_h": 44.7,
+      "attack_days": 2,
+      "massive": 0,
+      "killed": 3,
+      "injured": 26,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-07",
+     "alerts": 1.5,
+     "strikes": 4.6,
+     "deaths": 3.5,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 37,
+      "alerts_h": 36.5,
+      "attack_days": 3,
+      "massive": 3,
+      "killed": 3,
+      "injured": 36,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-08",
+     "alerts": 1.9,
+     "strikes": 1.5,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.8,
+     "noData": [],
+     "raw": {
+      "alerts_n": 53,
+      "alerts_h": 46.3,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 0,
+      "injured": 3,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-09",
+     "alerts": 2.5,
+     "strikes": 1.6,
+     "deaths": 2.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 47,
+      "alerts_h": 59.4,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 2,
+      "injured": 1,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт/оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-10",
+     "alerts": 1.3,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.3,
+     "noData": [
+      "deaths",
+      "strikes"
+     ],
+     "raw": {
+      "alerts_n": 38,
+      "alerts_h": 33.3,
+      "attack_days": null,
+      "massive": null,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "не знайдено",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-11",
+     "alerts": 2,
+     "strikes": 1.6,
+     "deaths": 0,
+     "power": 2.5,
+     "water": 6.7,
+     "heat": 5,
+     "score": 2.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 50,
+      "alerts_h": 47.2,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 0,
+      "injured": 8,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 2,
+      "heat_lvl": 2,
+      "heat_buildings": 375
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2023-12",
+     "alerts": 3.8,
+     "strikes": 1.5,
+     "deaths": 4.1,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 59,
+      "alerts_h": 94.6,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 4,
+      "injured": 27,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-01",
+     "alerts": 2.8,
+     "strikes": 1.5,
+     "deaths": 1.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 60,
+      "alerts_h": 70.5,
+      "attack_days": 1,
+      "massive": 1,
+      "killed": 1,
+      "injured": 9,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-02",
+     "alerts": 1.9,
+     "strikes": 2.1,
+     "deaths": 3.5,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.6,
+     "noData": [],
+     "raw": {
+      "alerts_n": 34,
+      "alerts_h": 43.9,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 3,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-03",
+     "alerts": 3.1,
+     "strikes": 3.1,
+     "deaths": 9.3,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 4,
+     "noData": [],
+     "raw": {
+      "alerts_n": 75,
+      "alerts_h": 77.2,
+      "attack_days": 5,
+      "massive": 1,
+      "killed": 38,
+      "injured": 82,
+      "power_lvl": 2,
+      "power_h": 2,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-04",
+     "alerts": 2.7,
+     "strikes": 1.2,
+     "deaths": 6.3,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 2.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 76,
+      "alerts_h": 65.3,
+      "attack_days": 3,
+      "massive": 0,
+      "killed": 11,
+      "injured": 33.5,
+      "power_lvl": 1,
+      "power_h": 2,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-05",
+     "alerts": 3.1,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.5,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 96,
+      "alerts_h": 77.3,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": null,
+      "injured": 14,
+      "power_lvl": 2,
+      "power_h": 3,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-06",
+     "alerts": 2.9,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 7.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.8,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 85,
+      "alerts_h": 69.7,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": null,
+      "injured": 4,
+      "power_lvl": 3,
+      "power_h": 6,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-07",
+     "alerts": 2.5,
+     "strikes": 0,
+     "deaths": 0,
+     "power": 7.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.6,
+     "noData": [
+      "deaths",
+      "strikes"
+     ],
+     "raw": {
+      "alerts_n": 90,
+      "alerts_h": 60.8,
+      "attack_days": null,
+      "massive": null,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 3,
+      "power_h": 6,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "не знайдено",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-08",
+     "alerts": 1.7,
+     "strikes": 1.9,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.6,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 54,
+      "alerts_h": 42,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": null,
+      "injured": 2,
+      "power_lvl": 2,
+      "power_h": 2,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-09",
+     "alerts": 2.8,
+     "strikes": 0.8,
+     "deaths": 2.8,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 57,
+      "alerts_h": 67.3,
+      "attack_days": 2,
+      "massive": 0,
+      "killed": 2,
+      "injured": 4,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт/оцінка",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-10",
+     "alerts": 3.3,
+     "strikes": 1.5,
+     "deaths": 6.1,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 73,
+      "alerts_h": 83,
+      "attack_days": 4,
+      "massive": 0,
+      "killed": 10,
+      "injured": 22,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-11",
+     "alerts": 2.2,
+     "strikes": 4.4,
+     "deaths": 7.3,
+     "power": 10,
+     "water": 10,
+     "heat": 7.5,
+     "score": 6.2,
+     "noData": [],
+     "raw": {
+      "alerts_n": 49,
+      "alerts_h": 51.9,
+      "attack_days": 8,
+      "massive": 1,
+      "killed": 16.5,
+      "injured": 86,
+      "power_lvl": 4,
+      "power_h": 5,
+      "water_lvl": 3,
+      "heat_lvl": 3,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2024-12",
+     "alerts": 2.4,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.3,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 53,
+      "alerts_h": 60,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 2,
+      "power_h": 6,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-01",
+     "alerts": 2,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 0.9,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 41,
+      "alerts_h": 49.8,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": null,
+      "injured": 7,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-02",
+     "alerts": 2.9,
+     "strikes": 3.4,
+     "deaths": 0,
+     "power": 5,
+     "water": 6.7,
+     "heat": 5,
+     "score": 3.3,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 65,
+      "alerts_h": 64.1,
+      "attack_days": 2,
+      "massive": 2,
+      "killed": null,
+      "injured": 5,
+      "power_lvl": 2,
+      "power_h": 0,
+      "water_lvl": 2,
+      "heat_lvl": 2,
+      "heat_buildings": 500
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт/оцінка",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-03",
+     "alerts": 2.5,
+     "strikes": 3.1,
+     "deaths": 4.1,
+     "power": 2.5,
+     "water": 3.3,
+     "heat": 5,
+     "score": 3.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 60,
+      "alerts_h": 61.1,
+      "attack_days": 5,
+      "massive": 1,
+      "killed": 4,
+      "injured": 2,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 1,
+      "heat_lvl": 2,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-04",
+     "alerts": 2.1,
+     "strikes": 2,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.9,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 49,
+      "alerts_h": 49.4,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": null,
+      "injured": 8,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-05",
+     "alerts": 2,
+     "strikes": 1.9,
+     "deaths": 4.1,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 1.7,
+     "noData": [],
+     "raw": {
+      "alerts_n": 58,
+      "alerts_h": 49.9,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 4,
+      "injured": 15,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-06",
+     "alerts": 2.5,
+     "strikes": 4.4,
+     "deaths": 5.3,
+     "power": 0,
+     "water": 6.7,
+     "heat": 0,
+     "score": 3.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 63,
+      "alerts_h": 60.6,
+      "attack_days": 5,
+      "massive": 2,
+      "killed": 7,
+      "injured": 62,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 2,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-07",
+     "alerts": 2.8,
+     "strikes": 3.9,
+     "deaths": 4.1,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 2.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 78,
+      "alerts_h": 68.7,
+      "attack_days": 4,
+      "massive": 2,
+      "killed": 4,
+      "injured": 13,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-08",
+     "alerts": 1.9,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.5,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 62,
+      "alerts_h": 46,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-09",
+     "alerts": 3.2,
+     "strikes": 0.4,
+     "deaths": 0,
+     "power": 0,
+     "water": 0,
+     "heat": 0,
+     "score": 0.7,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 77,
+      "alerts_h": 75.7,
+      "attack_days": 1,
+      "massive": 0,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 0,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-10",
+     "alerts": 1.8,
+     "strikes": 1.9,
+     "deaths": 0,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.6,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 55,
+      "alerts_h": 45.4,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": null,
+      "injured": 0,
+      "power_lvl": 2,
+      "power_h": 2,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-11",
+     "alerts": 6.5,
+     "strikes": 2.4,
+     "deaths": 0,
+     "power": 7.5,
+     "water": 0,
+     "heat": 0,
+     "score": 3,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 118,
+      "alerts_h": 155.6,
+      "attack_days": 3,
+      "massive": 1,
+      "killed": null,
+      "injured": 7,
+      "power_lvl": 3,
+      "power_h": 6,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2025-12",
+     "alerts": 7.7,
+     "strikes": 6.2,
+     "deaths": 0,
+     "power": 10,
+     "water": 10,
+     "heat": 10,
+     "score": 6.6,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 127,
+      "alerts_h": 191.6,
+      "attack_days": 7,
+      "massive": 3,
+      "killed": null,
+      "injured": 17,
+      "power_lvl": 4,
+      "power_h": 18,
+      "water_lvl": 3,
+      "heat_lvl": 4,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-01",
+     "alerts": 2.7,
+     "strikes": 1.9,
+     "deaths": 3.5,
+     "power": 10,
+     "water": 0,
+     "heat": 2.5,
+     "score": 3.5,
+     "noData": [],
+     "raw": {
+      "alerts_n": 87,
+      "alerts_h": 66.4,
+      "attack_days": 5,
+      "massive": 0,
+      "killed": 3,
+      "injured": 32,
+      "power_lvl": 4,
+      "power_h": 14,
+      "water_lvl": 0,
+      "heat_lvl": 1,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-02",
+     "alerts": 2.9,
+     "strikes": 6,
+     "deaths": 2.8,
+     "power": 7.5,
+     "water": 10,
+     "heat": 5,
+     "score": 5.3,
+     "noData": [],
+     "raw": {
+      "alerts_n": 80,
+      "alerts_h": 65.6,
+      "attack_days": 8,
+      "massive": 2,
+      "killed": 2,
+      "injured": 5,
+      "power_lvl": 3,
+      "power_h": 10,
+      "water_lvl": 3,
+      "heat_lvl": 2,
+      "heat_buildings": 200
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-03",
+     "alerts": 4.2,
+     "strikes": 1.9,
+     "deaths": 3.5,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 2.8,
+     "noData": [],
+     "raw": {
+      "alerts_n": 134,
+      "alerts_h": 103.7,
+      "attack_days": 2,
+      "massive": 1,
+      "killed": 3,
+      "injured": 11.5,
+      "power_lvl": 2,
+      "power_h": 6,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "факт",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-04",
+     "alerts": 3.7,
+     "strikes": 7.6,
+     "deaths": 7.1,
+     "power": 5,
+     "water": 0,
+     "heat": 0,
+     "score": 4.8,
+     "noData": [],
+     "raw": {
+      "alerts_n": 132,
+      "alerts_h": 89.2,
+      "attack_days": 10,
+      "massive": 3,
+      "killed": 15,
+      "injured": 80,
+      "power_lvl": 2,
+      "power_h": 2,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-05",
+     "alerts": 3.2,
+     "strikes": 2.3,
+     "deaths": 1.8,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 106,
+      "alerts_h": 79,
+      "attack_days": 3,
+      "massive": 1,
+      "killed": 1,
+      "injured": 3,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-06",
+     "alerts": 2.8,
+     "strikes": 2,
+     "deaths": 1.8,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 1.8,
+     "noData": [],
+     "raw": {
+      "alerts_n": 134,
+      "alerts_h": 66.7,
+      "attack_days": 5,
+      "massive": 0,
+      "killed": 1,
+      "injured": 10,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "факт",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-07",
+     "alerts": 5.8,
+     "strikes": 4.3,
+     "deaths": 7.1,
+     "power": 2.5,
+     "water": 0,
+     "heat": 0,
+     "score": 4,
+     "noData": [],
+     "raw": {
+      "alerts_n": 232,
+      "alerts_h": 143.9,
+      "attack_days": 8,
+      "massive": 1,
+      "killed": 15,
+      "injured": 40,
+      "power_lvl": 1,
+      "power_h": 0,
+      "water_lvl": 0,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок",
+      "strikes": "розрахунок",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-08",
+     "alerts": 5.6,
+     "strikes": 5.2,
+     "deaths": 0,
+     "power": 5,
+     "water": 10,
+     "heat": 0,
+     "score": 4.2,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 218,
+      "alerts_h": 140,
+      "attack_days": 6,
+      "massive": 2.5,
+      "killed": null,
+      "injured": 14,
+      "power_lvl": 2,
+      "power_h": 2,
+      "water_lvl": 3,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "розрахунок/оцінка",
+      "strikes": "розрахунок",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-09",
+     "alerts": 7.7,
+     "strikes": 8.4,
+     "deaths": 4.3,
+     "power": 5,
+     "water": 6.7,
+     "heat": 0,
+     "score": 5.9,
+     "noData": [],
+     "raw": {
+      "alerts_n": 180,
+      "alerts_h": 185,
+      "attack_days": 12,
+      "massive": 3,
+      "killed": 4.5,
+      "injured": 61,
+      "power_lvl": 2,
+      "power_h": 6,
+      "water_lvl": 2,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "оцінка",
+      "strikes": "розрахунок",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-10",
+     "alerts": 8.2,
+     "strikes": 2.3,
+     "deaths": 0,
+     "power": 5,
+     "water": 3.3,
+     "heat": 0,
+     "score": 3.3,
+     "noData": [
+      "deaths"
+     ],
+     "raw": {
+      "alerts_n": 185,
+      "alerts_h": 204,
+      "attack_days": 6,
+      "massive": 0,
+      "killed": null,
+      "injured": 1,
+      "power_lvl": 2,
+      "power_h": 3.5,
+      "water_lvl": 1,
+      "heat_lvl": 0,
+      "heat_buildings": null
+     },
+     "basis": {
+      "alerts": "оцінка",
+      "strikes": "розрахунок",
+      "deaths": "не знайдено",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    },
+    {
+     "month": "2026-11",
+     "alerts": 7.5,
+     "strikes": 5.6,
+     "deaths": 6.3,
+     "power": 10,
+     "water": 6.7,
+     "heat": 7.5,
+     "score": 7.1,
+     "noData": [],
+     "raw": {
+      "alerts_n": 175,
+      "alerts_h": 180,
+      "attack_days": 8,
+      "massive": 2,
+      "killed": 11,
+      "injured": 13,
+      "power_lvl": 4,
+      "power_h": 12,
+      "water_lvl": 2,
+      "heat_lvl": 3,
+      "heat_buildings": 1000
+     },
+     "basis": {
+      "alerts": "оцінка",
+      "strikes": "розрахунок",
+      "deaths": "розрахунок",
+      "power": "оцінка",
+      "water": "оцінка",
+      "heat": "оцінка"
+     }
+    }
+   ],
+   "forecast": [
+    {
+     "month": "2027-01",
+     "scenario": "war",
+     "score": 5
+    },
+    {
+     "month": "2027-04",
+     "scenario": "war",
+     "score": 3.9
+    },
+    {
+     "month": "2027-07",
+     "scenario": "war",
+     "score": 3.9
+    },
+    {
+     "month": "2027-10",
+     "scenario": "war",
+     "score": 6.1
+    },
+    {
+     "month": "2028-01",
+     "scenario": "war",
+     "score": 5
+    },
+    {
+     "month": "2028-04",
+     "scenario": "war",
+     "score": 3.9
+    },
+    {
+     "month": "2028-07",
+     "scenario": "war",
+     "score": 3.9
+    },
+    {
+     "month": "2028-10",
+     "scenario": "war",
+     "score": 6.1
+    },
+    {
+     "month": "2027-01",
+     "scenario": "cease",
+     "score": 5
+    },
+    {
+     "month": "2027-04",
+     "scenario": "cease",
+     "score": 0.6
+    },
+    {
+     "month": "2027-07",
+     "scenario": "cease",
+     "score": 0.3
+    },
+    {
+     "month": "2027-10",
+     "scenario": "cease",
+     "score": 0.6
+    },
+    {
+     "month": "2028-01",
+     "scenario": "cease",
+     "score": 0.3
+    },
+    {
+     "month": "2028-04",
+     "scenario": "cease",
+     "score": 0.1
+    },
+    {
+     "month": "2028-07",
+     "scenario": "cease",
+     "score": 0.1
+    },
+    {
+     "month": "2028-10",
+     "scenario": "cease",
+     "score": 0.2
+    }
+   ],
+   "forecastYearly": {
+    "2027": {
+     "cease": [
+      1,
+      1.8,
+      2.5
+     ],
+     "war": [
+      4.3,
+      4.6,
+      4.8
+     ]
+    },
+    "2028": {
+     "cease": [
+      0.1,
+      0.3,
+      0.7
+     ],
+     "war": [
+      4.3,
+      4.6,
+      4.8
+     ]
+    }
+   },
+   "sources": {
+    "alerts": [
+     {
+      "name": "Відкритий архів тривог, Одеський район",
+      "url": "https://github.com/Vadimkin/ukrainian-air-raid-sirens-dataset",
+      "date": "2026-12-24"
+     }
+    ],
+    "strikes": [
+     {
+      "name": "Інтерфакс-Україна (з посиланням на Одеську МВА)",
+      "url": "https://interfax.com.ua/news/general/1229403.html",
+      "date": "2026-11-02"
+     },
+     {
+      "name": "Контекст-Причорномор'я (Одеська МВА)",
+      "url": "https://prichernomorie.com.ua/odessa/news/officials/2026-11-04/249719.php",
+      "date": "2026-11-04"
+     },
+     {
+      "name": "Слово і Діло (Одеська ОВА)",
+      "url": "https://www.slovoidilo.ua/2026/11/09/novyna/suspilstvo/voroh-zavdav-udaru-po-infrastrukturi-odesy-ye-zahybli-ta-vazhkoporanenyj",
+      "date": "2026-11-09"
+     },
+     {
+      "name": "Контекст-Причорномор'я (Одеська ОВА)",
+      "url": "https://prichernomorie.com.ua/odessa/news/extreme/2026-11-12/249920.php",
+      "date": "2026-11-12"
+     },
+     {
+      "name": "АрміяInform (ДСНС)",
+      "url": "https://armyinform.com.ua/2026/11/13/v%c2%a0odesi-cherez-ataku-rf%c2%a0dvoye-zagyblyh-ye%c2%a0postrazhdali/",
+      "date": "2026-11-13"
+     },
+     {
+      "name": "Контекст-Причорномор'я (Одеська ОВА)",
+      "url": "https://prichernomorie.com.ua/odessa/news/officials/2026-11-15/249974.php",
+      "date": "2026-11-15"
+     },
+     {
+      "name": "Суспільне Одеса (Одеська ОВА, ДСНС, прокуратура)",
+      "url": "https://suspilne.media/odesa/1454552-udarnou-hvileu-mene-led-ne-vbilo-naslidki-rosijskih-atak-na-odesu-18-listopada/",
+      "date": "2026-11-18"
+     },
+     {
+      "name": "РБК-Україна (Одеська ОВА, ДТЕК)",
+      "url": "https://www.rbc.ua/rus/news/rf-masovano-atakuvala-odesu-postrazhdali-1795608885.html",
+      "date": "2026-11-25"
+     },
+     {
+      "name": "Слово і Діло (Одеська ОВА)",
+      "url": "https://www.slovoidilo.ua/2026/11/26/novyna/bezpeka/vijska-rf-vdaryly-po-cyvilnij-infrastrukturi-odesy-ye-zhertva",
+      "date": "2026-11-26"
+     },
+     {
+      "name": "Суспільне Одеса (Одеська обласна прокуратура)",
+      "url": "https://suspilne.media/odesa/1458924-prokuratura-rozslidue-ataku-rf-na-odesu-ta-oblast-zaginula-zinka-patero-travmovanih/",
+      "date": "2026-11-29"
+     }
+    ],
+    "deaths": [
+     {
+      "name": "Слово і Діло (Одеська ОВА)",
+      "url": "https://www.slovoidilo.ua/2026/11/09/novyna/suspilstvo/voroh-zavdav-udaru-po-infrastrukturi-odesy-ye-zahybli-ta-vazhkoporanenyj",
+      "date": "2026-11-09"
+     },
+     {
+      "name": "АрміяInform (ДСНС)",
+      "url": "https://armyinform.com.ua/2026/11/13/v%c2%a0odesi-cherez-ataku-rf%c2%a0dvoye-zagyblyh-ye%c2%a0postrazhdali/",
+      "date": "2026-11-13"
+     },
+     {
+      "name": "Суспільне Одеса (Одеська ОВА, ДСНС, прокуратура)",
+      "url": "https://suspilne.media/odesa/1454552-udarnou-hvileu-mene-led-ne-vbilo-naslidki-rosijskih-atak-na-odesu-18-listopada/",
+      "date": "2026-11-18"
+     },
+     {
+      "name": "Слово і Діло (Одеська ОВА)",
+      "url": "https://www.slovoidilo.ua/2026/11/26/novyna/bezpeka/vijska-rf-vdaryly-po-cyvilnij-infrastrukturi-odesy-ye-zhertva",
+      "date": "2026-11-26"
+     },
+     {
+      "name": "Суспільне Одеса (Одеська обласна прокуратура)",
+      "url": "https://suspilne.media/odesa/1458924-prokuratura-rozslidue-ataku-rf-na-odesu-ta-oblast-zaginula-zinka-patero-travmovanih/",
+      "date": "2026-11-29"
+     },
+     {
+      "name": "УВКПЛ ООН / HRMMU, Захист цивільних, листопад 2026 (PDF, англ.)",
+      "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/Ukraine_protection_of_civilians_in_armed_conflict_November_ENG.pdf",
+      "date": "2026-12-16"
+     }
+    ],
+    "power": [
+     {
+      "name": "Думська (Укренерго, ДТЕК)",
+      "url": "https://dumskaya.net/news/totalnyy-blekaut-vsya-odessa-ostalas-bez-sveta-i-192719/ua/",
+      "date": "2026-11-20"
+     },
+     {
+      "name": "Vgorode Одеса (Міненерго, ДТЕК, Одеська ОВА)",
+      "url": "https://od.vgorode.ua/ukr/news/kommunalka/a1292778-blekaut-v-odesi-ta-na-odeshchini-shcho-kazhut-u-minenerho-dtek-i-ova",
+      "date": "2026-11-21"
+     },
+     {
+      "name": "Культурометр Одеса (ДТЕК Одеські електромережі, міська рада)",
+      "url": "https://culturemeter.od.ua/uk/odesa-tretyu-dobu-bez-svitla-v-meriyi-povidomyly-shcho-zazhyvyly-krytychnu-infrastrukturu-255751/",
+      "date": "2026-11-23"
+     },
+     {
+      "name": "РБК-Україна (Одеська ОВА, ДТЕК)",
+      "url": "https://www.rbc.ua/rus/news/rf-masovano-atakuvala-odesu-postrazhdali-1795608885.html",
+      "date": "2026-11-25"
+     }
+    ],
+    "water": [
+     {
+      "name": "Думська (Укренерго, ДТЕК)",
+      "url": "https://dumskaya.net/news/totalnyy-blekaut-vsya-odessa-ostalas-bez-sveta-i-192719/ua/",
+      "date": "2026-11-20"
+     },
+     {
+      "name": "Культурометр Одеса (ДТЕК Одеські електромережі, міська рада)",
+      "url": "https://culturemeter.od.ua/uk/odesa-tretyu-dobu-bez-svitla-v-meriyi-povidomyly-shcho-zazhyvyly-krytychnu-infrastrukturu-255751/",
+      "date": "2026-11-23"
+     }
+    ],
+    "heat": [
+     {
+      "name": "Резонанс",
+      "url": "https://resonance.ua/ponad-tysyacha-budynkiv-odesi-znovu-2/",
+      "date": "2026-11-26"
+     },
+     {
+      "name": "Культурометр Одеса (ДТЕК Одеські електромережі, міська рада)",
+      "url": "https://culturemeter.od.ua/uk/odesa-tretyu-dobu-bez-svitla-v-meriyi-povidomyly-shcho-zazhyvyly-krytychnu-infrastrukturu-255751/",
+      "date": "2026-11-23"
+     }
+    ]
+   },
+   "flags": {
+    "alerts": "180 год — оцінка. В архіві за 2–30 листопада — 89 год по району. З такою цифрою загальний бал був би 6,4, а не 7,1.",
+    "strikes": "У даних 8 днів, у повідомленнях знайдено щонайменше 10.",
+    "deaths": "Обласна влада: 11. ООН за 18 листопада подає 3 загиблих, а область — 4.",
+    "power": "Рівень підтверджено. Середні 12 год на добу — ні.",
+    "water": "На піку блекауту без води була більшість міста, це відповідало б рівню 3.",
+    "heat": "Джерело — місцеве видання, воно пояснює це технічною аварією."
+   }
+  }
+ }
+}

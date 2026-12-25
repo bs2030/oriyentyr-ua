@@ -1,14 +1,20 @@
+import { renderSafety as drawSafety, summary } from './safety.js';
+import { headline, renderCeasefire } from './ceasefire.js';
+import { month, n1, sign } from './util.js';
+
 const SECTIONS = ['safety', 'ceasefire', 'court'];
 
 const state = {
   activeSection: 'ceasefire',
-  safetyCity: 'kyiv',
   courtCategory: 'all',
   courtQuery: '',
   data: {
     safety: null,
     markets: null,
     court: null,
+    ceasefire: null,
+    events: null,
+    truces: null,
   },
 };
 
@@ -76,143 +82,32 @@ function initTabs() {
 }
 
 /* ==================== SECTION 1: SAFETY INDEX ==================== */
-function renderSafetyChartSvg(city) {
-  const pts = [
-    ...(city.historical || []).map((r) => ({ ...r, kind: 'hist' })),
-    ...(city.forecast || []).map((r) => ({ ...r, kind: 'forecast' })),
-  ];
-  if (pts.length === 0) return '';
-
-  const w = 640;
-  const h = 220;
-  const pad = 32;
-  const maxVal = Math.max(100, ...pts.map((p) => Number(p.score) || 0));
-  const xStep = pts.length > 1 ? (w - pad * 2) / (pts.length - 1) : 0;
-
-  const coords = pts.map((p, i) => ({
-    x: pad + i * xStep,
-    y: h - pad - ((Number(p.score) || 0) / maxVal) * (h - pad * 2),
-    ...p,
-  }));
-
-  const histPath = coords
-    .filter((c) => c.kind === 'hist')
-    .map((c, i) => `${i === 0 ? 'M' : 'L'}${c.x.toFixed(1)},${c.y.toFixed(1)}`)
-    .join(' ');
-  const fcPath = coords
-    .filter((c) => c.kind === 'forecast')
-    .map((c, i) => `${i === 0 ? 'M' : 'L'}${c.x.toFixed(1)},${c.y.toFixed(1)}`)
-    .join(' ');
-
-  return `
-    <svg viewBox="0 0 ${w} ${h}" width="100%" role="img" aria-label="Графік індексу безпеки">
-      <line x1="${pad}" y1="${h - pad}" x2="${w - pad}" y2="${h - pad}" stroke="#cbd5e1" />
-      <line x1="${pad}" y1="${pad}" x2="${pad}" y2="${h - pad}" stroke="#cbd5e1" />
-      ${histPath ? `<path d="${histPath}" fill="none" stroke="#1d4ed8" stroke-width="2.5" />` : ''}
-      ${fcPath ? `<path d="${fcPath}" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4" />` : ''}
-    </svg>
-  `;
-}
-
 function renderSafety() {
   const data = state.data.safety;
   const container = document.getElementById('safety-content');
   const updatedEl = document.getElementById('safety-updated');
-
-  if (!data) {
-    container.innerHTML = '<div class="card">Не вдалося завантажити дані індексу безпеки.</div>';
+  if (!data || data.status !== 'ready') {
+    container.innerHTML = '<div class="card">Даних індексу безпеки немає.</div>';
     return;
   }
+  updatedEl.textContent = `Дані станом на ${fmtDate(data.dataAsOf)}`;
+  drawSafety(data, container);
+}
 
-  updatedEl.textContent = `Оновлено: ${fmtDateTime(data.updatedAt)}`;
-
-  if (data.status === 'awaiting_source_file') {
-    const schemaExample = JSON.stringify(
-      {
-        source: 'Методика та дані автора проєкту',
-        sourceUrl: 'https://example.org/methodology',
-        cities: {
-          kyiv: {
-            historical: [{ month: '2022-03', score: 0 }],
-            forecast: [{ month: '2027-01', score: 0 }],
-          },
-          odesa: {
-            historical: [{ month: '2022-03', score: 0 }],
-            forecast: [{ month: '2027-01', score: 0 }],
-          },
-        },
-      },
-      null,
-      2
-    );
-
-    container.innerHTML = `
-      <div class="stub-box">
-        <span class="stub-badge">Заглушка · очікується файл даних від автора</span>
-        <h3 class="card-title">Цифри не вигадуються — розділ готовий до підключення даних</h3>
-        <p class="lead" style="margin-top:6px;">
-          ${escapeHtml(data.methodology?.summary || '')}
-        </p>
-
-        <div class="city-tabs" role="group" aria-label="Вибір міста">
-          <button class="city-btn ${state.safetyCity === 'kyiv' ? 'active' : ''}" data-city="kyiv">Київ</button>
-          <button class="city-btn ${state.safetyCity === 'odesa' ? 'active' : ''}" data-city="odesa">Одеса</button>
-        </div>
-
-        <div class="chart-placeholder">
-          <strong>${state.safetyCity === 'kyiv' ? 'Київ' : 'Одеса'} · помісячний індекс (2022–2026) та прогноз (2027–2028)</strong><br>
-          Дані ще не завантажені автором проєкту. Щойно файл <code>data-sources/safety-input.json</code> буде додано в репозиторій,
-          щомісячний скрипт автоматично побудує графік і таблицю балів (із відсіканням поточного неповного місяця <code>${escapeHtml(data.currentExcludedMonth)}</code>).
-        </div>
-
-        <div class="meta-row">
-          <span><strong>Міста:</strong> Київ, Одеса</span>
-          <span><strong>Правило:</strong> ${escapeHtml(data.methodology?.closedMonthsRule || '')}</span>
-          <span><strong>Розклад:</strong> ${escapeHtml(data.schedule)}</span>
-          <span><strong>Перевірено:</strong> ${fmtDateTime(data.updatedAt)}</span>
-        </div>
-
-        <details style="margin-top:12px;">
-          <summary style="cursor:pointer;font-size:0.84rem;font-weight:600;">Формат файлу для підключення (data-sources/safety-input.json)</summary>
-          <pre class="code-sample">${escapeHtml(schemaExample)}</pre>
-        </details>
-      </div>
-    `;
-
-    container.querySelectorAll('.city-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        state.safetyCity = btn.dataset.city;
-        renderSafety();
-      });
-    });
-    return;
+function renderTopCards() {
+  const { safety, ceasefire } = state.data;
+  const cards = [];
+  if (ceasefire) {
+    const h = headline(ceasefire);
+    cards.push(`<a class="top-card" href="#ceasefire"><span>Перемир’я від 10 днів до кінця 2027 року</span><b>${h.value}</b><small>${h.changes.map(escapeHtml).join('<br>')}<br>Polymarket за публікацією, ${h.date}</small></a>`);
   }
-
-  const city = data.cities?.[state.safetyCity];
-  container.innerHTML = `
-    <div class="card">
-      <div class="city-tabs">
-        <button class="city-btn ${state.safetyCity === 'kyiv' ? 'active' : ''}" data-city="kyiv">Київ</button>
-        <button class="city-btn ${state.safetyCity === 'odesa' ? 'active' : ''}" data-city="odesa">Одеса</button>
-      </div>
-      ${renderSafetyChartSvg(city)}
-      <div class="meta-row">
-        <span><strong>Оновлено:</strong> ${fmtDateTime(data.updatedAt)}</span>
-        <span><strong>Виключено неповний місяць:</strong> ${escapeHtml(data.currentExcludedMonth)}</span>
-        <span><strong>Джерело:</strong> ${
-          data.sourceUrl
-            ? `<a href="${escapeHtml(data.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(data.source)} ↗</a>`
-            : escapeHtml(data.source)
-        }</span>
-      </div>
-    </div>
-  `;
-  container.querySelectorAll('.city-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      state.safetyCity = btn.dataset.city;
-      renderSafety();
-    });
-  });
+  if (safety?.status === 'ready') {
+    for (const city of Object.values(safety.cities)) {
+      const { last, prev, year } = summary(city);
+      cards.push(`<a class="top-card" href="#safety"><span>${escapeHtml(city.nameUk)}: бал небезпеки</span><b>${n1(last.score)} <i>з 10</i></b><small>${sign(last.score - prev.score)} проти: ${month(prev.month)}<br>${sign(last.score - year.score)} проти: ${month(year.month)}<br>За ${month(last.month)}${city.nameUk === 'Одеса' ? '. Тривоги — оцінка' : ''}</small></a>`);
+    }
+  }
+  document.getElementById('top-cards').innerHTML = cards.join('');
 }
 
 /* ==================== SECTION 2: CEASEFIRE MARKETS ==================== */
@@ -227,7 +122,7 @@ function renderMarkets() {
     return;
   }
 
-  updatedEl.textContent = `Оновлено: ${fmtDateTime(data.updatedAt)}`;
+  updatedEl.textContent = `Автознімок ринків: ${fmtDateTime(data.updatedAt)}`;
 
   const parts = [];
 
@@ -348,7 +243,7 @@ function renderMarkets() {
     </article>
   `);
 
-  container.innerHTML = parts.join('');
+  container.innerHTML = `<details class="card"><summary>Автоматичний знімок майданчиків від ${fmtDateTime(data.updatedAt)}</summary><div class="stack">${parts.join('')}</div></details>`;
 
   // 4. News feed
   const news = data.news;
@@ -483,7 +378,7 @@ function renderCourt() {
 
 /* ==================== BOOTSTRAP ==================== */
 async function loadJson(url) {
-  const res = await fetch(`${url}?v=${Math.floor(Date.now() / 60000)}`);
+  const res = await fetch(url, { cache: 'no-cache' });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }
@@ -497,19 +392,30 @@ async function init() {
     renderCourt();
   });
 
-  const [safety, markets, court] = await Promise.allSettled([
+  const [safety, markets, court, ceasefire, events, truces] = await Promise.allSettled([
     loadJson('data/safety-index.json'),
     loadJson('data/markets.json'),
     loadJson('data/court.json'),
+    loadJson('data/ceasefire.json'),
+    loadJson('data/events.json'),
+    loadJson('data/truces.json'),
   ]);
+
+  for (const [key, res] of Object.entries({ ceasefire, events, truces })) {
+    state.data[key] = res.status === 'fulfilled' ? res.value : null;
+  }
 
   state.data.safety = safety.status === 'fulfilled' ? safety.value : null;
   state.data.markets = markets.status === 'fulfilled' ? markets.value : null;
   state.data.court = court.status === 'fulfilled' ? court.value : null;
 
+  renderTopCards();
   renderSafety();
   renderMarkets();
   renderCourt();
+  const cf = document.getElementById('ceasefire-content');
+  if (state.data.ceasefire && state.data.truces && state.data.events) renderCeasefire(state.data.ceasefire, state.data.truces, state.data.events, cf);
+  else cf.innerHTML = '<div class="card">Не вдалося завантажити дані про перемир’я.</div>';
 
   const latestTs = [
     state.data.markets?.updatedAt,
@@ -521,7 +427,7 @@ async function init() {
     .pop();
 
   document.getElementById('global-status').textContent = latestTs
-    ? `Останнє автооновлення: ${fmtDateTime(latestTs)}`
+    ? `Останнє оновлення: ${fmtDateTime(latestTs)}`
     : 'Дані завантажено';
 }
 

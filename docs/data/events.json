@@ -1,0 +1,257 @@
+{
+ "asOf": "2026-12-25",
+ "events": [
+  {
+   "date": "2026-12-24",
+   "text_uk": "Кремль відповів, що продовження перемир’я не обговорюється і Москва виходить із домовленості про три окремі паузи.",
+   "important": true,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "name": "Українська правда (через Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/kremlin-claims-knows-nothing-us-110000656.html"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-12-24",
+   "text_uk": "Сторони звинуватили одна одну в порушеннях: Генштаб ЗСУ заявив про понад 100, Міноборони РФ — про 346. Незалежного підтвердження цих цифр немає.",
+   "important": true,
+   "sources": [
+    {
+     "name": "LB.ua",
+     "url": "https://lb.ua/society/2026/12/24/790758_genshtab_zsu_rosiya_vzhe.html"
+    },
+    {
+     "name": "Lenta.ru (російське видання, цитує Міноборони РФ)",
+     "url": "https://lenta.ru/news/2026/12/24/minoborony-raskrylo-kolichestvo-narusheniy-rozhdestvenskogo-peremiriya-so-storony-vsu/"
+    },
+    {
+     "name": "CBS News / AP",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-12-24",
+   "text_uk": "Арахамія повідомив, що Європейське командування США почало моніторинг перемир’я; Кремль заявив, що не знає про такий механізм.",
+   "important": true,
+   "sources": [
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93831"
+    },
+    {
+     "name": "CBS News / AP",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-12-23",
+   "text_uk": "О 23:01 за Києвом почалося 48-годинне різдвяне перемир’я — перша з трьох святкових пауз, узгоджених за посередництва США.",
+   "important": true,
+   "sources": [
+    {
+     "name": "CBS News / AP",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+     "name": "Цензор.НЕТ",
+     "url": "https://censor.net/ua/news/4040291/sviatkove-peremyria-mizh-ukrainoiu-ta-rf-rozpochalosia-pershyi-etap-tryvatyme-do-25-hrudnia"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-12-18",
+   "text_uk": "Зеленський підтримав безперервне припинення вогню з 24 грудня до 8 січня замість трьох коротких пауз.",
+   "important": true,
+   "sources": [
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+    },
+    {
+     "name": "24 Канал",
+     "url": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-12-17",
+   "text_uk": "Кремль спершу заявив, що перемир’я не поширюється на Чорне море, а згодом — що поширюватиметься, якщо Україна там не атакуватиме.",
+   "important": false,
+   "sources": [
+    {
+     "name": "24 Канал",
+     "url": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+    }
+   ],
+   "confirmed_by_two": false
+  },
+  {
+   "date": "2026-12-16",
+   "text_uk": "Під час обміну полоненими на кордоні з Білоруссю зустрілися представники України, США та РФ; за словами Буданова, говорили й про фіксацію порушень тиші.",
+   "important": true,
+   "sources": [
+    {
+     "name": "LB.ua",
+     "url": "https://en.lb.ua/news/2026/12/16/54922_budanov_summarises.html"
+    },
+    {
+     "name": "ТАСС (російське державне агентство)",
+     "url": "https://tass.com/politics/2236433"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-12-14",
+   "text_uk": "Росія погодилася додати 24–26 грудня до святкових пауз; Трамп оголосив про це на саміті G20 у Маямі.",
+   "important": true,
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+    },
+    {
+     "name": "24 Канал",
+     "url": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-12-11",
+   "text_uk": "Після розмови з Путіним Трамп оголосив про згоду РФ на святкове перемир’я; Зеленський підтримав ідею дев’яти днів тиші.",
+   "important": true,
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "name": "24 Канал",
+     "url": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-11-27",
+   "text_uk": "Глава МЗС України Сибіга повідомив, що Київ передав партнерам пропозиції щодо припинення вогню в Чорному морі; відповіді РФ на той час не було.",
+   "important": true,
+   "sources": [
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261128/e78a8daca2ae40518ea371770a86abcc/c.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-11-19",
+   "text_uk": "У Берліні на зустрічі «коаліції охочих» Кушнер заявив, що РФ прийнятні гарантії для України на зразок статті 5 НАТО; Москва цього не підтвердила.",
+   "important": true,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/19/european-leaders-unite-in-berlin-to-reaffirm-support-for-ukraine"
+    },
+    {
+     "name": "RCSGS (аналітичний огляд)",
+     "url": "https://www.rcsgs.org/publications/research/talking-while-striking-russia-ukraine-war-november-2026"
+    }
+   ],
+   "confirmed_by_two": false
+  },
+  {
+   "date": "2026-11-19",
+   "text_uk": "Трамп, Сі Цзіньпін і Путін зустрілися в Шеньчжені; Путін сказав, що не проти участі європейців у переговорах.",
+   "important": false,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/19/european-leaders-unite-in-berlin-to-reaffirm-support-for-ukraine"
+    },
+    {
+     "name": "RCSGS (аналітичний огляд)",
+     "url": "https://www.rcsgs.org/publications/research/talking-while-striking-russia-ukraine-war-november-2026"
+    }
+   ],
+   "confirmed_by_two": false
+  },
+  {
+   "date": "2026-11-12",
+   "text_uk": "Віткофф і Кушнер зустрілися з Путіним у Кремлі, щоб обговорити підсумки переговорів в Абу-Дабі.",
+   "important": true,
+   "sources": [
+    {
+     "name": "TIME",
+     "url": "https://time.com/article/2026/11/12/ukraine-russia-peace-deal-talks-putin-zelensky-witkoff-kushner/"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/11/12/kushner-and-witkoff-hold-talks-with-putin-before-heading-to-meet-zelensky-as-europe-seeks-a-seat-at-the-peace-talks"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-11-11",
+   "text_uk": "В Абу-Дабі завершилися дводенні переговори України, РФ і США (10–11 листопада): прориву немає, намічено новий обмін полоненими.",
+   "important": true,
+   "sources": [
+    {
+     "name": "TIME",
+     "url": "https://time.com/article/2026/11/12/ukraine-russia-peace-deal-talks-putin-zelensky-witkoff-kushner/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/19/european-leaders-unite-in-berlin-to-reaffirm-support-for-ukraine"
+    }
+   ],
+   "confirmed_by_two": true
+  },
+  {
+   "date": "2026-11-02",
+   "text_uk": "Спецпосланець США Віткофф оголосив про поновлення тристоронніх переговорів США, України та Росії в Абу-Дабі.",
+   "important": false,
+   "sources": [
+    {
+     "name": "Радіо Свобода (RFE/RL)",
+     "url": "https://www.rferl.org/a/us-russia-ukraine-peace-talks-abu-dhabi-ceasefire/33889451.html"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/11/03/us-russia-ukraine-peace-talks-uae-trump-witkoff-kushner"
+    }
+   ],
+   "confirmed_by_two": true
+  }
+ ]
+}

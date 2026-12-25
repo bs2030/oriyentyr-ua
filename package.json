@@ -7,6 +7,7 @@
   "scripts": {
     "update:markets": "node scripts/update-markets.mjs",
     "update:court": "node scripts/update-court.mjs",
+    "build:safety": "node scripts/build-safety-input.mjs",
     "update:safety": "node scripts/update-safety.mjs",
     "update:all": "node scripts/update-markets.mjs && node scripts/update-court.mjs && node scripts/update-safety.mjs",
     "serve": "npx --yes serve docs"
