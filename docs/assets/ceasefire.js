@@ -1,9 +1,9 @@
-import { date, esc, link, links, n1, sign } from './util.js';
+import { date, esc, link, links, n1, versus } from './util.js';
 
 const pct = (v) => `${n1(v, v % 1 ? 1 : 0)}%`;
 const change = (m) => {
   const last = m.points.at(-1);
-  return m.points.slice(0, -1).reverse().map((p) => `${sign(last.value - p.value)} в. п. від ${date(p.date)} (було ${pct(p.value)})`);
+  return m.points.slice(0, -1).reverse().map((p) => `${versus(last.value - p.value, true)} ${date(p.date)} (було ${pct(p.value)})`);
 };
 
 export function headline(data) {

@@ -7,6 +7,16 @@ export const link = (s, extra = '') =>
 export const links = (list) => list.map((s) => link(s, s.date ? `, ${date(s.date)}` : '')).join('; ');
 const MON = ['січень', 'лютий', 'березень', 'квітень', 'травень', 'червень', 'липень', 'серпень', 'вересень', 'жовтень', 'листопад', 'грудень'];
 export const month = (m) => `${MON[Number(m.slice(5)) - 1]} ${m.slice(0, 4)}`;
+const MON_IN = ['січні', 'лютому', 'березні', 'квітні', 'травні', 'червні', 'липні', 'серпні', 'вересні', 'жовтні', 'листопаді', 'грудні'];
+export const monthIn = (m) => `${MON_IN[Number(m.slice(5)) - 1]} ${m.slice(0, 4)}`;
+/** «на 2,5 нижче, ніж» або «на 4 пункти вище, ніж» */
+export const versus = (v, points = false) => {
+  const r = Math.round(Math.abs(v) * 10) / 10;
+  if (!r) return 'стільки ж, як';
+  const n = r % 1 ? 1.5 : r;
+  const word = n === 1.5 ? 'пункта' : n % 10 === 1 && n % 100 !== 11 ? 'пункт' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'пункти' : 'пунктів';
+  return `на ${String(r).replace('.', ',')}${points ? ` ${word}` : ''} ${v > 0 ? 'вище' : 'нижче'}, ніж`;
+};
 
 /** Лінійний графік 0–10 з підказкою. series: [{name, color, dash, values}] */
 export function chart(el, { series, count, label, ticks, aria, height = 260 }) {

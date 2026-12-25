@@ -1,6 +1,6 @@
 import { renderSafety as drawSafety, summary } from './safety.js';
 import { headline, renderCeasefire } from './ceasefire.js';
-import { month, n1, sign } from './util.js';
+import { month, monthIn, n1, versus } from './util.js';
 
 const SECTIONS = ['safety', 'ceasefire', 'court'];
 
@@ -99,12 +99,12 @@ function renderTopCards() {
   const cards = [];
   if (ceasefire) {
     const h = headline(ceasefire);
-    cards.push(`<a class="top-card" href="#ceasefire"><span>Перемир’я від 10 днів до кінця 2027 року</span><b>${h.value}</b><small>${h.changes.map(escapeHtml).join('<br>')}<br>Polymarket за публікацією, ${h.date}</small></a>`);
+    cards.push(`<a class="top-card" href="#ceasefire"><span>Перемир’я від 10 днів до кінця 2027 року</span><b>${h.value}</b><small>${h.changes.map(escapeHtml).join('<br>')}<br>Дані Polymarket станом на ${h.date}</small></a>`);
   }
   if (safety?.status === 'ready') {
     for (const city of Object.values(safety.cities)) {
       const { last, prev, year } = summary(city);
-      cards.push(`<a class="top-card" href="#safety"><span>${escapeHtml(city.nameUk)}: бал небезпеки</span><b>${n1(last.score)} <i>з 10</i></b><small>${sign(last.score - prev.score)} проти: ${month(prev.month)}<br>${sign(last.score - year.score)} проти: ${month(year.month)}<br>За ${month(last.month)}${city.nameUk === 'Одеса' ? '. Тривоги — оцінка' : ''}</small></a>`);
+      cards.push(`<a class="top-card" href="#safety"><span>${escapeHtml(city.nameUk)}: рівень небезпеки</span><b>${n1(last.score)} <i>з 10</i></b><small>${versus(last.score - prev.score)} у ${monthIn(prev.month)}<br>${versus(last.score - year.score)} у ${monthIn(year.month)}<br>За ${month(last.month)}${city.nameUk === 'Одеса' ? '. Тривоги — оцінка' : ''}</small></a>`);
     }
   }
   document.getElementById('top-cards').innerHTML = cards.join('');
