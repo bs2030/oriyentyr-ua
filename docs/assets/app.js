@@ -409,6 +409,12 @@ async function init() {
   state.data.markets = markets.status === 'fulfilled' ? markets.value : null;
   state.data.court = court.status === 'fulfilled' ? court.value : null;
 
+  loadJson('data/support.json').then(({ url }) => {
+    if (!/^https:\/\//.test(url || '')) return;
+    document.getElementById('support-link').href = url;
+    document.getElementById('support').hidden = false;
+  }).catch(() => {});
+
   renderTopCards();
   renderSafety();
   renderMarkets();
