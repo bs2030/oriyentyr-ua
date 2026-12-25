@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 praktyka/scripts/check.py)",
+      "Bash(python3 praktyka/scripts/build.py)",
+      "Bash(python3 praktyka/scripts/verify.py:*)",
+      "Bash(python3 -m unittest:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(python3 praktyka/scripts/fetch_index.py:*)",
+      "Bash(python3 praktyka/scripts/fetch_texts.py:*)"
+    ],
+    "deny": [
+      "WebFetch(domain:reyestr.court.gov.ua)",
+      "Edit(./docs/praktyka/data/**)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && { [ -z \"$(git status --porcelain praktyka)\" ] || python3 praktyka/scripts/check.py 1>&2 || exit 2; }"
+          }
+        ]
+      }
+    ]
+  }
+}
