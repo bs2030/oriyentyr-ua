@@ -735,3 +735,4 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .others { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--border); }
 .others h4 { margin: 0; }
 .others p { margin: 6px 0 0; }
+.card .parts-title { margin: 24px 0 0; } .parts-title + .parts { margin-top: 10px; }

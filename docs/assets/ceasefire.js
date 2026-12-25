@@ -11,13 +11,15 @@ export function renderCeasefire(data, truces, events, news, root) {
   const time = (s) => `${date(s)}${s.length > 10 ? `, ${s.slice(11, 16)}` : ''}`;
   const side = (name, x) => `<p><strong>${name}:</strong> ${x.claims.map((c) => `${esc(c.who)}: ${esc(c.text_uk)} <small>${link({ name: 'джерело', url: c.url })}, ${esc(c.when)}</small>`).join('<br>')}</p>`;
   const byId = Object.fromEntries(data.main.map((m) => [m.id, m]));
-  const parts = data.index.parts.map((p) => ({ ...p, last: byId[p.id].points.at(-1), was: byId[p.id].points.at(-2) }));
-  const index = parts.reduce((a, p) => a + p.last.value, 0) / parts.length;
-  const lead = byId[parts[0].id].points;
-  const move = (p) => {
-    if (!p.was) return '';
-    const up = p.last.value > p.was.value;
-    return `<small style="color:${up ? '#15803d' : '#c2410c'}">${up ? '▲' : '▼'} було ${pct(p.was.value)} ${date(p.was.date)}</small>`;
+  const ladder = data.headline.ladder.map((id) => byId[id]);
+  const main = ladder.at(-1);
+  const lead = main.points;
+  const latest = lead.at(-1);
+  const till = (d) => ({ '2027-03-31': 'До кінця березня 2027', '2027-06-30': 'До кінця червня 2027', '2027-12-31': 'До кінця 2027 року' })[d] ?? `До ${date(d)}`;
+  const row = (m, label, note = '') => {
+    const [was, last] = [m.points.at(-2), m.points.at(-1)];
+    const up = was && last.value > was.value;
+    return `<div class="part"><span>${esc(label)}</span><b>${pct(last.value)}</b><i><u style="width:${Number(last.value)}%"></u></i>${was && was.value !== last.value ? `<small style="color:${up ? '#15803d' : '#c2410c'}">${up ? '▲' : '▼'} було ${pct(was.value)} ${date(was.date)}</small>` : ''}<small>${note ? `${esc(note)} ` : ''}${esc(m.platform)} станом на ${date(last.date)}, джерело: ${link(last.src)}</small></div>`;
   };
   const fresh = news.items.length > 0 && now - Date.parse(news.updatedAt) < 3 * 864e5;
   const ago = (iso) => new Intl.DateTimeFormat('uk-UA', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Kyiv' }).format(new Date(iso));
@@ -25,13 +27,17 @@ export function renderCeasefire(data, truces, events, news, root) {
   const item = (e) => `<li><time>${date(e.date)}</time><p>${esc(e.text_uk)} <small>${links(e.sources)}${e.confirmed_by_two ? '' : ' <span class="warn-text">Не підтверджено двома незалежними джерелами</span>'}</small></p></li>`;
   root.innerHTML = `
   <article class="card hero">
-    <p class="hero-label">Індекс миру до кінця 2027 року</p>
-    <p class="hero-num">${Math.round(index)} <small>зі 100</small></p>
-    <p class="hero-text">Що вища цифра, то ближчим вважають мир люди, які ставлять на це гроші. Це їхня думка, а не передбачення.</p>
-    <div class="parts">${parts.map((p) => `<div class="part"><span>${esc(p.label)}</span><b>${pct(p.last.value)}</b><i><u style="width:${p.last.value}%"></u></i>${move(p)}<small>${esc(byId[p.id].platform)} станом на ${date(p.last.date)}, джерело: ${link(p.last.src)}</small></div>`).join('')}</div>
-    <div class="others"><h4>Що кажуть інші майданчики</h4><p>До індексу не входять: умови в них інші.</p>
+    <p class="hero-label">Шанс на перемир’я до кінця 2027 року</p>
+    <p class="hero-num">${pct(latest.value)}</p>
+    <p class="hero-text">Так оцінюють люди, які ставлять на це гроші на ринку Polymarket. Йдеться про перемир’я, яке триватиме щонайменше 10 днів. Це їхня думка, а не передбачення.</p>
+    <p class="hero-text"><strong>Станом на ${date(latest.date)}:</strong> ${esc(change(main).join('; '))}.</p>
+    <h4 class="parts-title">Коли саме</h4>
+    <div class="parts">${ladder.map((m) => row(m, till(m.deadline))).join('')}</div>
+    <h4 class="parts-title">Інші ознаки миру</h4>
+    <div class="parts">${data.headline.signals.map((s) => row(byId[s.id], s.label, s.note)).join('')}</div>
+    <div class="others"><h4>Що кажуть інші майданчики</h4><p>Умови в них інші, тому з цифрою вище не змішуємо.</p>
       ${(data.others ?? []).map((o) => `<p><strong>${esc(o.platform)}.</strong> ${link({ name: o.q, url: o.url })}<br><small>${esc(o.note)}</small></p>`).join('')}</div>
-    <details class="how"><summary>Як ми рахуємо</summary><p>Беремо три відсотки з ринку прогнозів Polymarket: перемир’я, вибори, мирна угода. Усі до кінця 2027 року. Складаємо й ділимо на три: (${parts.map((p) => n1(p.last.value, p.last.value % 1 ? 1 : 0)).join(' + ')}) ÷ 3 = ${n1(index)}. Умови в цих ринків різні, тому індекс показує загальний настрій, а не точний шанс миру. На ринку виборів торгів мало, його відсоток стрибає найсильніше. Індекс рахуємо з ${date(data.index.since)}.</p></details>
+    <details class="how"><summary>Чому одна цифра, а не середнє</summary><p>Перемир’я, вибори й мирна угода — різні події з різними умовами. Їхнє середнє не відповідає на жодне питання, а ринок виборів майже без торгів спотворював результат. Тому головна цифра відповідає лише на одне: чи буде тривале перемир’я. Дати в рядках можуть бути різні, дивіться біля кожного.</p></details>
   </article>
   <article class="card">
     <h3 class="card-title">Шанс на перемир’я: вгору чи вниз</h3>
@@ -41,7 +47,7 @@ export function renderCeasefire(data, truces, events, news, root) {
   ${truce ? `<article class="card slim"><strong>${esc(truce.name_uk)}</strong><span>${now < Date.parse(truce.start) ? `почнеться ${time(truce.start)}` : `за графіком триває до ${time(truce.end)}`}</span></article>` : ''}
   <article class="card">
     <h3 class="card-title">Новини про перемир’я</h3>
-    ${fresh ? `<ul class="feed">${news.items.slice(0, 6).map((n) => `<li><time>${ago(n.at)}</time><p><a href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${esc(n.title)}</a> <small>${esc(n.source)}</small></p></li>`).join('')}</ul><p class="period-note">Стрічка оновлюється сама, лише українські та західні видання</p>` : `<ul class="feed">${events.events.slice(0, 3).map(item).join('')}</ul>`}
+    ${fresh ? `<ul class="feed">${news.items.slice(0, 6).map((n) => `<li><time>${ago(n.at)}</time><p><a href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${esc(n.title)}</a> <small>${esc(n.source)}</small></p></li>`).join('')}</ul><p class="period-note">Оновлено ${ago(news.updatedAt)}. Заголовки збираються автоматично з переліку українських і західних видань, російських у ньому немає</p>` : `<ul class="feed">${events.events.slice(0, 3).map(item).join('')}</ul>`}
     <details><summary>Головні події за 60 днів</summary><ul class="feed">${events.events.slice(fresh ? 0 : 3).map(item).join('')}</ul><p class="period-note">Відібрано вручну, станом на ${date(events.asOf)}</p></details>
   </article>
   <details class="card more"><summary>Детальніше: усі ринки, умови, святкові паузи, джерела</summary><div class="stack" id="cf-details"></div></details>`;
