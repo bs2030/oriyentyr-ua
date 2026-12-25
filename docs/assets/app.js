@@ -1,6 +1,6 @@
-import { renderCeasefire } from './ceasefire.js?v=11';
-import { renderCity } from './safety.js?v=8';
-import { initSupport } from './support.js?v=8';
+import { renderCeasefire } from './ceasefire.js?v=12';
+import { renderCity } from './safety.js?v=12';
+import { initSupport } from './support.js?v=12';
 
 const SECTIONS = ['ceasefire', 'kyiv', 'odesa'];
 
@@ -12,7 +12,7 @@ function show(name) {
     tab.setAttribute('aria-selected', String(s === target));
     document.getElementById(`panel-${s}`).hidden = s !== target;
   }
-  document.getElementById('city-docs').hidden = target === 'ceasefire';
+  document.getElementById('city-docs').hidden = target !== 'kyiv' && target !== 'odesa';
   scrollTo(0, 0);
 }
 
@@ -26,10 +26,13 @@ const load = (name) => fetch(`data/${name}.json`, { cache: 'no-cache' }).then((r
   if (!r.ok) throw new Error(`${name}: HTTP ${r.status}`);
   return r.json();
 });
+/** Свіжу стрічку щогодини пише автозапуск у гілку news-data; якщо вона недоступна, беремо файл сайту. */
+const NEWS = 'https://raw.githubusercontent.com/bs2030/oriyentyr-ua/news-data/news.json';
+const loadNews = () => fetch(NEWS, { signal: AbortSignal.timeout(5000) }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`)))).catch(() => load('news'));
 const draw = async (id, names, render) => {
   const root = document.getElementById(id);
   try {
-    render(...await Promise.all(names.map(load)), root);
+    render(...await Promise.all(names.map((n) => (n === 'news' ? loadNews() : load(n)))), root);
   } catch (err) {
     console.error(err);
     root.innerHTML = '<div class="card">Дані не завантажилися. Оновіть сторінку.</div>';

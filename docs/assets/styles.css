@@ -729,7 +729,10 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 @media (pointer: coarse) and (max-width: 640px) { .pay > svg, #pay-title { display: none; } .pay-phone { display: flex; } .copy { min-height: 44px; } }
 @media (max-width: 640px) { .pay dd { font-size: .95rem; letter-spacing: -.01em; } }
 
-/* Питання інших майданчиків */
+/* Чотири вкладки; питання інших майданчиків */
+.tabs-inner.four { display: grid; grid-template-columns: repeat(4, auto); }
+@media (max-width: 640px) { .tabs-inner.four { gap: 4px; padding-inline: 10px; } .four .tab-btn { padding-inline: 4px; } .four .tab-label { font-size: .84rem; } }
 .others { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--border); }
 .others h4 { margin: 0; }
 .others p { margin: 6px 0 0; }
+.card .parts-title { margin: 24px 0 0; } .parts-title + .parts { margin-top: 10px; }

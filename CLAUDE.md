@@ -29,6 +29,8 @@
 - `docs/` — сайт. `docs/assets/safety.js` — індекс, `ceasefire.js` — перемир'я і події, `app.js` — вкладки, автознімок ринків, `support.js` — донат і Telegram.
 - `docs/data/ceasefire.json`, `events.json`, `truces.json` — ведуться вручну після перевірки джерел.
 - `docs/data/support.json` — посилання для донату автору. Порожнє поле `url` ховає блок. Посилання дає лише автор.
+- Стрічка новин: `scripts/update-news.mjs` бере RSS лише з переліку `FEEDS` (українські та західні видання, російських не додавати). Щогодинний запуск `.github/workflows/update-news.yml` (доручення автора 25.12.2026) пише тільки в гілку `news-data`, звідти її читає сайт. `docs/data/news.json` — запасна копія.
+- Головна цифра перемир’я — один ринок (`headline` у `ceasefire.json`), середнє з різних ринків не рахувати.
 - `docs/data/markets.json` — пише скрипт. `data-sources/` — вихідні дані індексу.
 - `docs/praktyka/index.html` — лише переспрямування на окремий сайт судової практики, щоб не ламались старі посилання.
 

@@ -5,6 +5,7 @@
   "type": "module",
   "description": "Орієнтир: шанси на перемир'я і безпека міст (Київ, Одеса).",
   "scripts": {
+    "update:news": "node scripts/update-news.mjs",
     "update:markets": "node scripts/update-markets.mjs",
     "build:safety": "node scripts/build-safety-input.mjs",
     "update:safety": "node scripts/update-safety.mjs",
