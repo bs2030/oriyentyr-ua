@@ -25,7 +25,7 @@ export function renderCeasefire(data, truces, events, root) {
       const diffs = change(m);
       return `<div class="market-row"><div class="market-top"><span class="market-q">${esc(m.q)}</span><span class="market-pct">${pct(last.value)}</span></div>
       <div class="prob-bar" aria-hidden="true"><div class="prob-fill" style="width:${Number(last.value)}%"></div></div>
-      <p class="row-text"><strong>Станом на ${date(last.date)}.</strong> ${diffs.length ? `${esc(diffs.join('; '))}.` : 'Попередніх датованих цифр немає.'}</p>
+      <p class="row-text"><strong>Станом на ${date(last.date)}${diffs.length ? ":" : "."}</strong> ${diffs.length ? `${esc(diffs.join("; "))}.` : 'Попередніх датованих цифр немає.'}</p>
       <p class="row-text"><strong>Умова.</strong> ${esc(m.cond)}</p>
       <small>${esc(m.platform)}. Строк: ${date(m.deadline)}. Обсяг торгів: ${esc(m.volume)}. Джерела: ${links(m.points.map((p) => ({ ...p.src, date: p.date })))}</small></div>`;
     }).join('')}</div>
