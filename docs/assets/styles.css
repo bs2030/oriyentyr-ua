@@ -702,3 +702,9 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .why .mark { font-weight: 700; }
 .why small { color: var(--text-muted); font-size: .92rem; }
 .hero-num + .hero-label { margin-top: 6px; }
+
+/* Умови донату */
+.terms h2 { font-size: 17px; margin: 20px 0 6px; }
+.terms h2:first-child { margin-top: 0; }
+.terms p { margin: 0; line-height: 1.6; }
+.terms .fine { margin-top: 16px; }

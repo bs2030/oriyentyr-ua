@@ -1,4 +1,4 @@
-import { date, esc, link, links, n1, trend, versus } from './util.js?v=7';
+import { date, esc, link, links, n1, trend, versus } from './util.js?v=8';
 
 const pct = (v) => `${n1(v, v % 1 ? 1 : 0)}%`;
 const change = (m) => {
