@@ -633,3 +633,7 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .support > div { flex: 1 1 240px; }
 .support p { margin: 4px 0 0; }
 .support-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 10px; background: #0f172a; color: #fff; font-weight: 600; text-decoration: none; }
+
+.intro { margin: 0 0 18px; }
+.intro h2 { margin: 0 0 6px; font-size: clamp(1.35rem, 4.5vw, 1.8rem); line-height: 1.2; }
+.intro p { margin: 0; max-width: 62ch; }
