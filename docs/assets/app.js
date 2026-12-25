@@ -1,6 +1,6 @@
-import { renderCeasefire } from './ceasefire.js?v=6';
-import { renderCity } from './safety.js?v=6';
-import { initSupport } from './support.js?v=6';
+import { renderCeasefire } from './ceasefire.js?v=7';
+import { renderCity } from './safety.js?v=7';
+import { initSupport } from './support.js?v=7';
 
 const SECTIONS = ['ceasefire', 'kyiv', 'odesa'];
 
