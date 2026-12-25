@@ -655,7 +655,7 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .site-footer { padding-bottom: 84px; }
 
 /* Прості екрани */
-.tabs-inner.two { display: grid; grid-template-columns: 1fr 1fr; }
+.tabs-inner.three { display: grid; grid-template-columns: 1.3fr 1fr 1fr; }
 .section-panel { margin: 0; }
 .hero { padding: 20px 18px; }
 .hero-label { margin: 0; color: var(--text-muted); font-weight: 600; }
@@ -693,7 +693,7 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .feed li:first-child { border-top: 0; }
 .feed time { color: var(--text-muted); font-size: .9rem; font-weight: 600; }
 .feed p { margin: 2px 0 0; }
-#panel-safety > .more { margin-top: 16px; }
+#city-docs > .more { margin-top: 16px; }
 .support { margin-top: 24px; }
 .fine { color: var(--text-muted); font-size: .92rem; margin: 0; }
 .why { list-style: none; margin: 14px 0 0; padding: 0; }

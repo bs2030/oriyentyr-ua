@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://oriyentyr.comptechm.com.ua/">
   <meta property="og:title" content="Орієнтир: чи ближчає перемир’я і як змінюється безпека міст">
   <meta property="og:description" content="Для українців за кордоном, які думають про повернення. Дані про Київ та Одесу з датами й джерелами.">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/styles.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -24,9 +24,10 @@
       </div>
     </div>
     <nav class="tabs-bar" aria-label="Розділи">
-      <div class="container tabs-inner two" role="tablist">
+      <div class="container tabs-inner three" role="tablist">
         <button class="tab-btn active" role="tab" id="tab-ceasefire" aria-controls="panel-ceasefire" aria-selected="true"><span class="tab-label">Перемир’я</span></button>
-        <button class="tab-btn" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false"><span class="tab-label">Безпека міст</span></button>
+        <button class="tab-btn" role="tab" id="tab-kyiv" aria-controls="panel-kyiv" aria-selected="false"><span class="tab-label">Київ</span></button>
+        <button class="tab-btn" role="tab" id="tab-odesa" aria-controls="panel-odesa" aria-selected="false"><span class="tab-label">Одеса</span></button>
       </div>
     </nav>
   </header>
@@ -34,8 +35,9 @@
   <main class="container main-content">
     <section id="panel-ceasefire" class="section-panel" role="tabpanel" aria-labelledby="tab-ceasefire"><div id="ceasefire-content" class="stack"></div></section>
 
-    <section id="panel-safety" class="section-panel" role="tabpanel" aria-labelledby="tab-safety" hidden>
-      <div id="safety-content" class="stack"></div>
+    <section id="panel-kyiv" class="section-panel" role="tabpanel" aria-labelledby="tab-kyiv" hidden><div id="kyiv-content" class="stack"></div></section>
+    <section id="panel-odesa" class="section-panel" role="tabpanel" aria-labelledby="tab-odesa" hidden><div id="odesa-content" class="stack"></div></section>
+    <div id="city-docs" hidden>
       <details class="card more"><summary>Документи й перевірки під час воєнного стану</summary>
       <article class="legal-layer">
         <div class="legal-head">
@@ -52,7 +54,7 @@
         <p class="legal-disclaimer">Застереження: текст має довідковий характер, не є юридичною консультацією та потребує фінальної перевірки адвокатом.</p>
       </article>
       </details>
-    </section>
+    </div>
 
     <aside class="support" id="support">
       <div>
@@ -87,6 +89,6 @@
     </div>
   </footer>
 
-  <script type="module" src="assets/app.js"></script>
+  <script type="module" src="assets/app.js?v=6"></script>
 </body>
 </html>

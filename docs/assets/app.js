@@ -1,17 +1,19 @@
-import { renderCeasefire } from './ceasefire.js';
-import { renderSafety } from './safety.js';
-import { initSupport } from './support.js';
+import { renderCeasefire } from './ceasefire.js?v=6';
+import { renderCity } from './safety.js?v=6';
+import { initSupport } from './support.js?v=6';
 
-const SECTIONS = ['ceasefire', 'safety'];
+const SECTIONS = ['ceasefire', 'kyiv', 'odesa'];
 
 function show(name) {
-  const target = SECTIONS.includes(name) ? name : 'ceasefire';
+  const target = SECTIONS.includes(name) ? name : name === 'safety' ? 'kyiv' : 'ceasefire';
   for (const s of SECTIONS) {
     const tab = document.getElementById(`tab-${s}`);
     tab.classList.toggle('active', s === target);
     tab.setAttribute('aria-selected', String(s === target));
     document.getElementById(`panel-${s}`).hidden = s !== target;
   }
+  document.getElementById('city-docs').hidden = target === 'ceasefire';
+  scrollTo(0, 0);
 }
 
 for (const s of SECTIONS) {
@@ -35,5 +37,6 @@ const draw = async (id, names, render) => {
 };
 
 draw('ceasefire-content', ['ceasefire', 'truces', 'events', 'news'], renderCeasefire);
-draw('safety-content', ['safety-index'], renderSafety);
+draw('kyiv-content', ['safety-index'], renderCity('kyiv'));
+draw('odesa-content', ['safety-index'], renderCity('odesa'));
 load('support').then(initSupport).catch(() => initSupport({}));
