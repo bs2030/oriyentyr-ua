@@ -1,4 +1,4 @@
-import { date, esc, link, links, n1, trend, versus } from './util.js';
+import { date, esc, link, links, n1, trend, versus } from './util.js?v=8';
 
 const pct = (v) => `${n1(v, v % 1 ? 1 : 0)}%`;
 const change = (m) => {
@@ -28,7 +28,9 @@ export function renderCeasefire(data, truces, events, news, root) {
     <p class="hero-label">Індекс миру до кінця 2027 року</p>
     <p class="hero-num">${Math.round(index)} <small>зі 100</small></p>
     <p class="hero-text">Що вища цифра, то ближчим вважають мир люди, які ставлять на це гроші. Це їхня думка, а не передбачення.</p>
-    <div class="parts">${parts.map((p) => `<div class="part"><span>${esc(p.label)}</span><b>${pct(p.last.value)}</b><i><u style="width:${p.last.value}%"></u></i>${move(p)}</div>`).join('')}</div>
+    <div class="parts">${parts.map((p) => `<div class="part"><span>${esc(p.label)}</span><b>${pct(p.last.value)}</b><i><u style="width:${p.last.value}%"></u></i>${move(p)}<small>${esc(byId[p.id].platform)} станом на ${date(p.last.date)}, джерело: ${link(p.last.src)}</small></div>`).join('')}</div>
+    <div class="others"><h4>Що кажуть інші майданчики</h4><p>До індексу не входять: умови в них інші.</p>
+      ${(data.others ?? []).map((o) => `<p><strong>${esc(o.platform)}.</strong> ${link({ name: o.q, url: o.url })}<br><small>${esc(o.note)}</small></p>`).join('')}</div>
     <details class="how"><summary>Як ми рахуємо</summary><p>Беремо три відсотки з ринку прогнозів Polymarket: перемир’я, вибори, мирна угода. Усі до кінця 2027 року. Складаємо й ділимо на три: (${parts.map((p) => n1(p.last.value, p.last.value % 1 ? 1 : 0)).join(' + ')}) ÷ 3 = ${n1(index)}. Умови в цих ринків різні, тому індекс показує загальний настрій, а не точний шанс миру. На ринку виборів торгів мало, його відсоток стрибає найсильніше. Індекс рахуємо з ${date(data.index.since)}.</p></details>
   </article>
   <article class="card">

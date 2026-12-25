@@ -655,7 +655,7 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .site-footer { padding-bottom: 84px; }
 
 /* Прості екрани */
-.tabs-inner.two { display: grid; grid-template-columns: 1fr 1fr; }
+.tabs-inner.three { display: grid; grid-template-columns: 1.3fr 1fr 1fr; }
 .section-panel { margin: 0; }
 .hero { padding: 20px 18px; }
 .hero-label { margin: 0; color: var(--text-muted); font-weight: 600; }
@@ -693,7 +693,7 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .feed li:first-child { border-top: 0; }
 .feed time { color: var(--text-muted); font-size: .9rem; font-weight: 600; }
 .feed p { margin: 2px 0 0; }
-#panel-safety > .more { margin-top: 16px; }
+#city-docs > .more { margin-top: 16px; }
 .support { margin-top: 24px; }
 .fine { color: var(--text-muted); font-size: .92rem; margin: 0; }
 .why { list-style: none; margin: 14px 0 0; padding: 0; }
@@ -702,4 +702,36 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .why .mark { font-weight: 700; }
 .why small { color: var(--text-muted); font-size: .92rem; }
 .hero-num + .hero-label { margin-top: 6px; }
-.tabs-inner.three { display: grid; grid-template-columns: repeat(3, 1fr); }
+
+/* Умови донату */
+.terms h2 { font-size: 17px; margin: 20px 0 6px; }
+.terms h2:first-child { margin-top: 0; }
+.terms p { margin: 0; line-height: 1.6; }
+.terms .fine { margin-top: 16px; }
+.brand-sub a { color: #cbd5e1; }
+
+/* Донат: QR-код і реквізити */
+.pay { display: grid; grid-template-columns: 210px 1fr; gap: 24px; align-items: center; }
+.pay svg { display: block; width: 210px; height: 210px; border: 1px solid var(--border); border-radius: 10px; }
+.pay h2 { margin: 0 0 12px; font-size: 1.15rem; line-height: 1.3; }
+.pay dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; margin: 0 0 12px; align-items: center; }
+.pay dt { color: var(--text-muted); font-size: .92rem; }
+.pay dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.copy { min-height: 36px; margin-left: 6px; padding: 0 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-muted); color: var(--text); font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; }
+.terms p + p { margin-top: 8px; }
+.terms-title { margin: 28px 0 12px; font-size: 1.25rem; }
+@media (max-width: 640px) {
+  .pay { grid-template-columns: 1fr; gap: 16px; }
+  .pay dl { grid-template-columns: 1fr; gap: 2px; }
+  .pay dd { margin-bottom: 10px; }
+}
+.pay-phone { display: none; margin: 0 0 16px; }
+@media (pointer: coarse) and (max-width: 640px) { .pay > svg, #pay-title { display: none; } .pay-phone { display: flex; } .copy { min-height: 44px; } }
+@media (max-width: 640px) { .pay dd { font-size: .95rem; letter-spacing: -.01em; } }
+
+/* Чотири вкладки; питання інших майданчиків */
+.tabs-inner.four { display: grid; grid-template-columns: repeat(4, auto); }
+@media (max-width: 640px) { .tabs-inner.four { gap: 4px; padding-inline: 10px; } .four .tab-btn { padding-inline: 4px; } .four .tab-label { font-size: .84rem; } }
+.others { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--border); }
+.others h4 { margin: 0; }
+.others p { margin: 6px 0 0; }

@@ -1,4 +1,4 @@
-import { date, esc, links } from './util.js';
+import { date, esc, links } from './util.js?v=8';
 
 const DRAFT = '<span class="draft-badge">Чернетка, на перевірку адвокатом</span>';
 

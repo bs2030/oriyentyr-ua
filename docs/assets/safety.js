@@ -1,4 +1,4 @@
-import { chart, date, esc, links, month, n1, trend } from './util.js';
+import { chart, date, esc, links, month, n1, trend } from './util.js?v=8';
 
 const RISE = '#c2410c';
 const FALL = '#15803d';
@@ -23,28 +23,27 @@ const REASONS = [
   ['heat', 'Опалення', 10, (r) => (r.heat_lvl ? `важкість перебоїв ${r.heat_lvl} з 4` : 'без помітних перебоїв')],
 ];
 
-const seg = (key, label, list, small = true) => `<div class="seg${small ? ' small' : ''}" data-key="${key}" role="group" aria-label="${label}">${list.map(([k, n]) => `<button type="button" data-v="${k}">${n}</button>`).join('')}</div>`;
+const seg = (key, label, list) => `<div class="seg small" data-key="${key}" role="group" aria-label="${label}">${list.map(([k, n]) => `<button type="button" data-v="${k}">${n}</button>`).join('')}</div>`;
 
-/** Кожне місто окремо: цифра, графік, чому так, роки. Міста між собою не порівнюємо. */
-export function renderSafety(data, root) {
-  const state = { city: 'kyiv', view: 'risk', period: '12' };
+/** Одне місто — одна вкладка: цифра, графік, чому так, роки. Міста разом не показуємо. */
+export const renderCity = (cityId) => (data, root) => {
+  const state = { view: 'risk', period: '12' };
   root.innerHTML = `
   <article class="card hero">
-    ${seg('city', 'Місто', Object.entries(CITY).map(([k, v]) => [k, v[0]]), false)}
-    <div id="risk-head"></div>
+    <div id="risk-head-${cityId}"></div>
     ${seg('view', 'Що показати', Object.entries(VIEWS).map(([k, v]) => [k, v.name]))}
-    <div class="chart" id="risk-chart"></div>
+    <div class="chart" id="risk-chart-${cityId}"></div>
     ${seg('period', 'Період', PERIODS)}
-    <p class="period-note" id="risk-period"></p>
+    <p class="period-note" id="risk-period-${cityId}"></p>
   </article>
-  <article class="card" id="risk-why"></article>
-  <article class="card"><h3 class="card-title" id="years-title"></h3><div class="years" id="risk-years"></div></article>
-  <details class="card more"><summary>Детальніше: джерела, усі місяці, припущення на 2027–2028</summary><div id="risk-more"></div></details>`;
-  const $ = (id) => root.querySelector(id);
+  <article class="card" id="risk-why-${cityId}"></article>
+  <article class="card"><h3 class="card-title" id="years-title-${cityId}"></h3><div class="years" id="risk-years-${cityId}"></div></article>
+  <details class="card more"><summary>Детальніше: джерела, усі місяці, припущення на 2027–2028</summary><div id="risk-more-${cityId}"></div></details>`;
+  const $ = (id) => root.querySelector(`${id}-${cityId}`);
 
   const paint = () => {
-    const city = data.cities[state.city];
-    const inCity = CITY[state.city][1];
+    const city = data.cities[cityId];
+    const inCity = CITY[cityId][1];
     const rows = city.historical;
     const view = VIEWS[state.view];
     const [last, prev] = [rows.at(-1), rows.at(-2)];
@@ -85,13 +84,13 @@ export function renderSafety(data, root) {
       <p>${[better && `<b style="color:${FALL}">Краще:</b> ${better}.`, worse && `<b style="color:${RISE}">Гірше:</b> ${worse}.`, same && `Без змін: ${same}.`].filter(Boolean).join(' ')}</p>
       <ul class="why">${why.map((w) => `<li><b>${w.name}</b><span class="mark" style="color:${w.delta > 0 ? RISE : w.delta < 0 ? FALL : 'inherit'}">${w.delta == null ? '?' : w.delta > 0 ? '▲ гірше' : w.delta < 0 ? '▼ краще' : '= так само'}</span><p>${esc(w.now)}<br><small>було: ${esc(w.was)}</small></p></li>`).join('')}</ul>
       <details><summary>Як ми рахуємо</summary><p>Кожен показник має оцінку від 0 до 10. Найбільше важать ${REASONS.map(([, n, s]) => `${n.toLowerCase()} (${s}%)`).join(', ')}. Разом вони дають індекс.</p>
-      <p>Порівнюємо ${month(last.month)} з ${month(prev.month)}.${prev.month === '2026-10' ? ' Дані за кінець жовтня неповні, тому насправді різниця могла бути трохи іншою.' : ''}${state.city === 'odesa' ? ' Години тривог в Одесі за осінь — оцінка: за відкритим архівом індекс листопада був би 6,4, а не 7,1.' : ''}</p></details>`;
+      <p>Порівнюємо ${month(last.month)} з ${month(prev.month)}.${prev.month === '2026-10' ? ' Дані за кінець жовтня неповні, тому насправді різниця могла бути трохи іншою.' : ''}${cityId === 'odesa' ? ' Години тривог в Одесі за осінь — оцінка: за відкритим архівом індекс листопада був би 6,4, а не 7,1.' : ''}</p></details>`;
 
     const years = {};
     for (const r of rows) (years[r.month.slice(0, 4)] ??= []).push(view.get(r));
     const avg = Object.entries(years).map(([y, v]) => [y, v.reduce((a, b) => a + b, 0) / v.length, v.length]);
     const peak = Math.max(...avg.map((a) => a[1]));
-    $('#years-title').textContent = `${CITY[state.city][0]} по роках: ${state.view === 'risk' ? 'середній ризик' : 'годин тривог за місяць'}`;
+    $('#years-title').textContent = `${CITY[cityId][0]} по роках: ${state.view === 'risk' ? 'середній ризик' : 'годин тривог за місяць'}`;
     $('#risk-years').innerHTML = avg.map(([y, v, n], i) => {
       const up = i && v > avg[i - 1][1];
       return `<div class="year"><span>${y}</span><i style="width:${(v / peak) * 100}%;background:${!i ? '#94a3b8' : up ? RISE : FALL}"></i><b>${state.view === 'risk' ? n1(v) : Math.round(v)}${i ? ` <em style="color:${up ? RISE : FALL}">${up ? '▲' : '▼'}</em>` : ''}</b>${n < 12 ? `<small>${n} міс.</small>` : ''}</div>`;
@@ -104,7 +103,7 @@ export function renderSafety(data, root) {
       <p class="period-note">Дані станом на ${date(data.dataAsOf)}. Адрес ударів, позицій військових і роботи ППО тут немає навмисно.</p>
       <h4>Припущення на 2027–2028</h4>
       <p>Це розрахунок за нашою моделлю, а не передбачення. Суцільна лінія: війна триває, як у 2026 році. Пунктир: перемир’я починається навесні 2027 року і тримається.</p>
-      <div class="chart" id="risk-model"></div>
+      <div class="chart" id="risk-model-${cityId}"></div>
       <h4>Усі місяці</h4>
       <div class="table-wrap tall"><table><thead><tr><th>Місяць</th><th>Ризик</th><th>Тривоги</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${month(r.month)}</td><td>${n1(r.score)}</td><td>${Math.round(r.raw.alerts_h)} год</td></tr>`).reverse().join('')}</tbody></table></div>`;
     chart($('#risk-model'), {
@@ -120,4 +119,4 @@ export function renderSafety(data, root) {
     paint();
   });
   paint();
-}
+};

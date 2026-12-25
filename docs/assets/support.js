@@ -17,7 +17,7 @@ export function initSupport({ url, telegram }) {
   if (!donate) return;
 
   document.getElementById('support-title').textContent = 'Підтримати портал';
-  document.getElementById('support-text').textContent = 'Портал безкоштовний, без реклами. Донат отримує автор. Доступ до даних від донату не залежить.';
+  document.getElementById('support-text').textContent = 'Портал безкоштовний, без реклами. Донат отримує студія Comptech Maxi, яка створила портал. Доступ до даних від донату не залежить.';
   const pop = document.getElementById('donate-pop');
   each('[data-donate]', (a) => { a.href = donate; a.hidden = false; a.addEventListener('click', () => { quiet(30); if (pop.open) pop.close(); }); });
   each('[data-close]', (b) => b.addEventListener('click', () => pop.close()));

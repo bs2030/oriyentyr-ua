@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://oriyentyr.comptechm.com.ua/">
   <meta property="og:title" content="Орієнтир: чи ближчає перемир’я і як змінюється безпека міст">
   <meta property="og:description" content="Для українців за кордоном, які думають про повернення. Дані про Київ та Одесу з датами й джерелами.">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/styles.css?v=10">
 </head>
 <body>
   <header class="site-header">
@@ -24,9 +24,10 @@
       </div>
     </div>
     <nav class="tabs-bar" aria-label="Розділи">
-      <div class="container tabs-inner three" role="tablist">
+      <div class="container tabs-inner four" role="tablist">
         <button class="tab-btn active" role="tab" id="tab-ceasefire" aria-controls="panel-ceasefire" aria-selected="true"><span class="tab-label">Перемир’я</span></button>
-        <button class="tab-btn" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false"><span class="tab-label">Безпека міст</span></button>
+        <button class="tab-btn" role="tab" id="tab-kyiv" aria-controls="panel-kyiv" aria-selected="false"><span class="tab-label">Київ</span></button>
+        <button class="tab-btn" role="tab" id="tab-odesa" aria-controls="panel-odesa" aria-selected="false"><span class="tab-label">Одеса</span></button>
         <button class="tab-btn" role="tab" id="tab-return" aria-controls="panel-return" aria-selected="false"><span class="tab-label">Повернення</span></button>
       </div>
     </nav>
@@ -35,8 +36,18 @@
   <main class="container main-content">
     <section id="panel-ceasefire" class="section-panel" role="tabpanel" aria-labelledby="tab-ceasefire"><div id="ceasefire-content" class="stack"></div></section>
 
-    <section id="panel-safety" class="section-panel" role="tabpanel" aria-labelledby="tab-safety" hidden>
-      <div id="safety-content" class="stack"></div>
+    <section id="panel-kyiv" class="section-panel" role="tabpanel" aria-labelledby="tab-kyiv" hidden><div id="kyiv-content" class="stack"></div></section>
+    <section id="panel-odesa" class="section-panel" role="tabpanel" aria-labelledby="tab-odesa" hidden><div id="odesa-content" class="stack"></div></section>
+    <section id="panel-return" class="section-panel" role="tabpanel" aria-labelledby="tab-return" hidden>
+      <div class="section-head">
+        <div>
+          <h2>Повернення і реінтеграція</h2>
+          <p class="lead">Які правила і державні програми діють для тих, хто повертається або ще зважує. Це довідка з офіційних джерел, а не заклик повертатися і не порада для вашої ситуації.</p>
+        </div>
+      </div>
+      <div id="return-content" class="stack"></div>
+    </section>
+    <div id="city-docs" hidden>
       <details class="card more"><summary>Документи й перевірки під час воєнного стану</summary>
       <article class="legal-layer">
         <div class="legal-head">
@@ -53,17 +64,7 @@
         <p class="legal-disclaimer">Застереження: текст має довідковий характер, не є юридичною консультацією та потребує фінальної перевірки адвокатом.</p>
       </article>
       </details>
-    </section>
-
-    <section id="panel-return" class="section-panel" role="tabpanel" aria-labelledby="tab-return" hidden>
-      <div class="section-head">
-        <div>
-          <h2>Повернення і реінтеграція</h2>
-          <p class="lead">Які правила і державні програми діють для тих, хто повертається або ще зважує. Це довідка з офіційних джерел, а не заклик повертатися і не порада для вашої ситуації.</p>
-        </div>
-      </div>
-      <div id="return-content" class="stack"></div>
-    </section>
+    </div>
 
     <aside class="support" id="support">
       <div>
@@ -89,15 +90,15 @@
     <a class="support-btn" data-donate target="_blank" rel="noopener noreferrer">Задонатити</a>
     <a class="support-btn ghost" data-share target="_blank" rel="noopener noreferrer">Поділитися в Telegram</a>
     <button type="button" class="donate-later" data-close>Не зараз</button>
-    <small>Донат отримує автор порталу.</small>
+    <small>Донат отримує студія Comptech Maxi, яка створила портал. <a href="donat/">Умови</a></small>
   </dialog>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-note">«Орієнтир» — незалежний проєкт автора, без реклами.</p>
+      <p class="footer-note">«Орієнтир» — незалежний проєкт автора, без реклами. <a href="donat/">Умови донату і контакти</a></p>
     </div>
   </footer>
 
-  <script type="module" src="assets/app.js"></script>
+  <script type="module" src="assets/app.js?v=8"></script>
 </body>
 </html>
