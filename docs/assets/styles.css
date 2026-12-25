@@ -728,3 +728,8 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .pay-phone { display: none; margin: 0 0 16px; }
 @media (pointer: coarse) and (max-width: 640px) { .pay > svg, #pay-title { display: none; } .pay-phone { display: flex; } .copy { min-height: 44px; } }
 @media (max-width: 640px) { .pay dd { font-size: .95rem; letter-spacing: -.01em; } }
+
+/* Питання інших майданчиків */
+.others { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--border); }
+.others h4 { margin: 0; }
+.others p { margin: 6px 0 0; }

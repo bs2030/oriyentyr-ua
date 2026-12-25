@@ -1,4 +1,4 @@
-import { renderCeasefire } from './ceasefire.js?v=8';
+import { renderCeasefire } from './ceasefire.js?v=11';
 import { renderCity } from './safety.js?v=8';
 import { initSupport } from './support.js?v=8';
 
