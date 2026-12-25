@@ -26,10 +26,10 @@
 - `cd docs && python3 -m http.server 8080` — переглянути локально.
 
 ## Де що
-- `docs/` — сайт. `docs/assets/safety.js` — індекс, `ceasefire.js` — перемир'я і події, `app.js` — вкладки, автознімок ринків, судова практика.
+- `docs/` — сайт. `docs/assets/safety.js` — індекс, `ceasefire.js` — перемир'я і події, `app.js` — вкладки, автознімок ринків, `support.js` — донат і Telegram.
 - `docs/data/ceasefire.json`, `events.json`, `truces.json` — ведуться вручну після перевірки джерел.
 - `docs/data/support.json` — посилання для донату автору. Порожнє поле `url` ховає блок. Посилання дає лише автор.
-- `docs/data/markets.json`, `court.json` — пишуть скрипти. `data-sources/` — вихідні дані індексу.
+- `docs/data/markets.json` — пише скрипт. `data-sources/` — вихідні дані індексу.
 - `docs/praktyka/index.html` — лише переспрямування на окремий сайт судової практики, щоб не ламались старі посилання.
 
 ## Адреса

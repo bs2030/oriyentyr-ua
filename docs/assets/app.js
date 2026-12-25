@@ -1,17 +1,15 @@
 import { renderSafety as drawSafety, summary } from './safety.js';
 import { headline, renderCeasefire } from './ceasefire.js';
+import { initSupport } from './support.js';
 import { month, monthIn, n1, versus } from './util.js';
 
-const SECTIONS = ['safety', 'ceasefire', 'court'];
+const SECTIONS = ['safety', 'ceasefire'];
 
 const state = {
   activeSection: 'ceasefire',
-  courtCategory: 'all',
-  courtQuery: '',
   data: {
     safety: null,
     markets: null,
-    court: null,
     ceasefire: null,
     events: null,
     truces: null,
@@ -272,106 +270,6 @@ function renderMarkets() {
   `;
 }
 
-/* ==================== SECTION 3: COURT PRACTICE ==================== */
-function renderCourt() {
-  const data = state.data.court;
-  const container = document.getElementById('court-content');
-  const filtersEl = document.getElementById('court-filters');
-  const updatedEl = document.getElementById('court-updated');
-
-  if (!data) {
-    container.innerHTML = '<div class="card">Не вдалося завантажити судову практику.</div>';
-    return;
-  }
-
-  updatedEl.textContent = `Оновлено: ${fmtDateTime(data.updatedAt)}`;
-
-  const cats = [{ id: 'all', label: `Усі (${(data.decisions || []).length})` }];
-  for (const c of data.categories || []) {
-    const count = (data.decisions || []).filter((d) => d.category === c.id).length;
-    cats.push({ id: c.id, label: `${c.label} (${count})` });
-  }
-
-  filtersEl.innerHTML = cats
-    .map(
-      (c) =>
-        `<button class="chip ${state.courtCategory === c.id ? 'active' : ''}" data-cat="${escapeHtml(c.id)}">${escapeHtml(c.label)}</button>`
-    )
-    .join('');
-
-  filtersEl.querySelectorAll('.chip').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      state.courtCategory = btn.dataset.cat;
-      renderCourt();
-    });
-  });
-
-  const q = state.courtQuery.trim().toLowerCase();
-  const filtered = (data.decisions || []).filter((d) => {
-    if (state.courtCategory !== 'all' && d.category !== state.courtCategory) return false;
-    if (!q) return true;
-    const hay = `${d.courtName} ${d.caseNumber} ${d.registryId} ${d.categoryLabel} ${d.excerpt}`.toLowerCase();
-    return hay.includes(q);
-  });
-
-  const openDataBanner = data.openDataSource
-    ? `<div class="note-box" style="margin-top:0;">
-        <strong>Офіційне джерело відкритих даних:</strong>
-        <a href="${escapeHtml(data.openDataSource.datasetUrl)}" target="_blank" rel="noopener">${escapeHtml(data.openDataSource.title)} ↗</a>
-        (оновлено на data.gov.ua: ${fmtDateTime(data.openDataSource.modifiedAt)}${
-          data.openDataSource.archiveSizeMb ? `, архів ${data.openDataSource.archiveSizeMb} МБ` : ''
-        }).
-      </div>`
-    : '';
-
-  const statsHtml = `
-    <div class="card">
-      <div class="card-header">
-        <h3 class="card-title">Зведення за категоріями у відкритому ЄДРСР</h3>
-        <a class="source-badge" href="${escapeHtml(data.sourceUrl)}" target="_blank" rel="noopener">reyestr.court.gov.ua ↗</a>
-      </div>
-      <div class="meta-row" style="margin-top:0;">
-        ${(data.categories || [])
-          .map(
-            (c) =>
-              `<a href="${escapeHtml(c.searchUrl)}" target="_blank" rel="noopener">${escapeHtml(c.label)}: <strong>${
-                c.totalMatchesInRegistry ? c.totalMatchesInRegistry.toLocaleString('uk-UA') : '—'
-              }</strong> ↗</a>`
-          )
-          .join('')}
-      </div>
-      <p class="note-box">${escapeHtml(data.privacyNote || '')}</p>
-    </div>
-  `;
-
-  const listHtml = filtered.length
-    ? filtered
-        .map(
-          (d) => `
-      <article class="card">
-        <div class="card-header">
-          <div>
-            <span class="source-badge">${escapeHtml(d.categoryLabel)}</span>
-            <h3 class="card-title" style="margin-top:6px;">${escapeHtml(d.courtName || 'Суд України')}</h3>
-          </div>
-          <a href="${escapeHtml(d.sourceUrl)}" target="_blank" rel="noopener" class="source-badge">ЄДРСР № ${escapeHtml(d.registryId)} ↗</a>
-        </div>
-        <div class="meta-row" style="margin-top:0;">
-          <span><strong>Справа:</strong> ${escapeHtml(d.caseNumber || '—')}</span>
-          <span><strong>Дата рішення:</strong> ${escapeHtml(d.decisionDateUk || fmtDate(d.decisionDate))}</span>
-          <span><strong>Форма:</strong> ${escapeHtml(d.decisionForm)} (${escapeHtml(d.proceedingType || '—')})</span>
-          <span><strong>Оновлено:</strong> ${fmtDateTime(d.updatedAt)}</span>
-        </div>
-        <p class="decision-excerpt">${escapeHtml(d.excerpt)}</p>
-      </article>
-    `
-        )
-        .join('')
-    : '<div class="card">За обраним фільтром рішень не знайдено.</div>';
-
-  container.innerHTML = openDataBanner + statsHtml + listHtml;
-}
-
 /* ==================== BOOTSTRAP ==================== */
 async function loadJson(url) {
   const res = await fetch(url, { cache: 'no-cache' });
@@ -382,16 +280,9 @@ async function loadJson(url) {
 async function init() {
   initTabs();
 
-  const searchInput = document.getElementById('court-search');
-  searchInput.addEventListener('input', (e) => {
-    state.courtQuery = e.target.value;
-    renderCourt();
-  });
-
-  const [safety, markets, court, ceasefire, events, truces] = await Promise.allSettled([
+  const [safety, markets, ceasefire, events, truces] = await Promise.allSettled([
     loadJson('data/safety-index.json'),
     loadJson('data/markets.json'),
-    loadJson('data/court.json'),
     loadJson('data/ceasefire.json'),
     loadJson('data/events.json'),
     loadJson('data/truces.json'),
@@ -403,25 +294,18 @@ async function init() {
 
   state.data.safety = safety.status === 'fulfilled' ? safety.value : null;
   state.data.markets = markets.status === 'fulfilled' ? markets.value : null;
-  state.data.court = court.status === 'fulfilled' ? court.value : null;
 
-  loadJson('data/support.json').then(({ url }) => {
-    if (!/^https:\/\//.test(url || '')) return;
-    document.getElementById('support-link').href = url;
-    document.getElementById('support').hidden = false;
-  }).catch(() => {});
+  loadJson('data/support.json').then(initSupport).catch(() => initSupport({}));
 
   renderTopCards();
   renderSafety();
   renderMarkets();
-  renderCourt();
   const cf = document.getElementById('ceasefire-content');
   if (state.data.ceasefire && state.data.truces && state.data.events) renderCeasefire(state.data.ceasefire, state.data.truces, state.data.events, cf);
   else cf.innerHTML = '<div class="card">Не вдалося завантажити дані про перемир’я.</div>';
 
   const latestTs = [
     state.data.markets?.updatedAt,
-    state.data.court?.updatedAt,
     state.data.safety?.updatedAt,
   ]
     .filter(Boolean)

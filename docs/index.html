@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Для українців за кордоном, які думають про повернення: чи ближчає перемир’я і як змінюється безпека в Києві та Одесі. Дані з датами й джерелами.">
   <meta name="theme-color" content="#0f172a">
-  <title>Орієнтир: перемир’я, безпека міст, судова практика</title>
+  <title>Орієнтир: чи ближчає перемир’я і як змінюється безпека міст</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oriyentyr.comptechm.com.ua/">
+  <meta property="og:title" content="Орієнтир: чи ближчає перемир’я і як змінюється безпека міст">
+  <meta property="og:description" content="Для українців за кордоном, які думають про повернення. Дані про Київ та Одесу з датами й джерелами.">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -30,10 +34,6 @@
           <span class="tab-label">Шанси на перемир’я</span>
           <span class="tab-hint">Ринки · Новини</span>
         </button>
-        <button class="tab-btn" role="tab" id="tab-court" aria-controls="panel-court" aria-selected="false" data-section="court">
-          <span class="tab-label">Судова практика</span>
-          <span class="tab-hint">ЄДРСР</span>
-        </button>
       </div>
     </nav>
   </header>
@@ -51,12 +51,16 @@
 
     <div class="top-cards" id="top-cards"></div>
 
-    <aside class="support" id="support" hidden>
+    <aside class="support" id="support">
       <div>
-        <strong>Підтримати портал</strong>
-        <p>«Орієнтир» безкоштовний, без реклами. Донат отримує автор порталу. Доступ до даних від донату не залежить.</p>
+        <strong id="support-title">Розкажіть про «Орієнтир»</strong>
+        <p id="support-text">Надішліть портал тим, хто за кордоном думає про повернення.</p>
       </div>
-      <a class="support-btn" id="support-link" target="_blank" rel="noopener noreferrer">Задонатити</a>
+      <div class="support-actions">
+        <a class="support-btn" data-donate target="_blank" rel="noopener noreferrer" hidden>Задонатити</a>
+        <a class="support-btn ghost" data-share target="_blank" rel="noopener noreferrer">Поділитися в Telegram</a>
+        <a class="support-btn ghost" data-channel target="_blank" rel="noopener noreferrer" hidden>Наш Telegram</a>
+      </div>
     </aside>
 
     <!-- РОЗДІЛ 1: РИЗИК У МІСТІ -->
@@ -104,55 +108,25 @@
       <div id="markets-content" class="stack section-gap"></div>
       <div class="news-block" id="news-block"></div>
     </section>
-
-    <!-- РОЗДІЛ 3: СУДОВА ПРАКТИКА -->
-    <section id="panel-court" class="section-panel" role="tabpanel" aria-labelledby="tab-court" hidden>
-      <div class="section-head">
-        <div>
-          <span class="kicker">Розділ 3</span>
-          <h2>Позитивна судова практика</h2>
-          <p class="lead">Свіжі рішення українських судів у справах щодо ТЦК, мобілізації, ВЛК, затримань та розшуку. Джерело: відкритий Єдиний державний реєстр судових рішень (reyestr.court.gov.ua).</p>
-        </div>
-        <div class="update-pill" id="court-updated">Оновлення…</div>
-      </div>
-
-      <aside class="support" aria-label="Розбір судової практики">
-        <div>
-          <strong>Що вирішує справи про мобілізацію в судах</strong>
-          <p>Розбір рішень Верховного Суду й апеляцій, виграних і програних: ВЛК, розшук, повістки, відстрочка, бронювання, затримання, звільнення, штрафи. Тестова версія, картки на перевірку адвокатом.</p>
-        </div>
-        <a class="support-btn" href="https://bs2030.github.io/sudova-praktyka/">Відкрити розбір</a>
-      </aside>
-
-      <div class="court-controls">
-        <div class="chips" id="court-filters" role="group" aria-label="Фільтр за категоріями"></div>
-        <input type="search" id="court-search" class="search-input" placeholder="Пошук за судом, номером справи або текстом…" aria-label="Пошук по судових рішеннях">
-      </div>
-
-      <div id="court-content" class="stack"></div>
-
-      <article class="legal-layer">
-        <div class="legal-head">
-          <h3>Що це означає для вас</h3>
-          <span class="draft-badge">Чернетка · на перевірку адвокатом</span>
-        </div>
-        <ul class="legal-list">
-          <li><strong>Рішення в іншій справі не є гарантією.</strong> В Україні немає прецедентного права у буквальному сенсі; кожен суд оцінює конкретні докази, строки звернення та обставини справи окремо.</li>
-          <li><strong>Перевіряйте інстанцію та законну силу.</strong> Рішення суду першої інстанції може бути оскаржене в апеляції. Найбільшу правову вагу мають постанови апеляційних судів та правові висновки Верховного Суду.</li>
-          <li><strong>Знеособлення даних.</strong> На порталі відображаються лише відкриті реквізити та знеособлені фрагменти з ЄДРСР без жодних додаткових персональних даних.</li>
-        </ul>
-        <p class="legal-disclaimer">Застереження: наведена практика має виключно ознайомчий характер і не замінює консультацію адвоката.</p>
-      </article>
-    </section>
   </main>
+
+  <a class="donate-fab" data-donate target="_blank" rel="noopener noreferrer" hidden>Підтримати</a>
+
+  <dialog class="donate-pop" id="donate-pop" aria-labelledby="donate-pop-title">
+    <button type="button" class="donate-x" data-close aria-label="Закрити">×</button>
+    <h2 id="donate-pop-title">Допоможіть «Орієнтиру» жити</h2>
+    <p>Портал безкоштовний і без реклами. Дані про перемир’я та безпеку міст збираємо й перевіряємо вручну. Якщо вони вам корисні, підтримайте будь-якою сумою.</p>
+    <a class="support-btn" data-donate target="_blank" rel="noopener noreferrer">Задонатити</a>
+    <a class="support-btn ghost" data-share target="_blank" rel="noopener noreferrer">Поділитися в Telegram</a>
+    <button type="button" class="donate-later" data-close>Не зараз</button>
+    <small>Донат отримує автор порталу.</small>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-author">Автор проєкту · Незалежний відкритий портал (без реклами, цін і послуг)</p>
       <p class="footer-links">
         <a href="https://github.com/bs2030/oriyentyr-ua" target="_blank" rel="noopener">Відкритий код на GitHub ↗</a>
-        ·
-        <a href="https://reyestr.court.gov.ua/" target="_blank" rel="noopener">ЄДРСР ↗</a>
         ·
         <a href="https://data.gov.ua/" target="_blank" rel="noopener">data.gov.ua ↗</a>
       </p>
