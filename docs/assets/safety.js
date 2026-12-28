@@ -1,4 +1,4 @@
-import { chart, date, esc, links, month, n1, trend } from './util.js?v=8';
+import { chart, date, esc, links, month, n1, trend } from './util.js?v=13';
 
 const RISE = '#c2410c';
 const FALL = '#15803d';
@@ -17,11 +17,26 @@ const NODATA = 'немає даних';
 const REASONS = [
   ['strikes', 'Удари', 25, (r) => `${days(r.attack_days)} з ударами, масованих атак ${r.massive}`],
   ['alerts', 'Тривоги', 20, (r) => `${Math.round(r.alerts_h)} годин за місяць`],
-  ['deaths', 'Загиблі', 20, (r) => (r.killed == null ? NODATA : `${r.killed}`)],
+  ['deaths', 'Загиблі', 20, (r) => (r.killed == null ? NODATA : `${r.killed} за місяць`)],
   ['power', 'Світло', 15, (r) => (r.power_lvl ? `важкість відключень ${r.power_lvl} з 4` : 'без помітних відключень')],
   ['water', 'Вода', 10, (r) => (r.water_lvl ? `важкість перебоїв ${r.water_lvl} з 3` : 'без помітних перебоїв')],
   ['heat', 'Опалення', 10, (r) => (r.heat_lvl ? `важкість перебоїв ${r.heat_lvl} з 4` : 'без помітних перебоїв')],
 ];
+
+// Як факт стає оцінкою від 0 до 10 (ті самі формули, що в scripts/build-safety-input.mjs)
+const RULE = {
+  strikes: 'Дні з ударами плюс по 3 за кожну масовану атаку. 25 і більше за місяць — це 10.',
+  alerts: 'Середній час тривоги за добу. 8 годин і більше — це 10.',
+  deaths: 'Кількість загиблих за місяць. 50 і більше — це 10, перші випадки важать найбільше.',
+  power: 'Важкість відключень від 0 до 4, кожен рівень — 2,5.',
+  water: 'Важкість перебоїв від 0 до 3, рівень 3 — це 10.',
+  heat: 'Важкість перебоїв від 0 до 4, кожен рівень — 2,5.',
+};
+const KEYS = REASONS.map(([k]) => k);
+const n2 = (v) => v.toFixed(2).replace('.', ',');
+const inIndex = (r) => { const sum = REASONS.reduce((s, [k, , w]) => s + (r[k] == null ? 0 : w), 0); return Object.fromEntries(REASONS.map(([k, , w]) => [k, r[k] == null ? null : (r[k] * w) / sum])); };
+/** Бал без показників, даних про які не знайдено. */
+const without = (r) => { const use = REASONS.filter(([k]) => r[k] != null && !r.noData.includes(k)); return use.reduce((s, [k, , w]) => s + r[k] * w, 0) / use.reduce((s, [, , w]) => s + w, 0); };
 
 const seg = (key, label, list) => `<div class="seg small" data-key="${key}" role="group" aria-label="${label}">${list.map(([k, n]) => `<button type="button" data-v="${k}">${n}</button>`).join('')}</div>`;
 
@@ -38,7 +53,7 @@ export const renderCity = (cityId) => (data, root) => {
   </article>
   <article class="card" id="risk-why-${cityId}"></article>
   <article class="card"><h3 class="card-title" id="years-title-${cityId}"></h3><div class="years" id="risk-years-${cityId}"></div></article>
-  <details class="card more"><summary>Детальніше: джерела, усі місяці, припущення на 2027–2028</summary><div id="risk-more-${cityId}"></div></details>`;
+  <details class="card more"><summary>Детальніше: усі місяці, припущення на 2027–2028</summary><div id="risk-more-${cityId}"></div></details>`;
   const $ = (id) => root.querySelector(`${id}-${cityId}`);
 
   const paint = () => {
@@ -72,19 +87,24 @@ export const renderCity = (cityId) => (data, root) => {
     trend($('#risk-chart'), { labels: part.map((r) => month(r.month)), values, color: diff > 0 ? RISE : FALL, max: view.max, fmt: view.unit });
     $('#risk-period').innerHTML = `З ${from(part[0].month)}: було ${view.unit(values[0])}, стало ${view.unit(values.at(-1))} <b style="color:${diff > 0 ? RISE : FALL}">${diff > 0 ? '▲' : '▼'}</b>`;
 
+    const [cNow, cWas] = [inIndex(last), inIndex(prev)];
     const why = REASONS.map(([k, name, share, say]) => {
       const known = !last.noData.includes(k) && !prev.noData.includes(k);
-      const delta = known ? Math.sign(last[k] - prev[k]) : null;
-      return { name, share, now: say(last.raw), was: prev.noData.includes(k) ? NODATA : say(prev.raw), delta };
+      return { k, name, share, now: say(last.raw), was: prev.noData.includes(k) ? NODATA : say(prev.raw), pts: cNow[k], diff: cNow[k] - cWas[k], known };
     });
-    const list = (s) => why.filter((w) => w.delta === s).map((w) => w.name.toLowerCase()).join(', ');
-    const [better, worse, same] = [list(-1), list(1), list(0)];
+    const peakPts = Math.max(...why.map((w) => w.pts));
+    const mover = why.filter((w) => w.known && Math.sign(w.diff) === Math.sign(d)).sort((x, y) => Math.abs(y.diff) - Math.abs(x.diff)).slice(0, 2).map((w) => w.name.toLowerCase());
+    const kinds = KEYS.map((k) => last.basis[k]);
+    const exact = kinds.filter((x) => x === 'факт').length;
+    const prevGap = prev.noData.length ? ` За ${month(prev.month)} не знайдено даних: ${prev.noData.map((k) => REASONS.find((r) => r[0] === k)[1].toLowerCase()).join(', ')}. У формулі там стоїть 0, тому ${n1(prev.score)} занижено: без цього показника було б ${n1(without(prev))}.` : '';
     $('#risk-why').innerHTML = `
-      <h3 class="card-title">Чому так</h3>
-      <p>${[better && `<b style="color:${FALL}">Краще:</b> ${better}.`, worse && `<b style="color:${RISE}">Гірше:</b> ${worse}.`, same && `Без змін: ${same}.`].filter(Boolean).join(' ')}</p>
-      <ul class="why">${why.map((w) => `<li><b>${w.name}</b><span class="mark" style="color:${w.delta > 0 ? RISE : w.delta < 0 ? FALL : 'inherit'}">${w.delta == null ? '?' : w.delta > 0 ? '▲ гірше' : w.delta < 0 ? '▼ краще' : '= так само'}</span><p>${esc(w.now)}<br><small>було: ${esc(w.was)}</small></p></li>`).join('')}</ul>
-      <details><summary>Як ми рахуємо</summary><p>Кожен показник має оцінку від 0 до 10. Найбільше важать ${REASONS.map(([, n, s]) => `${n.toLowerCase()} (${s}%)`).join(', ')}. Разом вони дають індекс.</p>
-      <p>Порівнюємо ${month(last.month)} з ${month(prev.month)}.${prev.month === '2026-10' ? ' Дані за кінець жовтня неповні, тому насправді різниця могла бути трохи іншою.' : ''}${cityId === 'odesa' ? ' Години тривог в Одесі за осінь — оцінка: за відкритим архівом індекс листопада був би 6,4, а не 7,1.' : ''}</p></details>`;
+      <h3 class="card-title">З чого складається ${n1(last.score)}</h3>
+      <p>Шість показників. Кожен має оцінку від 0 до 10 і свою вагу. ${mover.length ? `Найбільше змінили індекс: ${mover.join(' і ')}.` : ''}</p>
+      <ul class="why">${why.map((w) => `<li><b>${w.name}</b><b class="pts">+${n2(w.pts)}</b><i class="ptsbar"><u style="width:${(w.pts / peakPts) * 100}%"></u></i>
+        <p>${esc(w.now)}<br><small>Оцінка ${n1(last[w.k])} × вага ${w.share}%. Місяць тому: ${esc(w.was)}${w.known && Math.abs(w.diff) >= 0.05 ? `, <span style="color:${w.diff > 0 ? RISE : FALL}">${w.diff > 0 ? '▲ +' : '▼ −'}${n2(Math.abs(w.diff))} до індексу</span>` : ''}</small></p>
+        <details><summary>Звідки це і чи точно</summary><p><strong>${esc(({ факт: 'Факт із джерела', розрахунок: 'Пораховано з повідомлень', оцінка: 'Наша оцінка' })[last.basis[w.k]] ?? last.basis[w.k])}.</strong> ${esc(city.flags[w.k])}</p><p>${RULE[w.k]}</p><p><small>${links(city.sources[w.k] || [])}</small></p></details></li>`).join('')}</ul>
+      <p class="sum">${why.map((w) => n2(w.pts)).join(' + ')} = <b>${n1(last.score)}</b></p>
+      <div class="trust"><strong>Наскільки це точно.</strong> Точних фактів: ${exact} з 6. Решту пораховано з повідомлень або оцінено нами.${cityId === 'odesa' ? ' Найслабше місце — години тривог: за відкритим архівом індекс був би 6,4, а не 7,1.' : ''}${prevGap}${prev.month === '2026-10' ? ' Дані за кінець жовтня неповні.' : ''}</div>`;
 
     const years = {};
     for (const r of rows) (years[r.month.slice(0, 4)] ??= []).push(view.get(r));
@@ -98,14 +118,13 @@ export const renderCity = (cityId) => (data, root) => {
 
     const get = (s) => city.forecast.filter((r) => r.scenario === s).map((r) => r.score);
     $('#risk-more').innerHTML = `
-      <h4>Звідки дані за ${month(last.month)}</h4>
-      <ul class="plain">${REASONS.map(([k, name]) => `<li><strong>${name}.</strong> ${esc(city.flags[k])} <small>${links((city.sources[k] || []).slice(0, 3))}</small></li>`).join('')}</ul>
       <p class="period-note">Дані станом на ${date(data.dataAsOf)}. Адрес ударів, позицій військових і роботи ППО тут немає навмисно.</p>
       <h4>Припущення на 2027–2028</h4>
       <p>Це розрахунок за нашою моделлю, а не передбачення. Суцільна лінія: війна триває, як у 2026 році. Пунктир: перемир’я починається навесні 2027 року і тримається.</p>
       <div class="chart" id="risk-model-${cityId}"></div>
-      <h4>Усі місяці</h4>
-      <div class="table-wrap tall"><table><thead><tr><th>Місяць</th><th>Ризик</th><th>Тривоги</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${month(r.month)}</td><td>${n1(r.score)}</td><td>${Math.round(r.raw.alerts_h)} год</td></tr>`).reverse().join('')}</tbody></table></div>`;
+      <h4>Усі місяці: індекс і шість оцінок</h4>
+      <p class="period-note">«Н/д» — даних не знайдено, у формулі це 0. <a href="data/safety-index.json" download>Завантажити всі дані</a></p>
+      <div class="table-wrap tall"><table><thead><tr><th>Місяць</th><th>Індекс</th>${REASONS.map(([, n]) => `<th>${n}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr><td>${month(r.month)}</td><td><b>${n1(r.score)}</b></td>${KEYS.map((k) => `<td>${r.noData.includes(k) ? 'н/д' : n1(r[k])}</td>`).join('')}</tr>`).reverse().join('')}</tbody></table></div>`;
     chart($('#risk-model'), {
       series: [['war', 'Без перемир’я', RISE], ['cease', 'З перемир’ям', FALL]].map(([s, name, c]) => ({ name, color: c, dash: s === 'cease', values: get(s) })),
       count: 8, height: 190, ticks: [[0, '2027'], [4, '2028']], aria: `${city.nameUk}: припущення моделі на 2027–2028`,
