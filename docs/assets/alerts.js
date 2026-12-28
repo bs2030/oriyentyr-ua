@@ -13,7 +13,7 @@ export const renderAlerts = (id) => (data, root) => {
   const last = known.at(-1);
   const yearAgo = known.find((r) => r.month === `${Number(last.month.slice(0, 4)) - 1}${last.month.slice(4)}`);
   const more = yearAgo && last.hours > yearAgo.hours;
-  const part = known.slice(-23);
+  const part = known.slice(-25).filter((r) => !yearAgo || r.month >= yearAgo.month);
   const years = Object.entries(Object.groupBy ? Object.groupBy(known, (r) => r.month.slice(0, 4)) : known.reduce((o, r) => { (o[r.month.slice(0, 4)] ??= []).push(r); return o; }, {}))
     .map(([y, l]) => [y, l.reduce((s, r) => s + r.hours, 0) / l.length, l.length]);
   const peak = Math.max(...years.map((y) => y[1]));
