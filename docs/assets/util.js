@@ -73,7 +73,7 @@ export function trend(el, { labels, values, color, max, fmt, xs = values.map((_,
     const y = (v) => T + (H - T - B) * (1 - v / top);
     const line = values.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join('');
     const mid = Math.round((n - 1) / 2);
-    const marks = [...new Set(pos(mid) > 0.35 && pos(mid) < 0.65 ? [0, mid, n - 1] : [0, n - 1])];
+    const marks = [...new Set(pos(mid) > 0.45 && pos(mid) < 0.55 ? [0, mid, n - 1] : [0, n - 1])];
     svg.setAttribute('viewBox', `0 0 ${w} ${H}`);
     svg.setAttribute('height', H);
     svg.innerHTML = `<line class="grid" x1="${L}" x2="${w - R}" y1="${y(0)}" y2="${y(0)}"/>
