@@ -1,6 +1,7 @@
-import { renderCeasefire } from './ceasefire.js?v=13';
-import { renderCity } from './safety.js?v=13';
-import { initSupport } from './support.js?v=13';
+import { renderCeasefire } from './ceasefire.js?v=14';
+import { renderCity } from './safety.js?v=14';
+import { date, month } from './util.js?v=14';
+import { initSupport } from './support.js?v=14';
 
 const SECTIONS = ['ceasefire', 'kyiv', 'odesa'];
 
@@ -38,6 +39,14 @@ const draw = async (id, names, render) => {
     root.innerHTML = '<div class="card">Дані не завантажилися. Оновіть сторінку.</div>';
   }
 };
+
+/** Рядок угорі: коли що оновлено. Дати беремо з даних, а не з часу відкриття сторінки. */
+Promise.all([load('ceasefire'), loadNews(), load('safety-index')]).then(([c, n, s]) => {
+  const at = new Intl.DateTimeFormat('uk-UA', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Kyiv' }).format(new Date(n.updatedAt));
+  const el = document.getElementById('updated');
+  el.innerHTML = `<b>Оновлено.</b> <span>Новини: ${at}</span> <span>Індекс перемир’я: ${date(c.index.date)}</span> <span>Безпека міст: за ${month(s.cities.kyiv.historical.at(-1).month)}</span>`;
+  el.hidden = false;
+}).catch(console.error);
 
 draw('ceasefire-content', ['ceasefire', 'truces', 'events', 'news'], renderCeasefire);
 draw('kyiv-content', ['safety-index'], renderCity('kyiv'));

@@ -750,3 +750,5 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .live { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; margin-top: 14px; }
 .live figure { margin: 0; }
 .live iframe { width: 100%; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+
+.updated { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0 0 12px; color: var(--text-muted); font-size: .92rem; }
