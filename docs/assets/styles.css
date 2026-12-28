@@ -752,3 +752,8 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .live iframe { width: 100%; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
 
 .updated { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0 0 12px; color: var(--text-muted); font-size: .92rem; }
+
+/* Шість вкладок: на телефоні рядок гортається вбік */
+.tabs-inner.cities { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; position: relative; }
+.tabs-inner.cities::-webkit-scrollbar { display: none; }
+.cities .tab-btn { flex: 1 0 auto; min-height: 44px; justify-content: center; padding-inline: 14px; }

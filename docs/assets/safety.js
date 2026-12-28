@@ -1,4 +1,4 @@
-import { chart, date, esc, links, month, n1, trend } from './util.js?v=14';
+import { chart, date, esc, links, month, n1, trend } from './util.js?v=15';
 
 const RISE = '#c2410c';
 const FALL = '#15803d';
@@ -104,7 +104,7 @@ export const renderCity = (cityId) => (data, root) => {
         <p>${esc(w.now)}<br><small>Оцінка ${n1(last[w.k])} × вага ${w.share}%. Місяць тому: ${esc(w.was)}${w.known && Math.abs(w.diff) >= 0.05 ? `, <span style="color:${w.diff > 0 ? RISE : FALL}">${w.diff > 0 ? '▲ +' : '▼ −'}${n2(Math.abs(w.diff))} до індексу</span>` : ''}</small></p>
         <details><summary>Звідки це і чи точно</summary><p><strong>${esc(({ факт: 'Факт із джерела', розрахунок: 'Пораховано з повідомлень', оцінка: 'Наша оцінка' })[last.basis[w.k]] ?? last.basis[w.k])}.</strong> ${esc(city.flags[w.k])}</p><p>${RULE[w.k]}</p><p><small>${links(city.sources[w.k] || [])}</small></p></details></li>`).join('')}</ul>
       <p class="sum">${why.map((w) => n2(w.pts)).join(' + ')} = <b>${n1(last.score)}</b></p>
-      <div class="trust"><strong>Наскільки це точно.</strong> Точних фактів: ${exact} з 6. Решту пораховано з повідомлень або оцінено нами.${cityId === 'odesa' ? ' Найслабше місце — години тривог: за відкритим архівом індекс був би 6,4, а не 7,1.' : ''}${prevGap}${prev.month === '2026-10' ? ' Дані за кінець жовтня неповні.' : ''}</div>`;
+      <div class="trust"><strong>Наскільки це точно.</strong> Точних фактів: ${exact} з 6. Решту пораховано з повідомлень або оцінено нами.${cityId === 'odesa' ? ' Години тривог за вересень і жовтень 2026 — наша оцінка: в архіві діра.' : ''}${prevGap}${prev.month === '2026-10' ? ' Дані за кінець жовтня неповні.' : ''}</div>`;
 
     const years = {};
     for (const r of rows) (years[r.month.slice(0, 4)] ??= []).push(view.get(r));

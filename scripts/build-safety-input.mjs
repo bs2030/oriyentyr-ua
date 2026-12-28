@@ -64,7 +64,7 @@ async function main() {
   }
   const out = {
     source: 'Методика та дані автора проєкту',
-    dataAsOf: '2026-12-06',
+    dataAsOf: '2026-12-28',
     forecastMade: forecast.made,
     methodology: { summary: 'Бал 0–10: удари 25%, тривоги 20%, загиблі 20%, світло 15%, вода 10%, опалення 10%. Що вищий бал, то небезпечніше.' },
     cities,

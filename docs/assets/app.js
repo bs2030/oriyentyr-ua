@@ -1,9 +1,10 @@
-import { renderCeasefire } from './ceasefire.js?v=14';
-import { renderCity } from './safety.js?v=14';
-import { date, month } from './util.js?v=14';
-import { initSupport } from './support.js?v=14';
+import { renderCeasefire } from './ceasefire.js?v=15';
+import { renderCity } from './safety.js?v=15';
+import { renderAlerts } from './alerts.js?v=15';
+import { date, month } from './util.js?v=15';
+import { initSupport } from './support.js?v=15';
 
-const SECTIONS = ['ceasefire', 'kyiv', 'odesa'];
+const SECTIONS = ['ceasefire', 'kyiv', 'odesa', 'kharkiv', 'lviv', 'zaporizhzhia'];
 
 function show(name) {
   const target = SECTIONS.includes(name) ? name : name === 'safety' ? 'kyiv' : 'ceasefire';
@@ -11,9 +12,10 @@ function show(name) {
     const tab = document.getElementById(`tab-${s}`);
     tab.classList.toggle('active', s === target);
     tab.setAttribute('aria-selected', String(s === target));
+    if (s === target) tab.parentElement.scrollTo({ left: tab.offsetLeft - 60 });
     document.getElementById(`panel-${s}`).hidden = s !== target;
   }
-  document.getElementById('city-docs').hidden = target !== 'kyiv' && target !== 'odesa';
+  document.getElementById('city-docs').hidden = target === 'ceasefire';
   scrollTo(0, 0);
 }
 
@@ -51,4 +53,5 @@ Promise.all([load('ceasefire'), loadNews(), load('safety-index')]).then(([c, n, 
 draw('ceasefire-content', ['ceasefire', 'truces', 'events', 'news'], renderCeasefire);
 draw('kyiv-content', ['safety-index'], renderCity('kyiv'));
 draw('odesa-content', ['safety-index'], renderCity('odesa'));
+for (const id of ['kharkiv', 'lviv', 'zaporizhzhia']) draw(`${id}-content`, ['alerts'], renderAlerts(id));
 load('support').then(initSupport).catch(() => initSupport({}));
