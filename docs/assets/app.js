@@ -1,9 +1,11 @@
-import { renderCeasefire } from './ceasefire.js?v=12';
-import { renderReturn } from './return.js?v=12';
-import { renderCity } from './safety.js?v=12';
-import { initSupport } from './support.js?v=12';
+import { renderCeasefire } from './ceasefire.js?v=16';
+import { renderCity } from './safety.js?v=16';
+import { renderReturn } from './return.js?v=16';
+import { renderAlerts } from './alerts.js?v=16';
+import { date, month } from './util.js?v=16';
+import { initSupport } from './support.js?v=16';
 
-const SECTIONS = ['ceasefire', 'kyiv', 'odesa', 'return'];
+const SECTIONS = ['ceasefire', 'kyiv', 'odesa', 'kharkiv', 'lviv', 'zaporizhzhia', 'return'];
 
 function show(name) {
   const target = SECTIONS.includes(name) ? name : name === 'safety' ? 'kyiv' : 'ceasefire';
@@ -11,9 +13,10 @@ function show(name) {
     const tab = document.getElementById(`tab-${s}`);
     tab.classList.toggle('active', s === target);
     tab.setAttribute('aria-selected', String(s === target));
+    if (s === target) tab.parentElement.scrollTo({ left: tab.offsetLeft - 60 });
     document.getElementById(`panel-${s}`).hidden = s !== target;
   }
-  document.getElementById('city-docs').hidden = target !== 'kyiv' && target !== 'odesa';
+  document.getElementById('city-docs').hidden = target === 'ceasefire' || target === 'return';
   scrollTo(0, 0);
 }
 
@@ -40,8 +43,17 @@ const draw = async (id, names, render) => {
   }
 };
 
+/** Рядок угорі: коли що оновлено. Дати беремо з даних, а не з часу відкриття сторінки. */
+Promise.all([load('ceasefire'), loadNews(), load('safety-index')]).then(([c, n, s]) => {
+  const at = new Intl.DateTimeFormat('uk-UA', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Kyiv' }).format(new Date(n.updatedAt));
+  const el = document.getElementById('updated');
+  el.innerHTML = `<b>Оновлено.</b> <span>Новини: ${at}</span> <span>Індекс перемир’я: ${date(c.index.date)}</span> <span>Безпека міст: за ${month(s.cities.kyiv.historical.at(-1).month)}</span>`;
+  el.hidden = false;
+}).catch(console.error);
+
 draw('ceasefire-content', ['ceasefire', 'truces', 'events', 'news'], renderCeasefire);
 draw('kyiv-content', ['safety-index'], renderCity('kyiv'));
 draw('odesa-content', ['safety-index'], renderCity('odesa'));
+for (const id of ['kharkiv', 'lviv', 'zaporizhzhia']) draw(`${id}-content`, ['alerts'], renderAlerts(id));
 draw('return-content', ['return'], renderReturn);
 load('support').then(initSupport).catch(() => initSupport({}));

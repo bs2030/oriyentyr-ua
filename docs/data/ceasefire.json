@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-29",
   "main": [
     {
       "id": "cf10-2027-12",
@@ -33,9 +33,27 @@
             "url": "https://www.frenzycap.com/predictions/polymarket/0x9d03dc73aeadaa0c31e31de3f4ac946fe1cf7c67a72020c5223aeab23a16ac9c",
             "date": "2026-12-24"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "value": 35,
+          "src": {
+            "name": "Polymarket",
+            "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "date": "2026-12-29",
+          "value": 34,
+          "src": {
+            "name": "Polymarket",
+            "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+            "date": "2026-12-29"
+          }
         }
       ],
-      "volume": "$28,9 тис. за добу",
+      "volume": "$390 524",
       "cond": "Потрібне взаємне припинення бойових дій, яке почалося до цієї дати й тривало щонайменше 10 календарних днів поспіль. Односторонні паузи не рахуються."
     },
     {
@@ -52,9 +70,27 @@
             "url": "",
             "date": "2026-12-12"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "value": 18,
+          "src": {
+            "name": "Polymarket",
+            "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "date": "2026-12-29",
+          "value": 17,
+          "src": {
+            "name": "Polymarket",
+            "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+            "date": "2026-12-29"
+          }
         }
       ],
-      "volume": "немає даних",
+      "volume": "$145 176",
       "cond": "Потрібне взаємне припинення бойових дій, яке почалося до цієї дати й тривало щонайменше 10 календарних днів поспіль. Односторонні паузи не рахуються."
     },
     {
@@ -80,9 +116,27 @@
             "url": "",
             "date": "2026-12-12"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "value": 11,
+          "src": {
+            "name": "Polymarket",
+            "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "date": "2026-12-29",
+          "value": 11,
+          "src": {
+            "name": "Polymarket",
+            "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+            "date": "2026-12-29"
+          }
         }
       ],
-      "volume": "немає даних",
+      "volume": "$719 505",
       "cond": "Потрібне взаємне припинення бойових дій, яке почалося до цієї дати й тривало щонайменше 10 календарних днів поспіль. Односторонні паузи не рахуються."
     },
     {
@@ -228,7 +282,7 @@
   "platforms": [
     {
       "name": "Polymarket",
-      "text": "Сайт заблоковано в кількох країнах, зокрема в Італії. Цифри від 24 грудня взято з публікацій і з самим майданчиком не звірено. Наведено окремі числа з публікацій із датою кожної.",
+      "text": "Сайт заблоковано в кількох країнах, зокрема в Італії. Графік вставлено офіційним кодом майданчика, без кнопок для ставок.",
       "src": [
         {
           "name": "SBC News",
@@ -239,7 +293,7 @@
     },
     {
       "name": "Metaculus",
-      "text": "Умови від 3 грудня 2026 дозволяють лише особисте некомерційне використання, а перепублікація потребує письмового дозволу. Тому цифри не показано, лише посилання на питання.",
+      "text": "Графік вставлено офіційним кодом, який Metaculus дає для чужих сайтів. Перепублікація інших матеріалів потребує письмового дозволу.",
       "src": [
         {
           "name": "Питання на Metaculus",
@@ -265,25 +319,107 @@
       ]
     }
   ],
-  "others": [
-    {
-      "platform": "Metaculus",
-      "q": "Чи підпишуть офіційне перемир’я або мир до кінця 2027 року?",
-      "url": "https://www.metaculus.com/questions/45802/",
-      "note": "Цифру дивіться на сайті: публікувати її можна лише з письмового дозволу."
+  "index": {
+    "date": "2026-12-29",
+    "market": "cf10-2027-12",
+    "ladder": [
+      "cf10-2027-03",
+      "cf10-2027-06",
+      "cf10-2027-12"
+    ],
+    "metaculus": {
+      "url": "https://www.metaculus.com/questions/18546/",
+      "p25": "2027-04-29",
+      "p50": "2028-02-07",
+      "p75": "2029-02-22",
+      "forecasters": 415,
+      "date": "2026-12-29",
+      "before": {
+        "date": "2026-07-29",
+        "p50": "2027-11-24",
+        "src": {
+          "name": "Українські новини",
+          "url": "https://ukranews.com/en/news/1165616-not-this-year-international-analysts-assess-chances-of-ending-war-in-ukraine"
+        }
+      }
     },
-    {
-      "platform": "Kalshi",
-      "q": "Чи відбудуться президентські вибори в Україні до кінця 2027 року?",
-      "url": "https://kalshi.com/markets/kxelectukraine",
-      "note": "Цифру дивіться на сайті: публікувати її можна лише з письмового дозволу. Прямого ринку про перемир’я тут немає, станом на 12.12.2026."
-    }
-  ],
-  "headline": {
-    "ladder": ["cf10-2027-03", "cf10-2027-06", "cf10-2027-12"],
+    "extra": [
+      {
+        "name": "Telegram-канал «Коли закінчиться війна в Україні?»",
+        "value": "травень 2027",
+        "date": "2026-11-29",
+        "note": "Прогноз складає штучний інтелект. Канал не подає відсотка і не оновлювався з 29.11.2026, тому в індекс не входить."
+      }
+    ],
     "signals": [
-      { "id": "peace-2027-12", "label": "Підпишуть мирну угоду до кінця 2027 року" },
-      { "id": "elect-2027-12", "label": "Призначать президентські вибори до кінця 2027 року", "note": "Торгів мало, відсоток ненадійний." }
+      {
+        "name": "Переговори",
+        "state": "flat",
+        "word": "на паузі",
+        "date": "2026-12-18",
+        "text": "Останній раунд за участю США був 10–11 листопада в Абу-Дабі, без прориву. Дати наступного немає; Зеленський допускає зустріч після свят.",
+        "sources": [
+          {
+            "name": "UA.News",
+            "url": "https://ua.news/ua/ukraine/zelenskii-dopustiv-vidnovlennia-peregovoriv-v-abu-dabi-pislia-sviat"
+          },
+          {
+            "name": "Tribune",
+            "url": "https://tribune.com.ua/zelenskyj-nazvav-umovu-novogo-raundu/"
+          }
+        ]
+      },
+      {
+        "name": "Дотримання пауз",
+        "state": "bad",
+        "word": "погано",
+        "date": "2026-12-26",
+        "text": "За 48 годин різдвяної паузи Генштаб ЗСУ нарахував 7 383 порушення з боку Росії. Приблизно через годину після її кінця Росія вдарила балістикою по Києву.",
+        "sources": [
+          {
+            "name": "Українська правда",
+            "url": "https://www.pravda.com.ua/news/2026/12/26/8069475/"
+          },
+          {
+            "name": "NV",
+            "url": "https://nv.ua/ukr/ukraine/events/v-ukrajini-ogolosili-zagrozu-balistiki-raketa-v-napryamku-kiyeva-50671016.html"
+          }
+        ]
+      },
+      {
+        "name": "Шкода для цивільних",
+        "state": "bad",
+        "word": "гірше",
+        "date": "2026-12-16",
+        "text": "За листопад ООН підтвердила щонайменше 337 загиблих і 1 372 поранених цивільних. Це на 37% більше, ніж торік у листопаді.",
+        "sources": [
+          {
+            "name": "ООН",
+            "url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-November-2026"
+          }
+        ]
+      },
+      {
+        "name": "Обміни полоненими",
+        "state": "good",
+        "word": "краще",
+        "date": "2026-12-29",
+        "text": "15–16 грудня додому повернулися 1 002 військові. Ще один обмін, 700 на 700, оголошено на 30–31 грудня.",
+        "sources": [
+          {
+            "name": "ТВА",
+            "url": "https://tva.ua/2026/12/16/z-rosijskoho-polonu-zvilnyly-shche-502-ukrainskykh-vijskovykh/"
+          },
+          {
+            "name": "24 Канал",
+            "url": "https://24tv.ua/obmin-polonenimi-15-grudnya-2026-kogo-zvilnili_n3226889"
+          },
+          {
+            "name": "Інтерфакс-Україна",
+            "url": "https://interfax.com.ua/news/general/1259406.html"
+          }
+        ]
+      }
     ]
   }
 }

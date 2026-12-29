@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Для українців за кордоном, які думають про повернення: чи ближчає перемир’я і як змінюється безпека в Києві та Одесі. Дані з датами й джерелами.">
+  <meta name="description" content="Для українців за кордоном, які думають про повернення: чи ближчає перемир’я і як змінюється безпека у Києві, Одесі, Харкові, Львові й Запоріжжі. Дані з датами й джерелами.">
   <meta name="theme-color" content="#0f172a">
   <title>Орієнтир: чи ближчає перемир’я і як змінюється безпека міст</title>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oriyentyr.comptechm.com.ua/">
   <meta property="og:title" content="Орієнтир: чи ближчає перемир’я і як змінюється безпека міст">
-  <meta property="og:description" content="Для українців за кордоном, які думають про повернення. Дані про Київ та Одесу з датами й джерелами.">
-  <link rel="stylesheet" href="assets/styles.css?v=12">
+  <meta property="og:description" content="Для українців за кордоном, які думають про повернення. Дані про Київ, Одесу, Харків, Львів і Запоріжжя з датами й джерелами.">
+  <link rel="stylesheet" href="assets/styles.css?v=16">
 </head>
 <body>
   <header class="site-header">
@@ -24,20 +24,27 @@
       </div>
     </div>
     <nav class="tabs-bar" aria-label="Розділи">
-      <div class="container tabs-inner four" role="tablist">
+      <div class="container tabs-inner cities" role="tablist">
         <button class="tab-btn active" role="tab" id="tab-ceasefire" aria-controls="panel-ceasefire" aria-selected="true"><span class="tab-label">Перемир’я</span></button>
         <button class="tab-btn" role="tab" id="tab-kyiv" aria-controls="panel-kyiv" aria-selected="false"><span class="tab-label">Київ</span></button>
         <button class="tab-btn" role="tab" id="tab-odesa" aria-controls="panel-odesa" aria-selected="false"><span class="tab-label">Одеса</span></button>
+        <button class="tab-btn" role="tab" id="tab-kharkiv" aria-controls="panel-kharkiv" aria-selected="false"><span class="tab-label">Харків</span></button>
+        <button class="tab-btn" role="tab" id="tab-lviv" aria-controls="panel-lviv" aria-selected="false"><span class="tab-label">Львів</span></button>
+        <button class="tab-btn" role="tab" id="tab-zaporizhzhia" aria-controls="panel-zaporizhzhia" aria-selected="false"><span class="tab-label">Запоріжжя</span></button>
         <button class="tab-btn" role="tab" id="tab-return" aria-controls="panel-return" aria-selected="false"><span class="tab-label">Повернення</span></button>
       </div>
     </nav>
   </header>
 
   <main class="container main-content">
+    <p class="updated" id="updated" hidden></p>
     <section id="panel-ceasefire" class="section-panel" role="tabpanel" aria-labelledby="tab-ceasefire"><div id="ceasefire-content" class="stack"></div></section>
 
     <section id="panel-kyiv" class="section-panel" role="tabpanel" aria-labelledby="tab-kyiv" hidden><div id="kyiv-content" class="stack"></div></section>
     <section id="panel-odesa" class="section-panel" role="tabpanel" aria-labelledby="tab-odesa" hidden><div id="odesa-content" class="stack"></div></section>
+    <section id="panel-kharkiv" class="section-panel" role="tabpanel" aria-labelledby="tab-kharkiv" hidden><div id="kharkiv-content" class="stack"></div></section>
+    <section id="panel-lviv" class="section-panel" role="tabpanel" aria-labelledby="tab-lviv" hidden><div id="lviv-content" class="stack"></div></section>
+    <section id="panel-zaporizhzhia" class="section-panel" role="tabpanel" aria-labelledby="tab-zaporizhzhia" hidden><div id="zaporizhzhia-content" class="stack"></div></section>
     <section id="panel-return" class="section-panel" role="tabpanel" aria-labelledby="tab-return" hidden>
       <div class="section-head">
         <div>
@@ -56,7 +63,7 @@
         </div>
         <p class="legal-intro">Як рівень безпекового ризику в місті пов’язаний із мобілізаційними заходами та щоденним режимом:</p>
         <ul class="legal-list">
-          <li><strong>Посилення безпекових заходів і перевірки документів.</strong> У періоди підвищеної загрози в Києві та Одесі зазвичай посилюється робота блокпостів і спільних патрулів (поліція + ТЦК та СП), що збільшує частоту перевірок військово-облікових документів у громадських місцях.</li>
+          <li><strong>Посилення безпекових заходів і перевірки документів.</strong> У періоди підвищеної загрози у Києві, Одесі, Харкові, Львові й Запоріжжі зазвичай посилюється робота блокпостів і спільних патрулів (поліція + ТЦК та СП), що збільшує частоту перевірок військово-облікових документів у громадських місцях.</li>
           <li><strong>Обов’язок мати документи при собі.</strong> Під час дії воєнного стану чоловіки віком 18–60 років зобов’язані мати при собі військово-обліковий документ (паперовий або електронний у «Резерв+») разом із документом, що посвідчує особу, та пред’являти їх на вимогу уповноважених осіб.</li>
           <li><strong>Комендантська година та переміщення.</strong> Місцеві військові адміністрації Києва й Одеси можуть змінювати тривалість комендантської години та правила пересування залежно від безпекової ситуації; порушення режиму саме по собі стає підставою для зупинки та перевірки.</li>
           <li><strong>Зміна місця проживання та облік.</strong> Переїзд між містами не звільняє від військового обліку: законодавство вимагає повідомляти про зміну адреси проживання у встановлений строк; невідповідність даних може призвести до внесення позначки про порушення правил обліку.</li>
@@ -99,6 +106,6 @@
     </div>
   </footer>
 
-  <script type="module" src="assets/app.js?v=12"></script>
+  <script type="module" src="assets/app.js?v=16"></script>
 </body>
 </html>

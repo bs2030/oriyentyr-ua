@@ -736,3 +736,27 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .others h4 { margin: 0; }
 .others p { margin: 6px 0 0; }
 .card .parts-title { margin: 24px 0 0; } .parts-title + .parts { margin-top: 10px; }
+
+/* Прозорість: внесок кожного показника, сума, живі графіки */
+.why .pts { font-variant-numeric: tabular-nums; }
+.ptsbar { grid-column: 1 / -1; height: 8px; margin: 4px 0; border-radius: 4px; background: var(--surface-muted); overflow: hidden; }
+.ptsbar u { display: block; height: 100%; background: var(--accent); }
+.why details { grid-column: 1 / -1; }
+.why details > summary { min-height: 40px; font-size: .92rem; }
+.why details p { margin: 4px 0; }
+.sum { margin: 18px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--surface-muted); font-variant-numeric: tabular-nums; }
+.sum b { font-size: 1.15rem; }
+.trust { margin-top: 12px; padding: 12px 14px; border: 1px solid var(--warn-border); border-radius: 10px; background: var(--warn-soft); }
+.live { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; margin-top: 14px; }
+.live figure { margin: 0; }
+.live iframe { width: 100%; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+
+.updated { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0 0 12px; color: var(--text-muted); font-size: .92rem; }
+
+/* Шість вкладок: на телефоні рядок гортається вбік */
+.tabs-inner.cities { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; position: relative; }
+.tabs-inner.cities::-webkit-scrollbar { display: none; }
+.cities .tab-btn { flex: 1 0 auto; min-height: 44px; justify-content: center; padding-inline: 14px; }
+
+.nowbox { margin: 14px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--surface-muted); }
+.plain { margin: 8px 0 0; padding-left: 20px; } .plain li { margin: 4px 0; }
