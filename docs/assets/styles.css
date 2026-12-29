@@ -757,3 +757,6 @@ summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; padding: 8px 0; 
 .tabs-inner.cities { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; position: relative; }
 .tabs-inner.cities::-webkit-scrollbar { display: none; }
 .cities .tab-btn { flex: 1 0 auto; min-height: 44px; justify-content: center; padding-inline: 14px; }
+
+.nowbox { margin: 14px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--surface-muted); }
+.plain { margin: 8px 0 0; padding-left: 20px; } .plain li { margin: 4px 0; }

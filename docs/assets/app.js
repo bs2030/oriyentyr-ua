@@ -1,8 +1,8 @@
-import { renderCeasefire } from './ceasefire.js?v=15';
-import { renderCity } from './safety.js?v=15';
-import { renderAlerts } from './alerts.js?v=15';
-import { date, month } from './util.js?v=15';
-import { initSupport } from './support.js?v=15';
+import { renderCeasefire } from './ceasefire.js?v=16';
+import { renderCity } from './safety.js?v=16';
+import { renderAlerts } from './alerts.js?v=16';
+import { date, month } from './util.js?v=16';
+import { initSupport } from './support.js?v=16';
 
 const SECTIONS = ['ceasefire', 'kyiv', 'odesa', 'kharkiv', 'lviv', 'zaporizhzhia'];
 

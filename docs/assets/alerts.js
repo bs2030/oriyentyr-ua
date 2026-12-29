@@ -1,4 +1,4 @@
-import { date, link, month, trend } from './util.js?v=15';
+import { date, link, month, trend } from './util.js?v=16';
 
 const IN = { kharkiv: 'У Харкові', lviv: 'У Львові', zaporizhzhia: 'У Запоріжжі' };
 const RISE = '#c2410c';

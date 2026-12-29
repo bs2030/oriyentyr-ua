@@ -1,4 +1,4 @@
-import { chart, date, esc, links, month, n1, trend } from './util.js?v=15';
+import { chart, date, esc, links, month, n1, trend } from './util.js?v=16';
 
 const RISE = '#c2410c';
 const FALL = '#15803d';
