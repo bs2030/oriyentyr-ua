@@ -231,5 +231,255 @@
    "water": "На піку блекауту без води була більшість міста, це відповідало б рівню 3.",
    "heat": "Джерело — місцеве видання, воно пояснює це технічною аварією."
   }
+ },
+ "kharkiv": {
+  "atLeast": [
+   "strikes"
+  ],
+  "sources": {
+   "alerts": [
+    {
+     "name": "Відкритий архів повітряних тривог, В. Клименко",
+     "url": "https://github.com/Vadimkin/ukrainian-air-raid-sirens-dataset",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "Харків Times (міський голова)",
+     "url": "https://times.kharkiv.ua/2026/12/01/rosiyani-150-raziv-atakuvali-harkiv-u-listopadi-sered-184-postrazhdalih-semero-ditej/",
+     "date": "2026-12-01"
+    }
+   ],
+   "strikes": [
+    {
+     "name": "Харків Times (міський голова)",
+     "url": "https://times.kharkiv.ua/2026/12/01/rosiyani-150-raziv-atakuvali-harkiv-u-listopadi-sered-184-postrazhdalih-semero-ditej/",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "ZAXID.NET (03.11)",
+     "url": "https://zaxid.net/rosiya_zavdala_raketnogo_udaru_vibuhi_lunali_u_kilkoh_oblastyah_n1649254",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "SQ (26.11)",
+     "url": "https://www.sq.com.ua/ukr/novini/26.11.2026/masovana-ataka-na-xarkiv-zranku-26-listopada-prilit-po-visu-ta-energoobjektu",
+     "date": "2026-11-26"
+    }
+   ],
+   "deaths": [
+    {
+     "name": "Харків Times (міський голова)",
+     "url": "https://times.kharkiv.ua/2026/12/01/rosiyani-150-raziv-atakuvali-harkiv-u-listopadi-sered-184-postrazhdalih-semero-ditej/",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "АТН (міський голова)",
+     "url": "https://atn.ua/kharkiv/rosiiany-zminyly-taktyku-udariv-po-kharkovu-terekhov-rozpoviv-pro-ataky-u-lystopadi-532417",
+     "date": "2026-12-01"
+    }
+   ],
+   "power": [
+    {
+     "name": "KHARKIV Today (Харківобленерго)",
+     "url": "https://2day.kh.ua/ua/kharkow/svitlo-mozhut-vyklyuchaty-na-17-hodyn-yaki-hrafiky-zastosovuyut-na-kharkivshchyni",
+     "date": "2026-11-10"
+    }
+   ],
+   "water": [
+    {
+     "name": "Ґвара Медіа (міська рада)",
+     "url": "https://gwaramedia.com/zhiteli-pyatihatok-u-harkovi-kilka-dniv-zalishayutsya-bez-vodi-prichina/",
+     "date": "2026-11-18"
+    }
+   ],
+   "heat": [
+    {
+     "name": "SQ (інтерв’ю міського голови)",
+     "url": "https://www.sq.com.ua/ukr/novini/13.11.2026/comu-v-castini-xarkova-dosi-nemaje-opalennya-poyasnennya-terexova",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  "flags": {
+   "alerts": "Архів дає 402 години для міста й району, без більшої частини 1 листопада. Міський голова назвав 387 годин для самого міста. Обидві цифри дають 10.",
+   "strikes": "За повідомленнями нарахували щонайменше 23 дні з ударами і 2 масовані атаки. Міський голова назвав 150 ударів за місяць. Оцінка 10 тримається вже з 19 днів.",
+   "deaths": "П’ятеро загиблих і 184 поранені за даними міського голови. Його слова передали два видання, іншого першоджерела не знайдено.",
+   "power": "Аварійні відключення в місті були. Але скільки годин люди сиділи без світла, не знайдено: погодинні графіки області в самому місті не діяли. Тому в бал не входить.",
+   "water": "Перебої кілька діб в одному мікрорайоні. По всьому місту даних не знайдено.",
+   "heat": "Після ударів по теплостанціях частина міста лишалась без опалення ще 13 листопада. Скільки будинків, не знайдено. Тому в бал не входить, а насправді ризик може бути вищим."
+  }
+ },
+ "lviv": {
+  "atLeast": [],
+  "sources": {
+   "alerts": [
+    {
+     "name": "Відкритий архів повітряних тривог, В. Клименко",
+     "url": "https://github.com/Vadimkin/ukrainian-air-raid-sirens-dataset",
+     "date": "2026-12-28"
+    }
+   ],
+   "strikes": [
+    {
+     "name": "LB.ua (20.11)",
+     "url": "https://lb.ua/society/2026/11/20/782508_obstril_lvova_chastini_budinkiv.html",
+     "date": "2026-11-20"
+    }
+   ],
+   "deaths": [
+    {
+     "name": "LB.ua (20.11)",
+     "url": "https://lb.ua/society/2026/11/20/782508_obstril_lvova_chastini_budinkiv.html",
+     "date": "2026-11-20"
+    }
+   ],
+   "power": [
+    {
+     "name": "DailyLviv (Львівобленерго, 20.11)",
+     "url": "https://dailylviv.com/news/enerhetyka/bez-svitla-vid-3-5-do-6-5-hodyny-hrafik-pohodynnykh-vidklyuchen-elektroenerhiyi-na-lvivshchyni-20-lystopada-199611",
+     "date": "2026-11-20"
+    },
+    {
+     "name": "DailyLviv (Львівобленерго, 25.11)",
+     "url": "https://dailylviv.com/news/enerhetyka/try-pidcherhy-matymut-svitlo-vprodovzh-doby-hrafik-hpv-elektroenerhiyi-na-lvivshchyni-199924-4519",
+     "date": "2026-11-24"
+    }
+   ],
+   "water": [
+    {
+     "name": "DailyLviv (міська рада)",
+     "url": "https://dailylviv.com/news/avariya/znestrumlennya-nasosnykh-stantsiy-u-lvovi-cherez-rosiysku-ataku-shcho-z-vodoyu-199625",
+     "date": "2026-11-20"
+    }
+   ],
+   "heat": [
+    {
+     "name": "Львівський портал",
+     "url": "https://portal.lviv.ua/news/2026/11/11/chastyni-sykhova-vymknuly-opalennia-ta-hariachu-vodu",
+     "date": "2026-11-11"
+    }
+   ]
+  },
+  "flags": {
+   "alerts": "15 годин по Львівському району, без більшої частини 1 листопада.",
+   "strikes": "Підтверджено один день, 20 листопада, це була масована атака. Удари по селах громади 1 і 29 листопада до міста не зараховано.",
+   "deaths": "Двоє загиблих і десятеро поранених 20 листопада.",
+   "power": "Графіки знайдено лише за 20–30 листопада: від 0 до 6,5 години на добу за тими, що ми прочитали. Про першу половину місяця даних немає.",
+   "water": "20 листопада у частині будинків був знижений тиск, вода не зникала.",
+   "heat": "11 листопада через аварію на мережі 53 будинки були без тепла. Це видно лише з уривка в пошуку: сама сторінка нам не відкрилась."
+  }
+ },
+ "zaporizhzhia": {
+  "atLeast": [
+   "strikes",
+   "deaths"
+  ],
+  "sources": {
+   "alerts": [
+    {
+     "name": "Відкритий архів повітряних тривог, В. Клименко",
+     "url": "https://github.com/Vadimkin/ukrainian-air-raid-sirens-dataset",
+     "date": "2026-12-28"
+    }
+   ],
+   "strikes": [
+    {
+     "name": "ZAXID.NET (13.11)",
+     "url": "https://zaxid.net/rosiyani_vdarili_po_zhitlovomu_sektoru_zaporizhzhya_ye_zagibli_ta_piv_sotni_poranenih_n1650157",
+     "date": "2026-11-13"
+    },
+    {
+     "name": "LB.ua (17.11)",
+     "url": "https://lb.ua/society/2026/11/17/781630_rf_zavdala_kombinovanogo_udaru.html",
+     "date": "2026-11-17"
+    },
+    {
+     "name": "Inform.zp.ua (22.11)",
+     "url": "https://www.inform.zp.ua/uk/2026/11/22/407060_nichnyj-masovanyj-obstril-zaporizhzhya-ye-postrazhdali-foto",
+     "date": "2026-11-22"
+    },
+    {
+     "name": "Inform.zp.ua (24.11)",
+     "url": "https://www.inform.zp.ua/uk/2026/11/24/407332_u-zaporizhzhi-vnaslidok-rosijskoyi-ataky-zagynuly-dvoye-lyudej-shhe-40-poraneni",
+     "date": "2026-11-24"
+    }
+   ],
+   "deaths": [
+    {
+     "name": "13.11, троє",
+     "url": "https://zaxid.net/rosiyani_vdarili_po_zhitlovomu_sektoru_zaporizhzhya_ye_zagibli_ta_piv_sotni_poranenih_n1650157",
+     "date": "2026-11-13"
+    },
+    {
+     "name": "16.11, одна",
+     "url": "https://www.inform.zp.ua/uk/2026/11/16/406300_u-zaporizhzhi-cherez-rosijsku-ataku-zagynula-64-richna-zhinka-prokuratura-rozpochala-rozsliduvannya",
+     "date": "2026-11-16"
+    },
+    {
+     "name": "17.11, двоє",
+     "url": "https://lb.ua/society/2026/11/17/781630_rf_zavdala_kombinovanogo_udaru.html",
+     "date": "2026-11-17"
+    },
+    {
+     "name": "22.11, один",
+     "url": "https://www.inform.zp.ua/uk/2026/11/22/407095_u-zaporizhzhi-zagynuv-cholovik-na-kichkasi-vnaslidok-obstrilu-ova",
+     "date": "2026-11-22"
+    },
+    {
+     "name": "24.11, двоє",
+     "url": "https://www.inform.zp.ua/uk/2026/11/24/407332_u-zaporizhzhi-vnaslidok-rosijskoyi-ataky-zagynuly-dvoye-lyudej-shhe-40-poraneni",
+     "date": "2026-11-24"
+    },
+    {
+     "name": "26.11, одна",
+     "url": "https://lb.ua/society/2026/11/26/783848_rosiyski_viyska_atakuvali.html",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "29.11, одна",
+     "url": "https://akzent.zp.ua/rosiyany-vdaryly-kabamy-po-zaporizhzhyu-zagynula-zhinka-kilkist-poranenyh-zrosla-do-chotyroh/",
+     "date": "2026-11-29"
+    }
+   ],
+   "power": [
+    {
+     "name": "Акцент (Запоріжжяобленерго, 26.11)",
+     "url": "https://akzent.zp.ua/u-zaporizhzhi-onovyly-grafiky-vidklyuchen-na-26-lystopada-do-12-5-godyny-bez-svitla/",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "Акцент (Запоріжжяобленерго, 03.11)",
+     "url": "https://akzent.zp.ua/onovleni-grafiky-vidklyuchen-svitla-zaporizhzhya-3-lystopada-2026/",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "Акцент (знеструмлення 15.11)",
+     "url": "https://akzent.zp.ua/najmasshtabnishyj-blekaut-za-piv-roku-na-zaporizhzhi-za-12-godyn-zazhyvyly-359-tysyach-spozhyvachiv/",
+     "date": "2026-11-16"
+    }
+   ],
+   "water": [
+    {
+     "name": "Inform.zp.ua (15.11)",
+     "url": "https://www.inform.zp.ua/uk/2026/11/15/406206_chastyna-zaporizhzhya-bez-svitla-vody-ta-opalennya-vnaslidok-obstrilu-koly-vidnovlyat/",
+     "date": "2026-11-15"
+    }
+   ],
+   "heat": [
+    {
+     "name": "Inform.zp.ua (15.11)",
+     "url": "https://www.inform.zp.ua/uk/2026/11/15/406206_chastyna-zaporizhzhya-bez-svitla-vody-ta-opalennya-vnaslidok-obstrilu-koly-vidnovlyat/",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  "flags": {
+   "alerts": "600 годин для міста й району, без більшої частини 1 листопада.",
+   "strikes": "За повідомленнями нарахували щонайменше 23 дні з ударами і 4 масовані атаки. Ще 7 днів не з’ясовано. Оцінка 10 тримається вже з 13 днів.",
+   "deaths": "Місячного підсумку по місту не знайдено. Це сума семи підтверджених випадків, тому справжня цифра може бути більшою. Загиблі в селах району сюди не входять.",
+   "power": "За графіками від 7 до 12,5 години на добу. 15 листопада великий збій: 359 тисяч споживачів у місті й області.",
+   "water": "15 листопада перебої після удару. Влада обіцяла відновити подачу за 30 хвилин, підтвердження не знайдено.",
+   "heat": "15 листопада частина міста без тепла. Влада обіцяла повернути його 75% споживачів за годину. Скільки будинків, не знайдено."
+  }
  }
 }

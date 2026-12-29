@@ -40,7 +40,43 @@ const without = (r) => { const use = REASONS.filter(([k]) => r[k] != null && !r.
 
 const seg = (key, label, list) => `<div class="seg small" data-key="${key}" role="group" aria-label="${label}">${list.map(([k, n]) => `<button type="button" data-v="${k}">${n}</button>`).join('')}</div>`;
 
-/** Одне місто — одна вкладка: цифра, графік, чому так, роки. Міста разом не показуємо. */
+const KIND = { факт: 'Факт із джерела', розрахунок: 'Пораховано з повідомлень', оцінка: 'Наша оцінка' };
+/** З чого складається бал міста, для якого є лише один місяць. Чого не знайдено, те в бал не входить. */
+export const breakdown = (city) => {
+  const last = city.historical.at(-1);
+  const pts = inIndex(last);
+  const peak = Math.max(...KEYS.map((k) => pts[k] ?? 0));
+  const known = REASONS.filter(([k]) => pts[k] != null);
+  const all = known.reduce((s, [, , w]) => s + w, 0);
+  return `<h3 class="card-title">З чого складається ${n1(last.score)}</h3>
+    <p>Формула та сама, що для інших міст.${known.length < 6 ? ` Знайдено ${known.length} з 6 показників, тому бал пораховано лише за ними і він менш точний.` : ''}</p>
+    <ul class="why">${REASONS.map(([k, name, share, say]) => `<li><b>${name}</b><b class="pts">${pts[k] == null ? NODATA : `+${n2(pts[k])}`}</b>${pts[k] == null ? '' : `<i class="ptsbar"><u style="width:${(pts[k] / peak) * 100}%"></u></i>`}
+      <p>${pts[k] == null ? '' : `${city.atLeast.includes(k) ? 'щонайменше ' : ''}${esc(say(last.raw))}<br><small>Оцінка ${n1(last[k])} × вага ${Math.round((share / all) * 100)}%.</small>`}</p>
+      <details><summary>Звідки це і чи точно</summary><p>${pts[k] == null ? '' : `<strong>${esc(KIND[last.basis[k]] ?? last.basis[k])}.</strong> `}${esc(city.flags[k] ?? '')}</p><p>${RULE[k]}</p><p><small>${links(city.sources[k] || [])}</small></p></details></li>`).join('')}</ul>
+    <p class="sum">${known.map(([k]) => n2(pts[k])).join(' + ')} = <b>${n1(last.score)}</b></p>`;
+};
+
+/** Зведення: усі міста за один і той самий місяць, від найнебезпечнішого. */
+export const renderSummary = (data, root) => {
+  const all = Object.entries(data.cities).map(([id, c]) => ({ id, name: c.nameUk, last: c.historical.at(-1) })).filter((c) => c.last);
+  const at = all.map((c) => c.last.month).sort()[0];
+  const rows = all.map((c) => ({ ...c, last: data.cities[c.id].historical.find((r) => r.month === at) })).filter((c) => c.last).sort((a, b) => b.last.score - a.last.score);
+  const known = (r) => KEYS.filter((k) => r[k] != null && !r.noData.includes(k)).length;
+  // Різниця до 0,5 бала менша за похибку даних, тому такі міста називаємо разом.
+  const top = rows.filter((r) => rows[0].last.score - r.last.score < 0.5);
+  const low = rows.at(-1);
+  root.innerHTML = `<article class="card">
+    <h2 class="card-title">Де небезпечніше: ${month(at)}</h2>
+    <p>Найнебезпечніше: <b>${top.map((r) => esc(r.name)).join(' і ')}</b>. Найспокійніше з п’яти міст: <b>${esc(low.name)}</b>. Що вищий бал, то небезпечніше.</p>
+    <table class="cities-table"><thead><tr><th>Місто</th><th>Бал</th><th>Удари</th><th>Тривоги</th><th>Загиблі</th></tr></thead><tbody>${rows.map(({ id, name, last }) => `<tr>
+      <td><a href="#${id}">${esc(name)}</a></td>
+      <td><b>${n1(last.score)}</b>${known(last) < 6 ? '*' : ''}<i class="ptsbar"><u style="width:${last.score * 10}%"></u></i></td>
+      ${['strikes', 'alerts', 'deaths'].map((k) => `<td>${last[k] == null || last.noData.includes(k) ? NODATA : n1(last[k])}</td>`).join('')}</tr>`).join('')}</tbody></table>
+    <p class="period-note">Усі цифри в таблиці — бали від 0 до 10. Загальний бал однаково рахуємо для всіх міст: удари, тривоги, загиблі, світло, вода, опалення. Натисніть на місто, щоб побачити розрахунок і джерела.${rows.some((r) => known(r.last) < 6) ? ' * Знайдено не всі шість показників.' : ''} Дані зібрано ${date(data.dataAsOf)}. Це порівняння за один місяць, а не гарантія безпеки.</p>
+  </article>`;
+};
+
+/** Одне місто — одна вкладка: цифра, графік, чому так, роки. */
 export const renderCity = (cityId) => (data, root) => {
   const state = { view: 'risk', period: '12' };
   root.innerHTML = `

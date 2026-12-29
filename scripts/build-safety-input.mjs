@@ -38,7 +38,7 @@ async function main() {
   const json = async (f) => JSON.parse(await fs.readFile(`data-sources/${f}`, 'utf8'));
   const [sources, forecast] = await Promise.all([json('safety-sources.json'), json('safety-forecast.json')]);
   const cities = {};
-  for (const city of ['kyiv', 'odesa']) {
+  for (const city of ['kyiv', 'odesa', 'kharkiv', 'lviv', 'zaporizhzhia']) {
     const rows = parseCsv(await fs.readFile(`data-sources/${city}_monthly.csv`, 'utf8'));
     cities[city] = {
       historical: rows.map((r) => {
@@ -52,19 +52,19 @@ async function main() {
           basis: Object.fromEntries(Object.entries(BASIS).map(([a, b]) => [a, r[b]])),
         };
       }),
-      forecast: ['war', 'cease'].flatMap((scenario) =>
+      forecast: !forecast.quarterly[city] ? [] : ['war', 'cease'].flatMap((scenario) =>
         forecast.quarterly[city][scenario].map((s, i) => {
           const [y, q] = forecast.quarterly.quarters[i].split('-').map(Number);
           return { month: `${y}-${String(q * 3 - 2).padStart(2, '0')}`, scenario, score: s };
         })
       ),
-      forecastYearly: forecast.yearly[city],
+      forecastYearly: forecast.yearly[city] ?? null,
       ...sources[city],
     };
   }
   const out = {
     source: 'Методика та дані автора проєкту',
-    dataAsOf: '2026-12-28',
+    dataAsOf: '2026-12-29',
     forecastMade: forecast.made,
     methodology: { summary: 'Бал 0–10: удари 25%, тривоги 20%, загиблі 20%, світло 15%, вода 10%, опалення 10%. Що вищий бал, то небезпечніше.' },
     cities,

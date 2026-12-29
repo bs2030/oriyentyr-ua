@@ -1,7 +1,7 @@
 /**
  * Автоматичне оновлення розділу «Ризик у місті» (раз на місяць, 1-го числа).
  * Правила:
- *  - Тільки Київ та Одеса.
+ *  - П'ять міст: Київ, Одеса, Харків, Львів, Запоріжжя. Для останніх трьох бал є з листопада 2026.
  *  - Тільки закриті місяці з 2022 року (поточний неповний місяць автоматично відсікається).
  *  - Прогноз на 2027–2028 береться тільки з файлу даних автора.
  *  - Без файлу даних (data-sources/safety-input.json) формується чесна заглушка, цифри НЕ вигадуються.
@@ -12,7 +12,8 @@ import path from 'node:path';
 
 const INPUT_PATH = path.resolve('data-sources/safety-input.json');
 const OUT_PATH = path.resolve('docs/data/safety-index.json');
-const ALLOWED_CITIES = ['kyiv', 'odesa'];
+const NAMES = { kyiv: 'Київ', odesa: 'Одеса', kharkiv: 'Харків', lviv: 'Львів', zaporizhzhia: 'Запоріжжя' };
+const ALLOWED_CITIES = Object.keys(NAMES);
 
 function nowIso() {
   return new Date().toISOString();
@@ -79,12 +80,13 @@ async function main() {
       .sort((a, b) => a.month.localeCompare(b.month));
 
     citiesOut[cityKey] = {
-      nameUk: cityKey === 'kyiv' ? 'Київ' : 'Одеса',
+      nameUk: NAMES[cityKey],
       historical,
       forecast,
       forecastYearly: cityData.forecastYearly || null,
       sources: cityData.sources || {},
       flags: cityData.flags || {},
+      atLeast: cityData.atLeast || [],
     };
   }
 

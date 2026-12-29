@@ -1,7 +1,7 @@
 import { renderCeasefire } from './ceasefire.js?v=16';
-import { renderCity } from './safety.js?v=16';
+import { renderCity, renderSummary } from './safety.js?v=17';
 import { renderReturn } from './return.js?v=16';
-import { renderAlerts } from './alerts.js?v=16';
+import { renderAlerts } from './alerts.js?v=17';
 import { date, month } from './util.js?v=16';
 import { initSupport } from './support.js?v=16';
 
@@ -52,8 +52,9 @@ Promise.all([load('ceasefire'), loadNews(), load('safety-index')]).then(([c, n, 
 }).catch(console.error);
 
 draw('ceasefire-content', ['ceasefire', 'truces', 'events', 'news'], renderCeasefire);
+draw('summary-content', ['safety-index'], renderSummary);
 draw('kyiv-content', ['safety-index'], renderCity('kyiv'));
 draw('odesa-content', ['safety-index'], renderCity('odesa'));
-for (const id of ['kharkiv', 'lviv', 'zaporizhzhia']) draw(`${id}-content`, ['alerts'], renderAlerts(id));
+for (const id of ['kharkiv', 'lviv', 'zaporizhzhia']) draw(`${id}-content`, ['alerts', 'safety-index'], renderAlerts(id));
 draw('return-content', ['return'], renderReturn);
 load('support').then(initSupport).catch(() => initSupport({}));
